@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-28T22:04:41+00:00",
-  "generated_at_ist": "2026-12-29T03:34:41+05:30",
-  "generated_at_ist_label": "29 Dec 2026, 03:34 AM IST",
+  "generated_at": "2026-12-28T22:44:41+00:00",
+  "generated_at_ist": "2026-12-29T04:14:41+05:30",
+  "generated_at_ist_label": "29 Dec 2026, 04:14 AM IST",
   "counts": {
-    "window_raw_items": 1347,
-    "new_inserted_this_cycle": 6,
-    "clusters_total": 1015,
-    "ready": 88,
-    "watching": 839,
-    "covered": 48
+    "window_raw_items": 1361,
+    "new_inserted_this_cycle": 13,
+    "clusters_total": 1021,
+    "ready": 90,
+    "watching": 833,
+    "covered": 49
   },
   "health": {
     "status": "online",
@@ -17,8 +17,8 @@
     "feeds_failed": 0,
     "web_feeds_configured": 25,
     "yt_channels_configured": 14,
-    "elapsed_sec": 5.25,
-    "new_items": 6,
+    "elapsed_sec": 4.98,
+    "new_items": 13,
     "instagram_discovery": {
       "status": "awaiting_meta_token",
       "handles_configured": 13
@@ -88,63 +88,63 @@
     "live_category_heat": [
       {
         "category": "protest",
-        "ready_stories": 10,
-        "avg_score": 40.5,
-        "max_score": 59.4
+        "ready_stories": 12,
+        "avg_score": 40.1,
+        "max_score": 59.1
       },
       {
         "category": "alert",
         "ready_stories": 3,
-        "avg_score": 48.4,
+        "avg_score": 48.3,
         "max_score": 59.0
       },
       {
         "category": "crime",
         "ready_stories": 11,
-        "avg_score": 37.7,
-        "max_score": 49.2
-      },
-      {
-        "category": "civic",
-        "ready_stories": 39,
-        "avg_score": 30.8,
-        "max_score": 48.4
+        "avg_score": 36.7,
+        "max_score": 49.0
       },
       {
         "category": "rural",
         "ready_stories": 3,
-        "avg_score": 37.7,
-        "max_score": 45.2
-      },
-      {
-        "category": "policy",
-        "ready_stories": 3,
-        "avg_score": 38.9,
-        "max_score": 43.2
+        "avg_score": 37.6,
+        "max_score": 45.0
       },
       {
         "category": "court",
         "ready_stories": 1,
-        "avg_score": 41.2,
-        "max_score": 41.2
+        "avg_score": 40.9,
+        "max_score": 40.9
+      },
+      {
+        "category": "civic",
+        "ready_stories": 38,
+        "avg_score": 30.1,
+        "max_score": 40.9
+      },
+      {
+        "category": "policy",
+        "ready_stories": 3,
+        "avg_score": 35.5,
+        "max_score": 40.8
       },
       {
         "category": "weather",
         "ready_stories": 1,
-        "avg_score": 37.6,
-        "max_score": 37.6
+        "avg_score": 37.4,
+        "max_score": 37.4
       },
       {
         "category": "scam",
-        "ready_stories": 7,
-        "avg_score": 30.3,
+        "ready_stories": 6,
+        "avg_score": 31.3,
         "max_score": 36.3
       },
       {
         "category": "culture",
         "ready_stories": 2,
-        "avg_score": 31.4,
-        "max_score": 32.8
+        "avg_score": 31.2,
+        "max_score": 32.6
       }
     ]
   },
@@ -156,10 +156,10 @@
       "region_tier": "western_mh",
       "category": "protest",
       "status": "READY",
-      "virality_score": 59.4,
+      "virality_score": 59.1,
       "score_breakdown": {
         "momentum_velocity": 22.4,
-        "convergence_freshness": 14.2,
+        "convergence_freshness": 13.9,
         "hyperlocal_proximity": 12.0,
         "shareability_arousal": 2.8,
         "visual_production_fit": 8.0,
@@ -181,7 +181,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 4.2,
+      "age_hours": 4.9,
       "recommended_hook": "tape_strip_rip",
       "recommended_voice": "male",
       "sample_urls": [
@@ -240,7 +240,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 4.6,
+      "age_hours": 5.3,
       "recommended_hook": "radar_lock_alert",
       "recommended_voice": "female",
       "sample_urls": [
@@ -277,10 +277,10 @@
       "region_tier": "western_mh",
       "category": "crime",
       "status": "READY",
-      "virality_score": 49.2,
+      "virality_score": 49.0,
       "score_breakdown": {
         "momentum_velocity": 3.6,
-        "convergence_freshness": 10.6,
+        "convergence_freshness": 10.4,
         "hyperlocal_proximity": 12.0,
         "shareability_arousal": 14.0,
         "visual_production_fit": 9.0,
@@ -301,7 +301,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 9.0,
+      "age_hours": 9.7,
       "recommended_hook": "spotlight_dossier",
       "recommended_voice": "male",
       "sample_urls": [
@@ -332,10 +332,10 @@
       "region_tier": "maharashtra",
       "category": "rural",
       "status": "READY",
-      "virality_score": 45.2,
+      "virality_score": 45.0,
       "score_breakdown": {
         "momentum_velocity": 10.9,
-        "convergence_freshness": 10.2,
+        "convergence_freshness": 10.0,
         "hyperlocal_proximity": 8.5,
         "shareability_arousal": 9.6,
         "visual_production_fit": 6.0,
@@ -357,7 +357,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 3.8,
+      "age_hours": 4.4,
       "recommended_hook": "callout_odometer",
       "recommended_voice": "female",
       "sample_urls": [
@@ -404,7 +404,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 6.9,
+      "age_hours": 7.6,
       "recommended_hook": "spotlight_dossier",
       "recommended_voice": "male",
       "sample_urls": [
@@ -431,10 +431,10 @@
       "region_tier": "western_mh",
       "category": "protest",
       "status": "READY",
-      "virality_score": 59.4,
+      "virality_score": 59.1,
       "score_breakdown": {
         "momentum_velocity": 22.4,
-        "convergence_freshness": 14.2,
+        "convergence_freshness": 13.9,
         "hyperlocal_proximity": 12.0,
         "shareability_arousal": 2.8,
         "visual_production_fit": 8.0,
@@ -456,7 +456,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 4.2,
+      "age_hours": 4.9,
       "recommended_hook": "tape_strip_rip",
       "recommended_voice": "male",
       "sample_urls": [
@@ -515,7 +515,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 4.6,
+      "age_hours": 5.3,
       "recommended_hook": "radar_lock_alert",
       "recommended_voice": "female",
       "sample_urls": [
@@ -552,10 +552,10 @@
       "region_tier": "maharashtra",
       "category": "alert",
       "status": "READY",
-      "virality_score": 55.2,
+      "virality_score": 54.8,
       "score_breakdown": {
         "momentum_velocity": 17.4,
-        "convergence_freshness": 16.5,
+        "convergence_freshness": 16.1,
         "hyperlocal_proximity": 8.5,
         "shareability_arousal": 6.8,
         "visual_production_fit": 6.0,
@@ -580,7 +580,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 4.6,
+      "age_hours": 5.3,
       "recommended_hook": "radar_lock_alert",
       "recommended_voice": "female",
       "sample_urls": [
@@ -617,10 +617,10 @@
       "region_tier": "maharashtra",
       "category": "protest",
       "status": "READY",
-      "virality_score": 51.7,
+      "virality_score": 51.3,
       "score_breakdown": {
         "momentum_velocity": 9.9,
-        "convergence_freshness": 15.3,
+        "convergence_freshness": 14.9,
         "hyperlocal_proximity": 8.5,
         "shareability_arousal": 12.0,
         "visual_production_fit": 6.0,
@@ -644,7 +644,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 6.7,
+      "age_hours": 7.4,
       "recommended_hook": "tape_strip_rip",
       "recommended_voice": "male",
       "sample_urls": [
@@ -681,10 +681,10 @@
       "region_tier": "western_mh",
       "category": "crime",
       "status": "READY",
-      "virality_score": 49.2,
+      "virality_score": 49.0,
       "score_breakdown": {
         "momentum_velocity": 3.6,
-        "convergence_freshness": 10.6,
+        "convergence_freshness": 10.4,
         "hyperlocal_proximity": 12.0,
         "shareability_arousal": 14.0,
         "visual_production_fit": 9.0,
@@ -705,7 +705,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 9.0,
+      "age_hours": 9.7,
       "recommended_hook": "spotlight_dossier",
       "recommended_voice": "male",
       "sample_urls": [
@@ -730,71 +730,16 @@
       ]
     },
     {
-      "cluster_id": "cl_927b8b3d8264",
-      "title": "जम्मू काश्मीरमध्ये बर्फवृष्टीचे थैमान! अमरावतीचे अनेक पर्यटक अडकले; हॉटेलमध्येच थांबण्याचा सल्ला",
-      "region": "महाराष्ट्र",
-      "region_tier": "maharashtra",
-      "category": "civic",
-      "status": "READY",
-      "virality_score": 48.4,
-      "score_breakdown": {
-        "momentum_velocity": 19.8,
-        "convergence_freshness": 14.1,
-        "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 0.0,
-        "visual_production_fit": 6.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "Cross-verified by 3 publishers (loksatta, pudhari, saamtv)",
-        "Multi-platform pickup: web + youtube"
-      ],
-      "risks": [],
-      "unique_publishers": 3,
-      "publishers": [
-        "loksatta",
-        "pudhari",
-        "saamtv"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 4.4,
-      "recommended_hook": "word_lock_stack",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "pudhari",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/8ejesMRODqg",
-          "title": "Kashmir Snowfall News | काश्मीरमध्ये तुफान बर्फवृष्टी! अनेक पर्यटक अडकले"
-        },
-        {
-          "publisher": "saamtv",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/Rws4PqlLM5k",
-          "title": "किश्तवाडमध्ये पहिली बर्फवृष्टी! संपूर्ण शहरावर पसरली बर्फाची चादर | Kishtwar Snowfall | JammuKashmir"
-        },
-        {
-          "publisher": "loksatta",
-          "platform": "web",
-          "url": "https://www.loksatta.com/nagpur/jammu-kashmir-snowfall-amravati-tourists-stranded-sap-05-6351649/",
-          "title": "जम्मू काश्मीरमध्ये बर्फवृष्टीचे थैमान! अमरावतीचे अनेक पर्यटक अडकले; हॉटेलमध्येच थांबण्याचा सल्ला"
-        }
-      ]
-    },
-    {
       "cluster_id": "cl_37725af97914",
       "title": "Sanjay Raut यांच्या कानशिलात मारणाऱ्याला 1 लाखांचे बक्षीस देणार - भाजप",
       "region": "महाराष्ट्र",
       "region_tier": "maharashtra",
       "category": "protest",
       "status": "READY",
-      "virality_score": 47.6,
+      "virality_score": 47.3,
       "score_breakdown": {
         "momentum_velocity": 13.5,
-        "convergence_freshness": 10.3,
+        "convergence_freshness": 10.0,
         "hyperlocal_proximity": 8.5,
         "shareability_arousal": 8.3,
         "visual_production_fit": 7.0,
@@ -814,7 +759,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 3.7,
+      "age_hours": 4.4,
       "recommended_hook": "tape_strip_rip",
       "recommended_voice": "male",
       "sample_urls": [
@@ -833,16 +778,80 @@
       ]
     },
     {
+      "cluster_id": "cl_ed44195ca78d",
+      "title": "भारत-बांगलादेश सीमेवर आंदोलन",
+      "region": "भारत / इतर",
+      "region_tier": "india",
+      "category": "protest",
+      "status": "READY",
+      "virality_score": 45.6,
+      "score_breakdown": {
+        "momentum_velocity": 12.0,
+        "convergence_freshness": 16.8,
+        "hyperlocal_proximity": 4.0,
+        "shareability_arousal": 6.8,
+        "visual_production_fit": 6.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High DM-share utility (अलर्ट)",
+        "High-arousal trigger (आंदोलन)",
+        "Cross-verified by 4 publishers (bbcmarathi, loksatta, news18marathi, zee24taas)",
+        "Multi-platform pickup: web + youtube"
+      ],
+      "risks": [],
+      "unique_publishers": 4,
+      "publishers": [
+        "bbcmarathi",
+        "loksatta",
+        "news18marathi",
+        "zee24taas"
+      ],
+      "platforms": [
+        "web",
+        "youtube"
+      ],
+      "age_hours": 4.2,
+      "recommended_hook": "tape_strip_rip",
+      "recommended_voice": "male",
+      "sample_urls": [
+        {
+          "publisher": "loksatta",
+          "platform": "web",
+          "url": "https://www.loksatta.com/desh-videsh/sheikh-hasina-petrapole-border-bnp-protest-amy-95-6351839/",
+          "title": "Sheikh Hasina: भारत-बांगलादेश सीमेवर आंदोलन"
+        },
+        {
+          "publisher": "zee24taas",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVE91aEx2djduVzdVdW5QY3lxbVR5YWpmemlIM3h5UTUwSlBMS242TGEzVDRyUURtWXFqc2xlc1J4cFpRbFJlT0ZzSWcxM21CQ01UVWE2Z2RKc2pLc0d2Z0YtODFzV1Vaa2thVFZFMmdtN1dtR05qcDgteVFwY1VBSDVtc1p1SWhibTBWOU9ZYWpIeWtnOV9IVGU3cEVfNWs2NWh5dmpXQWRsV05kQUJoY1JTV0poM2tiZEpHamhsOF9kN1YxSjRyanVoem9XYS10VV9CTi03WVF6ZF9VZTkxTmlWMThrMGZTeWZvZDJfX0I0Vy1LQmZUeNIB_gFBVV95cUxPcnltX3JYTVIxMjNGb0xla2c5Zlk2Ymhyend4Z3RORXcwbTFzZU92ZXhyOU9zZVIwYXpucEJZSGdIN3V6ZU9kb09ENzZCRk1sTV8tb3I2QjI1Yy1BblZYc19TNThITTJubHFRaVhnODk0T2FVQjBnS2N5eHI5N3hxWFV2LWhNbDktbk9RRGpFei11OWpfSS1DbHRIYWNybUpPQ3FIWTFIcWZCZEN0T3FSaDVWR3RxeTFLVjBDTDdEMU1kUlBwTFA2UkF4dEw0ZDBBcU9xUmQ1ZjNWeU5HaWM0ZnFtaklDOVhHOERmbDhSWFM1WXlkcE0xVFlxN0w0Zw?oc=5",
+          "title": "भारत-बांगलादेश सीमेवर हायव्होल्टेज ड्रामा! अर्ध्या तासात शेख हसीना भारतात परतल्या, रडत रडतच म्हणाल्या, 'माझ्या वडिलांनी."
+        },
+        {
+          "publisher": "bbcmarathi",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/U8fMBF1156E",
+          "title": "शेख हसीना भारत सोडण्यापूर्वी बांगलादेश सीमेवरून मराठी रिपोर्ट | BBC News Marathi"
+        },
+        {
+          "publisher": "news18marathi",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPa3JxRlF5eXlocXFRZDVadlYxMFpiS2c0NnhJbTFjRjFLa3pOWnFTZjdQcU1EVU9JYmUwdUVIczlHclpURE5xcUVfZ01mS3dlVFQ5Q2hod2JoVGxnTTJRTnZBbDFzQWRfTGFiTzNMeVJVTTdrajNUaXotdGxyQXctaGxpNTFDVzZYOVE2XzlTWGxpRUtVQjBwd3libGtodzZvZUhoN2VpWVp1MlR3YW1rVU5vZ29QLUdIUkZKUEtUWQ?oc=5",
+          "title": "भारत-बांगलादेश सीमेवर स्फोट अन् 'कॉकटेल बॉम्ब'ची दहशत! शेख हसीना कोलकात्यात येताच अमेरिकेचा मोठा अलर्ट - News18 Marathi"
+        }
+      ]
+    },
+    {
       "cluster_id": "cl_b7b8ff734d7a",
       "title": "Video | Ahilyanagar | पाण्याच्या बाटलीवरुन वाद, अहिल्यानगरमध्ये मध्यरात्री टोळक्याचा गोंधळ",
       "region": "महाराष्ट्र",
       "region_tier": "maharashtra",
       "category": "rural",
       "status": "READY",
-      "virality_score": 45.2,
+      "virality_score": 45.0,
       "score_breakdown": {
         "momentum_velocity": 10.9,
-        "convergence_freshness": 10.2,
+        "convergence_freshness": 10.0,
         "hyperlocal_proximity": 8.5,
         "shareability_arousal": 9.6,
         "visual_production_fit": 6.0,
@@ -864,7 +873,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 3.8,
+      "age_hours": 4.4,
       "recommended_hook": "callout_odometer",
       "recommended_voice": "female",
       "sample_urls": [
@@ -911,7 +920,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 6.9,
+      "age_hours": 7.6,
       "recommended_hook": "spotlight_dossier",
       "recommended_voice": "male",
       "sample_urls": [
@@ -926,175 +935,6 @@
           "platform": "web",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ycHM0bG1NX0luSTkwekRWUHpxU09HMUpxQVByZ3VVYTlONG1fN0xHMTJ6bFpib2VwaUJPNXA0WmxwRXBwVk9EMFVTTHlSbWZYUXROSDhWclYxcUlFOXBNX2Z5ME15Zzg5QTZ2V3lPLU5TTG5GT3VuOdIBfkFVX3lxTE1hQ0dfd3pXUEtnTVlMOXAzWXNXdGR4SnBMZldjbHFUb3I3YldrNjRiTzhQX214a2NjTVNyRVJ2RTlBY1dkRmc5SFFmUGVMbmMwSENRWG9WLVg5T1Z2ZUFPR0gtWml6UmJ0dGF0MDRLNHJQeTlOVEx6cTU0R3Bhdw?oc=5",
           "title": "पुरंदरच्या उपविभागीय अधिकारी निलंबित - Esakal"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_b5bb038ae920",
-      "title": "सत्ताधारी अदानींना 24 तास का वाचवत आहेत?; राहुल गांधींचा संसदेत थेट सवाल",
-      "region": "भारत / इतर",
-      "region_tier": "india",
-      "category": "civic",
-      "status": "READY",
-      "virality_score": 43.6,
-      "score_breakdown": {
-        "momentum_velocity": 16.9,
-        "convergence_freshness": 9.4,
-        "hyperlocal_proximity": 4.0,
-        "shareability_arousal": 5.3,
-        "visual_production_fit": 8.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High-arousal trigger (आक्रमक)",
-        "Cross-verified by 2 publishers (saamtv, tv9marathi)",
-        "Multi-platform pickup: web + youtube",
-        "Matches live Google Trends IN query"
-      ],
-      "risks": [],
-      "unique_publishers": 2,
-      "publishers": [
-        "saamtv",
-        "tv9marathi"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 5.9,
-      "recommended_hook": "word_lock_stack",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "saamtv",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=OI2ZMXzi7R0",
-          "title": "\"सत्ताधारी अदानींना का वाचवत आहेत?\" Rahul Gandhi यांचा आक्रमक सवाल | Adani"
-        },
-        {
-          "publisher": "tv9marathi",
-          "platform": "web",
-          "url": "https://www.tv9marathi.com/videos/rahul-gandhi-challenges-govt-on-adani-why-24-7-protection-1838713.html",
-          "title": "Rahul Gandhi : सत्ताधारी अदानींना 24 तास का वाचवत आहेत?; राहुल गांधींचा संसदेत थेट सवाल"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_b771337763c7",
-      "title": "महाराष्ट्र सरकारचा सर्वात मोठा निर्णय, विद्यार्थ्यांना धार्मिक कार्यक्रमांची सक्ती केली तर आता थेट…, निर्देश जारी",
-      "region": "महाराष्ट्र",
-      "region_tier": "maharashtra",
-      "category": "policy",
-      "status": "READY",
-      "virality_score": 43.2,
-      "score_breakdown": {
-        "momentum_velocity": 10.2,
-        "convergence_freshness": 13.5,
-        "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 3.0,
-        "visual_production_fit": 8.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "Shock number/action (कारवाई)",
-        "Cross-verified by 3 publishers (snewskolhapur, tv9marathi, zee24taas)",
-        "Multi-platform pickup: web + youtube"
-      ],
-      "risks": [],
-      "unique_publishers": 3,
-      "publishers": [
-        "snewskolhapur",
-        "tv9marathi",
-        "zee24taas"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 5.7,
-      "recommended_hook": "doc_keyline",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "tv9marathi",
-          "platform": "web",
-          "url": "https://www.tv9marathi.com/maharashtra/big-decision-by-the-maharashtra-government-students-can-no-longer-be-compelled-to-participate-in-religious-events-1838759.html",
-          "title": "महाराष्ट्र सरकारचा सर्वात मोठा निर्णय, विद्यार्थ्यांना धार्मिक कार्यक्रमांची सक्ती केली तर आता थेट…, निर्देश जारी"
-        },
-        {
-          "publisher": "snewskolhapur",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Mxw-I7IzfwY",
-          "title": "धार्मिक कार्यक्रमांत सहभागी होण्यासाठी विद्यार्थ्यांवर सक्ती न करण्याचे शाळांना निर्देश"
-        },
-        {
-          "publisher": "zee24taas",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPaGVmbzRlMllZejF3dk95dDIwMVNhbnE0TFh1UDFnRlg3ZXZzN3ZwVGotUlpMWlFzRlNwWmdVQ3p3MXpDZFQyREpudjRzTWpRNnU2Ti1TM0xGcnNQd0pKb3JWZ19jWWFRRXhCcGVfWUlIeUtjVHlfU2FMRXE2R2pLR2piWlQwZGJuR1FVY1VpdlcyczJHa1FISG9OcTkyYXJmQlZ5dDdfZ0F1ZU8wbXRCTXpKMEVPeWtRbVVSQlo3LVJKVk9GVWtVRVE5RkhxR011MDB5VUY1SENVUE9VU05KWTg0d1MwSHVac2xOZXZpZV9PTDhvb3U1ZnhDVlB5VGlGTzlhY3ExV21XU2_SAZACQVVfeXFMT1RYbmJpbEZQb2h5MHc4SzN5X052aldKU2theFUxWV9EX19sLVdBV01nOUI0alN5a0puVzZHNXhuYVk4czd2Y19rSTZNYTVvZ1lJOW1wWU9UeXRwc29QVkFnVmJTWVNOaXZyX0JLQVVnbjJXZk4xYUg4dnZJRE8ydHAwbVlDNHlDeG9tOGpMd042SFY3MzdGQTdTQll6VVNKSVdCc1JRUVc0bWNjejlKYl9MTTVpUm9yazlRdDZZY1dEZzc1aEF2aHQ4a0MtYURGekE5UTFFWko2b2pzd2thWC1kUFZkQVFGbWhyNUFPYVQzbjBoUW8zcUc1NGlQSHpYa0wyNm9kOUlrczJuVTBLWkk?oc=5",
-          "title": "महाराष्ट्र सरकारचा मोठा निर्णय! शाळांमध्ये विद्यार्थ्यांना धार्मिक कार्यक्रमांची सक्ती केल्यास होणार कारवाई - Zee News 2"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_fec778c69fab",
-      "title": "छत्रपती संभाजी महाराजांना ‘गद्दार’ संबोधल्याने संजय राऊत वादात; महाराष्ट्रात संतापाची लाट",
-      "region": "महाराष्ट्र",
-      "region_tier": "maharashtra",
-      "category": "protest",
-      "status": "READY",
-      "virality_score": 42.2,
-      "score_breakdown": {
-        "momentum_velocity": 9.9,
-        "convergence_freshness": 15.0,
-        "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 2.8,
-        "visual_production_fit": 6.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High-arousal trigger (संताप)",
-        "Cross-verified by 4 publishers (lokmat, pudhari, sakal, tv9marathi)",
-        "Multi-platform pickup: web + youtube"
-      ],
-      "risks": [],
-      "unique_publishers": 4,
-      "publishers": [
-        "lokmat",
-        "pudhari",
-        "sakal",
-        "tv9marathi"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 7.2,
-      "recommended_hook": "tape_strip_rip",
-      "recommended_voice": "male",
-      "sample_urls": [
-        {
-          "publisher": "sakal",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/MoDutpqAvgc",
-          "title": "Devendra Fadnavis : 'छत्रपती संभाजी महाराजांना गद्दार म्हणणं ही महाराष्ट्राशी गद्दारी';"
-        },
-        {
-          "publisher": "lokmat",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/q9ucp2UIQTU",
-          "title": "छत्रपती संभाजी महाराजांबदद्ल गद्दार शब्द उच्चारणाऱ्या राऊतांनी माफी मागावी - CM Fadnavis"
-        },
-        {
-          "publisher": "pudhari",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRXl6dGpVbmRCUm13ZGJzdmlCbF90cGVubXptSVJhNnJ6MURLd2tqdHM1TGRKRWNjV01fYmZZelVEcUkwOExVbmYwUG5EN1VxM0ZoaV8tSnNaay1hUFF6bTZjU1VwSTVxdjIzUko4TWtuYlBabVhFdVpOLWlUeGprUVlxWGoyZy1IZGZuRDJ2aHVERTZldkcxS1BHM3VFQ0h3ODVscXY0NXJ2NWVZcWY1Y29QUXpvUkFmV0RxZUdCUQ?oc=5",
-          "title": "Sanjay Raut controversy : छत्रपती संभाजी महाराजांना ‘गद्दार’ संबोधल्याने संजय राऊत वादात; महाराष्ट्रात संतापाची लाट - Pu"
-        },
-        {
-          "publisher": "tv9marathi",
-          "platform": "web",
-          "url": "https://www.tv9marathi.com/maharashtra/mumbai/sanjay-raut-calls-sambhaji-maharaj-traitor-navnath-ban-demands-apology-1838397.html",
-          "title": "छत्रपती संभाजी महाराजांना गद्दार म्हटलं… राऊतांची जीभ घसरली; नवनाथ बन यांचा हल्लाबोल"
         }
       ]
     },
@@ -1128,7 +968,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 9.0,
+      "age_hours": 9.7,
       "recommended_hook": "spotlight_dossier",
       "recommended_voice": "male",
       "sample_urls": [
@@ -1147,57 +987,65 @@
       ]
     },
     {
-      "cluster_id": "cl_39b5f800d015",
-      "title": "शाळांमध्ये होणाऱ्या धार्मिक कार्यक्रमांबाबत राज्य सरकाराचा महत्त्वाचा निर्णय",
-      "region": "भारत / इतर",
-      "region_tier": "india",
-      "category": "policy",
+      "cluster_id": "cl_fec778c69fab",
+      "title": "छत्रपती संभाजी महाराजांना ‘गद्दार’ संबोधल्याने संजय राऊत वादात; महाराष्ट्रात संतापाची लाट",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "protest",
       "status": "READY",
-      "virality_score": 41.2,
+      "virality_score": 41.9,
       "score_breakdown": {
-        "momentum_velocity": 17.3,
-        "convergence_freshness": 13.9,
-        "hyperlocal_proximity": 4.0,
-        "shareability_arousal": 0.0,
+        "momentum_velocity": 9.9,
+        "convergence_freshness": 14.7,
+        "hyperlocal_proximity": 8.5,
+        "shareability_arousal": 2.8,
         "visual_production_fit": 6.0,
         "penalty": 0.0
       },
       "why_viral": [
-        "Cross-verified by 3 publishers (loksatta, ndtvmarathi, saamtv)",
+        "High-arousal trigger (संताप)",
+        "Cross-verified by 4 publishers (lokmat, pudhari, sakal, tv9marathi)",
         "Multi-platform pickup: web + youtube"
       ],
       "risks": [],
-      "unique_publishers": 3,
+      "unique_publishers": 4,
       "publishers": [
-        "loksatta",
-        "ndtvmarathi",
-        "saamtv"
+        "lokmat",
+        "pudhari",
+        "sakal",
+        "tv9marathi"
       ],
       "platforms": [
         "web",
         "youtube"
       ],
-      "age_hours": 4.8,
-      "recommended_hook": "doc_keyline",
-      "recommended_voice": "female",
+      "age_hours": 7.9,
+      "recommended_hook": "tape_strip_rip",
+      "recommended_voice": "male",
       "sample_urls": [
         {
-          "publisher": "ndtvmarathi",
+          "publisher": "sakal",
           "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/NiRaD16c4Jw",
-          "title": "शाळांमध्ये धार्मिक कार्यक्रमांसाठी सक्ती नको, शाळांना राज्य सरकारचे नवे आदेश"
+          "url": "https://www.youtube.com/shorts/MoDutpqAvgc",
+          "title": "Devendra Fadnavis : 'छत्रपती संभाजी महाराजांना गद्दार म्हणणं ही महाराष्ट्राशी गद्दारी';"
         },
         {
-          "publisher": "saamtv",
+          "publisher": "lokmat",
           "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/IAGP6JWa2e4",
-          "title": "\"शाळांमध्ये धार्मिक कार्यक्रमांची सक्ती नाही\" राज्य सरकारचं शाळांसाठी परिपत्रक जारी | Schools"
+          "url": "https://www.youtube.com/shorts/q9ucp2UIQTU",
+          "title": "छत्रपती संभाजी महाराजांबदद्ल गद्दार शब्द उच्चारणाऱ्या राऊतांनी माफी मागावी - CM Fadnavis"
         },
         {
-          "publisher": "loksatta",
+          "publisher": "pudhari",
           "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbEMtUzZ2eU5kdFVJY3VqR3cwV3FianJETHlJZk9wWENjUTlEQzBXc2xrMWg2V0p6T0NHOEk3RVAybjlkbm5QWjZyWHVKNExRN1VTa1Z0YUI0NGl5azBFZi15dThNd25qY1NFTDVNcmlkZ0wzeUw0U3d0WHpTSXBxaW1QU0NyZFVKMGx4OTQxN2RiYS1UbmpJYTU2NzRXUy0tR1ZIMNIBqwFBVV95cUxORjRwS1lCVWVSNWJqbTJwUW8zcG5HTkd2TlgxMEtJRnJjekd3YnZ6c2cxaFVSUWFDRkgtbzhuZ1VFRDlPaGd6QTNOQzhFR1JudTUyRVlYVV9vOE5SUEpSTVhWc2xuYzg2MVZ4dGZhUERUbUtzZGpYMEFWRFo4WmZOd3hBTDloQVJiMG55bzhQQkJLMy0wNzIzcnJnd25QMTdJeXBHeUNvYTE0Vnc?oc=5",
-          "title": "शाळांमध्ये धार्मिक स्वातंत्र्य व संमती बंधनकारक; ‘या’ कारणास्तव राज्य शासनाचे निर्देश - Loksatta"
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRXl6dGpVbmRCUm13ZGJzdmlCbF90cGVubXptSVJhNnJ6MURLd2tqdHM1TGRKRWNjV01fYmZZelVEcUkwOExVbmYwUG5EN1VxM0ZoaV8tSnNaay1hUFF6bTZjU1VwSTVxdjIzUko4TWtuYlBabVhFdVpOLWlUeGprUVlxWGoyZy1IZGZuRDJ2aHVERTZldkcxS1BHM3VFQ0h3ODVscXY0NXJ2NWVZcWY1Y29QUXpvUkFmV0RxZUdCUQ?oc=5",
+          "title": "Sanjay Raut controversy : छत्रपती संभाजी महाराजांना ‘गद्दार’ संबोधल्याने संजय राऊत वादात; महाराष्ट्रात संतापाची लाट - Pu"
+        },
+        {
+          "publisher": "tv9marathi",
+          "platform": "web",
+          "url": "https://www.tv9marathi.com/maharashtra/mumbai/sanjay-raut-calls-sambhaji-maharaj-traitor-navnath-ban-demands-apology-1838397.html",
+          "title": "छत्रपती संभाजी महाराजांना गद्दार म्हटलं… राऊतांची जीभ घसरली; नवनाथ बन यांचा हल्लाबोल"
         }
       ]
     },
@@ -1208,10 +1056,10 @@
       "region_tier": "western_mh",
       "category": "civic",
       "status": "READY",
-      "virality_score": 41.2,
+      "virality_score": 40.9,
       "score_breakdown": {
         "momentum_velocity": 10.9,
-        "convergence_freshness": 10.3,
+        "convergence_freshness": 10.0,
         "hyperlocal_proximity": 12.0,
         "shareability_arousal": 0.0,
         "visual_production_fit": 8.0,
@@ -1231,7 +1079,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 3.7,
+      "age_hours": 4.3,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -1256,10 +1104,10 @@
       "region_tier": "maharashtra",
       "category": "court",
       "status": "READY",
-      "virality_score": 41.2,
+      "virality_score": 40.9,
       "score_breakdown": {
         "momentum_velocity": 10.9,
-        "convergence_freshness": 9.8,
+        "convergence_freshness": 9.5,
         "hyperlocal_proximity": 8.5,
         "shareability_arousal": 4.0,
         "visual_production_fit": 8.0,
@@ -1280,7 +1128,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 4.9,
+      "age_hours": 5.6,
       "recommended_hook": "doc_keyline",
       "recommended_voice": "male",
       "sample_urls": [
@@ -1299,103 +1147,58 @@
       ]
     },
     {
-      "cluster_id": "cl_bf51310a699c",
-      "title": "पुरंदरच्या उपविभागीय अधिकारी वर्षा लांडगे निलंबित, चंद्रशेखर बावनकुळे यांचे आदेश",
+      "cluster_id": "cl_b771337763c7",
+      "title": "महाराष्ट्र सरकारचा सर्वात मोठा निर्णय, विद्यार्थ्यांना धार्मिक कार्यक्रमांची सक्ती केली तर आता थेट…, निर्देश जारी",
       "region": "महाराष्ट्र",
       "region_tier": "maharashtra",
-      "category": "crime",
+      "category": "policy",
       "status": "READY",
-      "virality_score": 40.6,
+      "virality_score": 40.8,
       "score_breakdown": {
-        "momentum_velocity": 5.7,
-        "convergence_freshness": 13.4,
+        "momentum_velocity": 8.1,
+        "convergence_freshness": 13.2,
         "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 6.0,
-        "visual_production_fit": 7.0,
+        "shareability_arousal": 3.0,
+        "visual_production_fit": 8.0,
         "penalty": 0.0
       },
       "why_viral": [
-        "Shock number/action (निलंबित, कारवाई)",
-        "Cross-verified by 3 publishers (dainikprabhat.com, pudhari, sakal)"
+        "Shock number/action (कारवाई)",
+        "Cross-verified by 3 publishers (snewskolhapur, tv9marathi, zee24taas)",
+        "Multi-platform pickup: web + youtube"
       ],
       "risks": [],
       "unique_publishers": 3,
       "publishers": [
-        "dainikprabhat.com",
-        "pudhari",
-        "sakal"
+        "snewskolhapur",
+        "tv9marathi",
+        "zee24taas"
       ],
       "platforms": [
-        "web"
+        "web",
+        "youtube"
       ],
-      "age_hours": 5.8,
-      "recommended_hook": "spotlight_dossier",
-      "recommended_voice": "male",
+      "age_hours": 6.3,
+      "recommended_hook": "doc_keyline",
+      "recommended_voice": "female",
       "sample_urls": [
-        {
-          "publisher": "sakal",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ0FYakpSVmlCWEtFaFVYb2NXMmgzYWs0dWdiZkJMa1BqaXNfQ1lqLVRRMUFTNmpES3prQWU2bUhnWnpqV3JwVEhNWjVnS0ZRUFUxSWFoRDZJNWNWbEVHWGdmWjcxSzlJV1Bwb1hodTFGSk4xZVN1a1RVR2MtdzBFN3YxdGtRUWxsYVlaRW1MMEhIWE1tQW5vUFhEM2UzR19YWTRMd0JCQU1EZXFpR2VCWHF5c0V2VklvZnfSAccBQVVfeXFMT3pZYjJ6THQ0QndRaG5rSUc5cGN5NzRfd0t2aTFWYjhWWW1CeHJJbDlramc0aDZ5akFQZkJBc0l3NkgwUnVqQ1hmeVQ1NDFQUjZWS3pYX1dpckZfb3VHRkFEMUVHYlExbG9Ea1ZVeFB6WE0wRG5ubVhJZTd0M3VSd19SSndlOHZZWTBGUWljbFh4bGJkMFAxSlcwMkk3YzhMdlBMZDF2YmgydXRtLTQ1LWtjaWtpT0l5MHpKT3dRZ1JCdlZXbUt5aw?oc=5",
-          "title": "Varsha Landge Suspended : पुरंदरच्या उपविभागीय अधिकारी वर्षा लांडगे निलंबित, चंद्रशेखर बावनकुळे यांचे आदेश - Sarkarnama"
-        },
-        {
-          "publisher": "pudhari",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTTNXWE9ERk4xeDRYWTF2cW1qZUlIU2xvSy1oa2dlYV8tcUFuWmd1Tjd4YmFIOGE4LU40Uk5WQU5kcF9xOW9kWGdnaThnS1lySEZRdGJQa3VCYVRlaHRaWlc2czFBYXFWMF9WTWJacXhCeV9TYjZrRHBnbDAtM1VvZ01JUG5Ya01oQ2tIc0xCZmhxSHBBRmF1TUFKTUtvVmFNTmJneVNDMXZBbk9KYzRodnAzaGhkSkFmYjgxUElKRjFKM2VjWXM5dkc3TkMxRlNPRmJ6UEJ6NA?oc=5",
-          "title": "Pune News | पुरंदरच्या प्रांताधिकारी वर्षा लांडगे निलंबित : महसूलमंत्री चंद्रशेखर बावनकुळे यांच्या आदेशानंतर कारवाई - Pu"
-        },
-        {
-          "publisher": "dainikprabhat.com",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rZ3dYRE1la0s0RlVmeXhpcExER3BvenJTWWFnX2ctR2hJbWNPSHI0TnR1SFlnaENjVjhuRlF6c3NscGJmY25BX2ZWRXYtbWJIdVJubmg4MkpVSXowVUxvck9BTjBnQ2I1MFdaTWYtdHRNc0tO?oc=5",
-          "title": "Pune News : पुरंदरच्या उपविभागीय अधिकारी वर्षा लांडगे निलंबित; महसूल मंत्री चंद्रशेखर बावनकुळे यांचा आदेश - Dainik Prabh"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_851c6dc9bf4d",
-      "title": "बांगलादेशचा माजी कर्णधार मश्रफे मुर्तझाला मायदेशात अटक; वडिलांवरही पोलिसांची कारवाई, नेमकं प्रकरण काय?",
-      "region": "भारत / इतर",
-      "region_tier": "india",
-      "category": "crime",
-      "status": "READY",
-      "virality_score": 40.3,
-      "score_breakdown": {
-        "momentum_velocity": 13.5,
-        "convergence_freshness": 9.8,
-        "hyperlocal_proximity": 4.0,
-        "shareability_arousal": 6.0,
-        "visual_production_fit": 7.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "Shock number/action (अटक, कारवाई)",
-        "Cross-verified by 2 publishers (loksatta, tv9marathi)"
-      ],
-      "risks": [],
-      "unique_publishers": 2,
-      "publishers": [
-        "loksatta",
-        "tv9marathi"
-      ],
-      "platforms": [
-        "web"
-      ],
-      "age_hours": 5.0,
-      "recommended_hook": "spotlight_dossier",
-      "recommended_voice": "male",
-      "sample_urls": [
-        {
-          "publisher": "loksatta",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRjljdldKNnlLVk9tOU5RZ3BWYXRycmQ3d2c3SVJ5ZmhkNUgxdVVJZnc2dzFJcGNMUk5FQWdPdzBtaGFxQURHZmp1bEloX0tyNElWaHVvbjdpeHRoMVF0S0xncTlJTXlRYk92RmRXWjVraUpEMkhlRlY0VWEyY3pWNkVrN2FLRkNxU004SlV5YU1DY3U3VkVwcl9sU3pfLVhuQkYxbDVhcFdGa1lTQ2QyYjZGbmJodDVvRGpCLS1MbkwyUExRaEtFNFlQb3l0N21sOGfSAdgBQVVfeXFMTXBPalZTVWxNN2w3b2NLU0NaX2NwLXBqT08yVl81cDd5YnE1cDdCb0Y5Qmw0cy16cnRBVVd6aWRBdFZVdGc1NTVyYXNad2RQXzFKRFhnOEkzT050YUsxMmdEaVI4aFY4SFJMWEgwVWVHQXk1QlZWc3dZeUdGdnd6VmQ5MEdhRjJQRFpReENuXzE1d2JyTXI1NnFqdG11eVIzakFPYWZNZ3FsVlM5SDZWeVl0Umk5WmxpbjE4RzM4ZlZzOUZWSC13V2l2M0tidkIzVkt4OHg1TWtJ?oc=5",
-          "title": "बांगलादेशचा माजी कर्णधार मश्रफे मुर्तझाला मायदेशात अटक; वडिलांवरही पोलिसांची कारवाई, नेमकं प्रकरण काय? - Loksatta"
-        },
         {
           "publisher": "tv9marathi",
           "platform": "web",
-          "url": "https://www.tv9marathi.com/international/mashrafe-mortaza-and-father-arrested-in-bangladesh-political-crackdown-1838769.html",
-          "title": "बांगलादेश पुन्हा हादरला… माजी कर्णधार मशरफे मुर्तजाला वडिलांसह अटक, संध्याकाळीच मोठी घडामोड; काय घडतंय?"
+          "url": "https://www.tv9marathi.com/maharashtra/big-decision-by-the-maharashtra-government-students-can-no-longer-be-compelled-to-participate-in-religious-events-1838759.html",
+          "title": "महाराष्ट्र सरकारचा सर्वात मोठा निर्णय, विद्यार्थ्यांना धार्मिक कार्यक्रमांची सक्ती केली तर आता थेट…, निर्देश जारी"
+        },
+        {
+          "publisher": "snewskolhapur",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Mxw-I7IzfwY",
+          "title": "धार्मिक कार्यक्रमांत सहभागी होण्यासाठी विद्यार्थ्यांवर सक्ती न करण्याचे शाळांना निर्देश"
+        },
+        {
+          "publisher": "zee24taas",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPaGVmbzRlMllZejF3dk95dDIwMVNhbnE0TFh1UDFnRlg3ZXZzN3ZwVGotUlpMWlFzRlNwWmdVQ3p3MXpDZFQyREpudjRzTWpRNnU2Ti1TM0xGcnNQd0pKb3JWZ19jWWFRRXhCcGVfWUlIeUtjVHlfU2FMRXE2R2pLR2piWlQwZGJuR1FVY1VpdlcyczJHa1FISG9OcTkyYXJmQlZ5dDdfZ0F1ZU8wbXRCTXpKMEVPeWtRbVVSQlo3LVJKVk9GVWtVRVE5RkhxR011MDB5VUY1SENVUE9VU05KWTg0d1MwSHVac2xOZXZpZV9PTDhvb3U1ZnhDVlB5VGlGTzlhY3ExV21XU2_SAZACQVVfeXFMT1RYbmJpbEZQb2h5MHc4SzN5X052aldKU2theFUxWV9EX19sLVdBV01nOUI0alN5a0puVzZHNXhuYVk4czd2Y19rSTZNYTVvZ1lJOW1wWU9UeXRwc29QVkFnVmJTWVNOaXZyX0JLQVVnbjJXZk4xYUg4dnZJRE8ydHAwbVlDNHlDeG9tOGpMd042SFY3MzdGQTdTQll6VVNKSVdCc1JRUVc0bWNjejlKYl9MTTVpUm9yazlRdDZZY1dEZzc1aEF2aHQ4a0MtYURGekE5UTFFWko2b2pzd2thWC1kUFZkQVFGbWhyNUFPYVQzbjBoUW8zcUc1NGlQSHpYa0wyNm9kOUlrczJuVTBLWkk?oc=5",
+          "title": "महाराष्ट्र सरकारचा मोठा निर्णय! शाळांमध्ये विद्यार्थ्यांना धार्मिक कार्यक्रमांची सक्ती केल्यास होणार कारवाई - Zee News 2"
         }
       ]
     },
@@ -1406,10 +1209,10 @@
       "region_tier": "india",
       "category": "civic",
       "status": "READY",
-      "virality_score": 40.2,
+      "virality_score": 40.0,
       "score_breakdown": {
         "momentum_velocity": 18.0,
-        "convergence_freshness": 10.2,
+        "convergence_freshness": 10.0,
         "hyperlocal_proximity": 4.0,
         "shareability_arousal": 0.0,
         "visual_production_fit": 8.0,
@@ -1429,7 +1232,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 3.7,
+      "age_hours": 4.4,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -1448,16 +1251,71 @@
       ]
     },
     {
+      "cluster_id": "cl_927b8b3d8264",
+      "title": "जम्मू काश्मीरमध्ये बर्फवृष्टीचे थैमान! अमरावतीचे अनेक पर्यटक अडकले; हॉटेलमध्येच थांबण्याचा सल्ला",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "civic",
+      "status": "READY",
+      "virality_score": 39.7,
+      "score_breakdown": {
+        "momentum_velocity": 11.4,
+        "convergence_freshness": 13.8,
+        "hyperlocal_proximity": 8.5,
+        "shareability_arousal": 0.0,
+        "visual_production_fit": 6.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "Cross-verified by 3 publishers (loksatta, pudhari, saamtv)",
+        "Multi-platform pickup: web + youtube"
+      ],
+      "risks": [],
+      "unique_publishers": 3,
+      "publishers": [
+        "loksatta",
+        "pudhari",
+        "saamtv"
+      ],
+      "platforms": [
+        "web",
+        "youtube"
+      ],
+      "age_hours": 5.0,
+      "recommended_hook": "word_lock_stack",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "pudhari",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/8ejesMRODqg",
+          "title": "Kashmir Snowfall News | काश्मीरमध्ये तुफान बर्फवृष्टी! अनेक पर्यटक अडकले"
+        },
+        {
+          "publisher": "saamtv",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/Rws4PqlLM5k",
+          "title": "किश्तवाडमध्ये पहिली बर्फवृष्टी! संपूर्ण शहरावर पसरली बर्फाची चादर | Kishtwar Snowfall | JammuKashmir"
+        },
+        {
+          "publisher": "loksatta",
+          "platform": "web",
+          "url": "https://www.loksatta.com/nagpur/jammu-kashmir-snowfall-amravati-tourists-stranded-sap-05-6351649/",
+          "title": "जम्मू काश्मीरमध्ये बर्फवृष्टीचे थैमान! अमरावतीचे अनेक पर्यटक अडकले; हॉटेलमध्येच थांबण्याचा सल्ला"
+        }
+      ]
+    },
+    {
       "cluster_id": "cl_90b5e211fec4",
       "title": "मैत्रीण बोलत नसल्याचा राग, मित्रानेच घरातून केलं 4 वर्षीय चिमुरडीचं अपहरण, धक्कादायक घटनेनं हिंजवडी हादरलं",
       "region": "महाराष्ट्र",
       "region_tier": "maharashtra",
       "category": "civic",
       "status": "READY",
-      "virality_score": 39.9,
+      "virality_score": 39.7,
       "score_breakdown": {
         "momentum_velocity": 10.9,
-        "convergence_freshness": 9.7,
+        "convergence_freshness": 9.5,
         "hyperlocal_proximity": 8.5,
         "shareability_arousal": 2.8,
         "visual_production_fit": 8.0,
@@ -1478,7 +1336,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 5.1,
+      "age_hours": 5.7,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -1497,16 +1355,66 @@
       ]
     },
     {
+      "cluster_id": "cl_b5bb038ae920",
+      "title": "सत्ताधारी अदानींना 24 तास का वाचवत आहेत?; राहुल गांधींचा संसदेत थेट सवाल",
+      "region": "भारत / इतर",
+      "region_tier": "india",
+      "category": "civic",
+      "status": "READY",
+      "virality_score": 38.8,
+      "score_breakdown": {
+        "momentum_velocity": 12.3,
+        "convergence_freshness": 9.2,
+        "hyperlocal_proximity": 4.0,
+        "shareability_arousal": 5.3,
+        "visual_production_fit": 8.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High-arousal trigger (आक्रमक)",
+        "Cross-verified by 2 publishers (saamtv, tv9marathi)",
+        "Multi-platform pickup: web + youtube",
+        "Matches live Google Trends IN query"
+      ],
+      "risks": [],
+      "unique_publishers": 2,
+      "publishers": [
+        "saamtv",
+        "tv9marathi"
+      ],
+      "platforms": [
+        "web",
+        "youtube"
+      ],
+      "age_hours": 6.6,
+      "recommended_hook": "word_lock_stack",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "saamtv",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=OI2ZMXzi7R0",
+          "title": "\"सत्ताधारी अदानींना का वाचवत आहेत?\" Rahul Gandhi यांचा आक्रमक सवाल | Adani"
+        },
+        {
+          "publisher": "tv9marathi",
+          "platform": "web",
+          "url": "https://www.tv9marathi.com/videos/rahul-gandhi-challenges-govt-on-adani-why-24-7-protection-1838713.html",
+          "title": "Rahul Gandhi : सत्ताधारी अदानींना 24 तास का वाचवत आहेत?; राहुल गांधींचा संसदेत थेट सवाल"
+        }
+      ]
+    },
+    {
       "cluster_id": "cl_87e53f989973",
       "title": "वडिलांच्या लिव्ह-इन रिलेशनशिपमुळे मुलगा संतापला, प्रेयसी अन् तिच्या आईला संपवलं, 80 किलोमीटर दूर नेऊन गाडलं, गडचिरोलीतील हादरवणारी घटना",
       "region": "महाराष्ट्र",
       "region_tier": "maharashtra",
       "category": "protest",
       "status": "READY",
-      "virality_score": 39.0,
+      "virality_score": 38.7,
       "score_breakdown": {
         "momentum_velocity": 9.7,
-        "convergence_freshness": 10.0,
+        "convergence_freshness": 9.7,
         "hyperlocal_proximity": 8.5,
         "shareability_arousal": 2.8,
         "visual_production_fit": 8.0,
@@ -1527,7 +1435,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 4.4,
+      "age_hours": 5.1,
       "recommended_hook": "tape_strip_rip",
       "recommended_voice": "male",
       "sample_urls": [
@@ -1552,10 +1460,10 @@
       "region_tier": "india",
       "category": "protest",
       "status": "READY",
-      "virality_score": 38.8,
+      "virality_score": 38.5,
       "score_breakdown": {
         "momentum_velocity": 11.4,
-        "convergence_freshness": 14.6,
+        "convergence_freshness": 14.3,
         "hyperlocal_proximity": 4.0,
         "shareability_arousal": 2.8,
         "visual_production_fit": 6.0,
@@ -1577,7 +1485,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 3.5,
+      "age_hours": 4.2,
       "recommended_hook": "tape_strip_rip",
       "recommended_voice": "male",
       "sample_urls": [
@@ -1608,10 +1516,10 @@
       "region_tier": "maharashtra",
       "category": "crime",
       "status": "READY",
-      "virality_score": 38.7,
+      "virality_score": 38.4,
       "score_breakdown": {
         "momentum_velocity": 6.4,
-        "convergence_freshness": 9.8,
+        "convergence_freshness": 9.5,
         "hyperlocal_proximity": 8.5,
         "shareability_arousal": 7.0,
         "visual_production_fit": 7.0,
@@ -1631,7 +1539,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 5.0,
+      "age_hours": 5.7,
       "recommended_hook": "spotlight_dossier",
       "recommended_voice": "male",
       "sample_urls": [
@@ -1650,16 +1558,70 @@
       ]
     },
     {
+      "cluster_id": "cl_bf51310a699c",
+      "title": "पुरंदरच्या उपविभागीय अधिकारी वर्षा लांडगे निलंबित, चंद्रशेखर बावनकुळे यांचे आदेश",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "crime",
+      "status": "READY",
+      "virality_score": 38.2,
+      "score_breakdown": {
+        "momentum_velocity": 3.6,
+        "convergence_freshness": 13.1,
+        "hyperlocal_proximity": 8.5,
+        "shareability_arousal": 6.0,
+        "visual_production_fit": 7.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "Shock number/action (निलंबित, कारवाई)",
+        "Cross-verified by 3 publishers (dainikprabhat.com, pudhari, sakal)"
+      ],
+      "risks": [],
+      "unique_publishers": 3,
+      "publishers": [
+        "dainikprabhat.com",
+        "pudhari",
+        "sakal"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "age_hours": 6.5,
+      "recommended_hook": "spotlight_dossier",
+      "recommended_voice": "male",
+      "sample_urls": [
+        {
+          "publisher": "sakal",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ0FYakpSVmlCWEtFaFVYb2NXMmgzYWs0dWdiZkJMa1BqaXNfQ1lqLVRRMUFTNmpES3prQWU2bUhnWnpqV3JwVEhNWjVnS0ZRUFUxSWFoRDZJNWNWbEVHWGdmWjcxSzlJV1Bwb1hodTFGSk4xZVN1a1RVR2MtdzBFN3YxdGtRUWxsYVlaRW1MMEhIWE1tQW5vUFhEM2UzR19YWTRMd0JCQU1EZXFpR2VCWHF5c0V2VklvZnfSAccBQVVfeXFMT3pZYjJ6THQ0QndRaG5rSUc5cGN5NzRfd0t2aTFWYjhWWW1CeHJJbDlramc0aDZ5akFQZkJBc0l3NkgwUnVqQ1hmeVQ1NDFQUjZWS3pYX1dpckZfb3VHRkFEMUVHYlExbG9Ea1ZVeFB6WE0wRG5ubVhJZTd0M3VSd19SSndlOHZZWTBGUWljbFh4bGJkMFAxSlcwMkk3YzhMdlBMZDF2YmgydXRtLTQ1LWtjaWtpT0l5MHpKT3dRZ1JCdlZXbUt5aw?oc=5",
+          "title": "Varsha Landge Suspended : पुरंदरच्या उपविभागीय अधिकारी वर्षा लांडगे निलंबित, चंद्रशेखर बावनकुळे यांचे आदेश - Sarkarnama"
+        },
+        {
+          "publisher": "pudhari",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTTNXWE9ERk4xeDRYWTF2cW1qZUlIU2xvSy1oa2dlYV8tcUFuWmd1Tjd4YmFIOGE4LU40Uk5WQU5kcF9xOW9kWGdnaThnS1lySEZRdGJQa3VCYVRlaHRaWlc2czFBYXFWMF9WTWJacXhCeV9TYjZrRHBnbDAtM1VvZ01JUG5Ya01oQ2tIc0xCZmhxSHBBRmF1TUFKTUtvVmFNTmJneVNDMXZBbk9KYzRodnAzaGhkSkFmYjgxUElKRjFKM2VjWXM5dkc3TkMxRlNPRmJ6UEJ6NA?oc=5",
+          "title": "Pune News | पुरंदरच्या प्रांताधिकारी वर्षा लांडगे निलंबित : महसूलमंत्री चंद्रशेखर बावनकुळे यांच्या आदेशानंतर कारवाई - Pu"
+        },
+        {
+          "publisher": "dainikprabhat.com",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rZ3dYRE1la0s0RlVmeXhpcExER3BvenJTWWFnX2ctR2hJbWNPSHI0TnR1SFlnaENjVjhuRlF6c3NscGJmY25BX2ZWRXYtbWJIdVJubmg4MkpVSXowVUxvck9BTjBnQ2I1MFdaTWYtdHRNc0tO?oc=5",
+          "title": "Pune News : पुरंदरच्या उपविभागीय अधिकारी वर्षा लांडगे निलंबित; महसूल मंत्री चंद्रशेखर बावनकुळे यांचा आदेश - Dainik Prabh"
+        }
+      ]
+    },
+    {
       "cluster_id": "cl_07b8e312a301",
       "title": "महामुंबईत अवतरली ‘फॅनबंद’ थंडी! देशाच्या उत्तर भागातील हिमवर्षावाचा महाराष्ट्रावरही परिणाम; हवामान विभागाची मोठी माहिती",
       "region": "महाराष्ट्र",
       "region_tier": "maharashtra",
       "category": "weather",
       "status": "READY",
-      "virality_score": 37.6,
+      "virality_score": 37.4,
       "score_breakdown": {
         "momentum_velocity": 6.3,
-        "convergence_freshness": 8.8,
+        "convergence_freshness": 8.6,
         "hyperlocal_proximity": 8.5,
         "shareability_arousal": 8.0,
         "visual_production_fit": 6.0,
@@ -1680,7 +1642,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 7.9,
+      "age_hours": 8.5,
       "recommended_hook": "map_to_place",
       "recommended_voice": "female",
       "sample_urls": [
@@ -1727,7 +1689,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 4.9,
+      "age_hours": 5.6,
       "recommended_hook": "spotlight_dossier",
       "recommended_voice": "male",
       "sample_urls": [
@@ -1752,10 +1714,10 @@
       "region_tier": "kolhapur",
       "category": "rural",
       "status": "READY",
-      "virality_score": 37.2,
+      "virality_score": 37.1,
       "score_breakdown": {
         "momentum_velocity": 1.8,
-        "convergence_freshness": 7.8,
+        "convergence_freshness": 7.7,
         "hyperlocal_proximity": 15.0,
         "shareability_arousal": 5.6,
         "visual_production_fit": 7.0,
@@ -1775,7 +1737,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 12.1,
+      "age_hours": 12.8,
       "recommended_hook": "callout_odometer",
       "recommended_voice": "female",
       "sample_urls": [
@@ -1800,10 +1762,10 @@
       "region_tier": "maharashtra",
       "category": "civic",
       "status": "READY",
-      "virality_score": 37.1,
+      "virality_score": 36.9,
       "score_breakdown": {
         "momentum_velocity": 10.9,
-        "convergence_freshness": 9.7,
+        "convergence_freshness": 9.5,
         "hyperlocal_proximity": 8.5,
         "shareability_arousal": 0.0,
         "visual_production_fit": 8.0,
@@ -1823,7 +1785,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 5.2,
+      "age_hours": 5.8,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -1848,10 +1810,10 @@
       "region_tier": "maharashtra",
       "category": "civic",
       "status": "READY",
-      "virality_score": 36.9,
+      "virality_score": 36.7,
       "score_breakdown": {
         "momentum_velocity": 13.5,
-        "convergence_freshness": 9.9,
+        "convergence_freshness": 9.7,
         "hyperlocal_proximity": 8.5,
         "shareability_arousal": 0.0,
         "visual_production_fit": 5.0,
@@ -1869,7 +1831,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 4.5,
+      "age_hours": 5.2,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -1918,7 +1880,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 35.3,
+      "age_hours": 36.0,
       "recommended_hook": "callout_odometer",
       "recommended_voice": "male",
       "sample_urls": [
@@ -1943,10 +1905,10 @@
       "region_tier": "western_mh",
       "category": "scam",
       "status": "READY",
-      "virality_score": 35.4,
+      "virality_score": 35.3,
       "score_breakdown": {
         "momentum_velocity": 1.8,
-        "convergence_freshness": 6.6,
+        "convergence_freshness": 6.5,
         "hyperlocal_proximity": 12.0,
         "shareability_arousal": 6.0,
         "visual_production_fit": 9.0,
@@ -1965,7 +1927,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 11.3,
+      "age_hours": 12.0,
       "recommended_hook": "callout_odometer",
       "recommended_voice": "male",
       "sample_urls": [
@@ -1990,10 +1952,10 @@
       "region_tier": "kolhapur",
       "category": "scam",
       "status": "READY",
-      "virality_score": 35.4,
+      "virality_score": 35.3,
       "score_breakdown": {
         "momentum_velocity": 1.8,
-        "convergence_freshness": 6.6,
+        "convergence_freshness": 6.5,
         "hyperlocal_proximity": 15.0,
         "shareability_arousal": 3.0,
         "visual_production_fit": 9.0,
@@ -2013,7 +1975,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 11.7,
+      "age_hours": 12.3,
       "recommended_hook": "callout_odometer",
       "recommended_voice": "male",
       "sample_urls": [
@@ -2038,10 +2000,10 @@
       "region_tier": "western_mh",
       "category": "civic",
       "status": "READY",
-      "virality_score": 35.3,
+      "virality_score": 35.2,
       "score_breakdown": {
         "momentum_velocity": 3.6,
-        "convergence_freshness": 8.2,
+        "convergence_freshness": 8.1,
         "hyperlocal_proximity": 12.0,
         "shareability_arousal": 2.5,
         "visual_production_fit": 9.0,
@@ -2060,7 +2022,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 34.7,
+      "age_hours": 35.4,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -2091,10 +2053,10 @@
       "region_tier": "india",
       "category": "civic",
       "status": "READY",
-      "virality_score": 35.1,
+      "virality_score": 34.8,
       "score_breakdown": {
         "momentum_velocity": 11.4,
-        "convergence_freshness": 13.7,
+        "convergence_freshness": 13.4,
         "hyperlocal_proximity": 4.0,
         "shareability_arousal": 0.0,
         "visual_production_fit": 6.0,
@@ -2115,7 +2077,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 5.2,
+      "age_hours": 5.9,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -2140,62 +2102,16 @@
       ]
     },
     {
-      "cluster_id": "cl_ec5a9a587f9c",
-      "title": "सेटवर नॉनव्हेज मिळणार नाही, आदिनाथ कोठारेने अट मान्य केली, रोज खाल्ला ‘हा’ अस्सल मराठमोळा पदार्थ, प्राजक्ता माळी म्हणाली…",
-      "region": "भारत / इतर",
-      "region_tier": "india",
-      "category": "civic",
-      "status": "READY",
-      "virality_score": 35.0,
-      "score_breakdown": {
-        "momentum_velocity": 16.1,
-        "convergence_freshness": 9.9,
-        "hyperlocal_proximity": 4.0,
-        "shareability_arousal": 0.0,
-        "visual_production_fit": 5.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "Cross-verified by 2 publishers (loksatta, tv9marathi)"
-      ],
-      "risks": [],
-      "unique_publishers": 2,
-      "publishers": [
-        "loksatta",
-        "tv9marathi"
-      ],
-      "platforms": [
-        "web"
-      ],
-      "age_hours": 4.6,
-      "recommended_hook": "word_lock_stack",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "loksatta",
-          "platform": "web",
-          "url": "https://www.loksatta.com/manoranjan/marathi-cinema/prajakta-mali-adinath-kothare-gauri-marathi-movie-no-non-veg-set-policy-pithla-bhakri-menu-sva-00-6351932/",
-          "title": "सेटवर नॉनव्हेज मिळणार नाही, आदिनाथ कोठारेने अट मान्य केली, रोज खाल्ला ‘हा’ अस्सल मराठमोळा पदार्थ, प्राजक्ता माळी म्हणाली"
-        },
-        {
-          "publisher": "tv9marathi",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQUJ1VnRQellXUW5QdW1qZkNvV2ppVWViNVlMWmdzVlR2Q1ZjVDI0dkVJUlFVYVVuSGRYcDF3OG9Qel84UDZHaldYZ2tUZ284ZkwzbUtsbzVEU0IzNVhwRk9vaTlkc0RSNEFKTlBLa1pZenhMQkwtckRaQ2Z6Uy12TGVZT3QxbUh6YmxsM1VhQ1NydXRlQ3ZXTlJIRDFXZGlEVGxkYXBTdWpWX1RuVUJ3QU14U3I1QnYtc0xkdnBHU1hkV09VSW5KejZUbzV4QdIB0wFBVV95cUxNbWRuV05yMHFpM0JwOUw0YXd3Y0dicU9sNy1XeWNQNVh4STY4MEhtWWVFZHBaRFdxZmJNNlB4SEN6bGF0OVBydkdUYkdnSXZiQ2hFYTJiUGtMRUtEWWRpNExPem9UbXdDcmd5SG5NMW1mVEJKYUU0WHhMa3o0NVlfbzFzeGlCUktpcWxKVHk3ajZfeUxPY3JlNEhVV045Ny13OWRLdml4a0p0UzhTX0JrWmxLeWxYaDJiSjJXQV9abUd1SVpfeWlyNUJEa3NFQkEzZUdZ?oc=5",
-          "title": "Adinath Kothare : प्राजक्ता माळीचा सेटवर नॅानव्हेजला स्पष्ट नकार, आदिनाथने रोज खाल्ला फक्त हा पदार्थ;... - TV9 Marathi"
-        }
-      ]
-    },
-    {
       "cluster_id": "cl_1c3afdd54715",
       "title": "Video | Navnath Ban Vs Sanjay Raut | नवनाथ बन आणि संजय राऊतांमध्ये जुंपली, प्रतिक्रिया काय?",
       "region": "महाराष्ट्र",
       "region_tier": "maharashtra",
       "category": "civic",
       "status": "READY",
-      "virality_score": 34.8,
+      "virality_score": 34.6,
       "score_breakdown": {
         "momentum_velocity": 9.7,
-        "convergence_freshness": 10.6,
+        "convergence_freshness": 10.4,
         "hyperlocal_proximity": 8.5,
         "shareability_arousal": 0.0,
         "visual_production_fit": 6.0,
@@ -2215,7 +2131,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 2.8,
+      "age_hours": 3.4,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -2240,10 +2156,10 @@
       "region_tier": "india",
       "category": "protest",
       "status": "READY",
-      "virality_score": 34.2,
+      "virality_score": 34.0,
       "score_breakdown": {
         "momentum_velocity": 12.3,
-        "convergence_freshness": 9.1,
+        "convergence_freshness": 8.9,
         "hyperlocal_proximity": 4.0,
         "shareability_arousal": 2.8,
         "visual_production_fit": 6.0,
@@ -2265,7 +2181,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 6.9,
+      "age_hours": 7.6,
       "recommended_hook": "tape_strip_rip",
       "recommended_voice": "male",
       "sample_urls": [
@@ -2290,10 +2206,10 @@
       "region_tier": "western_mh",
       "category": "crime",
       "status": "READY",
-      "virality_score": 34.0,
+      "virality_score": 33.9,
       "score_breakdown": {
         "momentum_velocity": 1.8,
-        "convergence_freshness": 8.2,
+        "convergence_freshness": 8.1,
         "hyperlocal_proximity": 12.0,
         "shareability_arousal": 3.0,
         "visual_production_fit": 9.0,
@@ -2312,7 +2228,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 10.1,
+      "age_hours": 10.8,
       "recommended_hook": "spotlight_dossier",
       "recommended_voice": "male",
       "sample_urls": [
@@ -2331,16 +2247,71 @@
       ]
     },
     {
+      "cluster_id": "cl_39b5f800d015",
+      "title": "शाळांमध्ये होणाऱ्या धार्मिक कार्यक्रमांबाबत राज्य सरकाराचा महत्त्वाचा निर्णय",
+      "region": "भारत / इतर",
+      "region_tier": "india",
+      "category": "policy",
+      "status": "READY",
+      "virality_score": 33.8,
+      "score_breakdown": {
+        "momentum_velocity": 10.2,
+        "convergence_freshness": 13.6,
+        "hyperlocal_proximity": 4.0,
+        "shareability_arousal": 0.0,
+        "visual_production_fit": 6.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "Cross-verified by 3 publishers (loksatta, ndtvmarathi, saamtv)",
+        "Multi-platform pickup: web + youtube"
+      ],
+      "risks": [],
+      "unique_publishers": 3,
+      "publishers": [
+        "loksatta",
+        "ndtvmarathi",
+        "saamtv"
+      ],
+      "platforms": [
+        "web",
+        "youtube"
+      ],
+      "age_hours": 5.4,
+      "recommended_hook": "doc_keyline",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "ndtvmarathi",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/NiRaD16c4Jw",
+          "title": "शाळांमध्ये धार्मिक कार्यक्रमांसाठी सक्ती नको, शाळांना राज्य सरकारचे नवे आदेश"
+        },
+        {
+          "publisher": "saamtv",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/IAGP6JWa2e4",
+          "title": "\"शाळांमध्ये धार्मिक कार्यक्रमांची सक्ती नाही\" राज्य सरकारचं शाळांसाठी परिपत्रक जारी | Schools"
+        },
+        {
+          "publisher": "loksatta",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbEMtUzZ2eU5kdFVJY3VqR3cwV3FianJETHlJZk9wWENjUTlEQzBXc2xrMWg2V0p6T0NHOEk3RVAybjlkbm5QWjZyWHVKNExRN1VTa1Z0YUI0NGl5azBFZi15dThNd25qY1NFTDVNcmlkZ0wzeUw0U3d0WHpTSXBxaW1QU0NyZFVKMGx4OTQxN2RiYS1UbmpJYTU2NzRXUy0tR1ZIMNIBqwFBVV95cUxORjRwS1lCVWVSNWJqbTJwUW8zcG5HTkd2TlgxMEtJRnJjekd3YnZ6c2cxaFVSUWFDRkgtbzhuZ1VFRDlPaGd6QTNOQzhFR1JudTUyRVlYVV9vOE5SUEpSTVhWc2xuYzg2MVZ4dGZhUERUbUtzZGpYMEFWRFo4WmZOd3hBTDloQVJiMG55bzhQQkJLMy0wNzIzcnJnd25QMTdJeXBHeUNvYTE0Vnc?oc=5",
+          "title": "शाळांमध्ये धार्मिक स्वातंत्र्य व संमती बंधनकारक; ‘या’ कारणास्तव राज्य शासनाचे निर्देश - Loksatta"
+        }
+      ]
+    },
+    {
       "cluster_id": "cl_62db81819a9e",
       "title": "15 लाख द्या, अन्यथा...; भाजपचा माजी आमदार हनीट्रॅप; 2 महिलांना अटक, 112 जण जाळ्यात अडकले?",
       "region": "भारत / इतर",
       "region_tier": "india",
       "category": "crime",
       "status": "READY",
-      "virality_score": 33.4,
+      "virality_score": 33.1,
       "score_breakdown": {
         "momentum_velocity": 1.8,
-        "convergence_freshness": 9.3,
+        "convergence_freshness": 9.0,
         "hyperlocal_proximity": 4.0,
         "shareability_arousal": 11.3,
         "visual_production_fit": 7.0,
@@ -2360,7 +2331,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 6.5,
+      "age_hours": 7.1,
       "recommended_hook": "spotlight_dossier",
       "recommended_voice": "male",
       "sample_urls": [
@@ -2375,113 +2346,6 @@
           "platform": "web",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMkdaQzNqTlROOXJMb3I4WjZZTGtRb0NYeXV3UXNVSUt3WUp6eWhtWURldGtwVk9sUjVtTjNCdkFCV2NwdzR6RGlWZ2pnY0xFalI0S1QwV29TMTB6Ti1WN2s2UE9YRFVfOXVhNWZodEYwLXA5cmhJVUwwUGFlR3ZNeDVpdUNqTXQwb0Fld25BR2QyUExRSzdyV1R6R3hrblBvVER6bmU2b9IBrAFBVV95cUxNc0REUGNYdThCZklPYkZmd0RZdGVOQVR5N0tkWnJjN29mWmRuOFo1MVNuTUlqcFF4QlgweEhEQzdxTHBiZElvX1JyWkxQUWVscVIxX2FsY3ZTamtXQnkxMWYxalRxQzZuSGtxMTZWb3lUVy1zWE9QVVR2SDAyeGFzX0xyTUVycy1JRjNWbXdoRjZ0cFhzWTVuWldCMkJ4Y05mcDhERllkYUY5clhs?oc=5",
           "title": "१५ लाख द्या, नाहीतर चॅट व्हायरल...; भाजपाच्या माजी आमदाराला केलं ब्लॅकमेल, २ महिलांना अटक - Lokmat.com"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_6c2fb36f4d6b",
-      "title": "राऊत यांच्यावर भाजप-शिवसेनेचे शरसंधान; छत्रपती संभाजी महाराजांचा अपमान केल्याचा आरोप",
-      "region": "महाराष्ट्र",
-      "region_tier": "maharashtra",
-      "category": "civic",
-      "status": "READY",
-      "virality_score": 33.1,
-      "score_breakdown": {
-        "momentum_velocity": 3.6,
-        "convergence_freshness": 13.2,
-        "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 2.8,
-        "visual_production_fit": 5.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High-arousal trigger (आरोप)",
-        "Cross-verified by 3 publishers (abpmajha, loksatta, maharashtratimes)"
-      ],
-      "risks": [],
-      "unique_publishers": 3,
-      "publishers": [
-        "abpmajha",
-        "loksatta",
-        "maharashtratimes"
-      ],
-      "platforms": [
-        "web"
-      ],
-      "age_hours": 6.3,
-      "recommended_hook": "word_lock_stack",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "loksatta",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbFhwc3lpaWN6cjNJOWlaTE1CTWgwMng4YWhfVTZCRm9LX0hDUWJ3ZzV4UDFZZnphZVA5NTJKSTNLSXlLeEZlSGJDajJRMzBteWtWVHVDWm9SN0pxblp6OXBwaHZSMXo2SDZOWUVFamtrbkNqcm9FUTZTa1pBTEVNMmo5ZEpuU2R6WkE0LThqTnB0T1hndjA3N2gtQ3JfNzRneWZKTWtaRU8yWnBESzgyV2dWVzJzaUdyeVhkS3ZNNTJBVTB2TzlSctIBzwFBVV95cUxNS1FkQ3FxT2lZSGRGOFFmOTAxeExXOHV5aG5Pd25ZbTZ1Q2JoOElBejlWVzNlWTJiWUhTQk5Xbi1zUzh1bE5vcGxmVHZrU2VhSXVsMkFxYW9GX01VMU5jZVJqcGFjOF9YYU5ZeEROOVRfeGNkV0ZLMEpWM1ZyR05WYUJ1RC1ocTF6a0hXOFYya0kxQ0VRb00yVkRkeVFrcFA2Y1ZoX0lNLURSRzhoLTAzcFZ3ZkdmeEdEbm5yUktTVmxtaUpPYms0c3l0S0plQnM?oc=5",
-          "title": "राऊत यांच्यावर भाजप-शिवसेनेचे शरसंधान; छत्रपती संभाजी महाराजांचा अपमान केल्याचा आरोप - Loksatta"
-        },
-        {
-          "publisher": "maharashtratimes",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRXlfdi1UanF0dTgzaGFHVGZDTFhRTGRfSUhpcG92RENFUHNCMm9VOU8zUFZCSGtibm5WLTZWTmhzaDFHb2pxbXJKQl9IZWFHQTliQThtV3QxS2ctSFNwVUdlWm5GV3I4Qlk5MmJXT1hBaElUZHlseWZkUTM5ajlzc01uX2lJejViX1A3SG1DcldVY1UxY2tNaTNtVHFtLXdHaGFIdkl6NXNyVkdYRlJVUlJOYXlGUFRpcl95ZzJSY0xtdXQ2UDhRWVBoMkdSR2FZZUlBTEwxdTVWMWgzNVdLeHJwTUhmeDZQTGNtdEVn0gHzAUFVX3lxTE1hSVBrMjhlVGMxQ1VZOXEwRmZsVXh0cVBiTGREbDJycHJsRDlETWtJUVJUNWJpTG5LVEFzbHpuRmpBSmxON2s1TnlCWmlTMVRtb011OXRLM1JqeXM2TEpxTU1aMlltMmFndnhRTVpPV2dBUmxvbUpWWXpLWUlVVFB0ZkhsV2RfOVNhVW1yNlhkRG02ZG1ydkxGZXkwYVRRQXUwMjJ6X055M3NRLUl1Y29ZZWJacGJqLWNEWVdDOUxBWXZibWN3emIxWXdQbS1oVkY4em91SldmSldHR1ZPcVNMRVRXUENvMGllc0dRTmVmMm94UQ?oc=5",
-          "title": "Sanjay Raut : छत्रपती संभाजी महाराजांचा खरंच अपमान केला का? संजय राऊत यांचं अखेर कथित वादग्रस्त वक्तव्यावर स्पष्टीकरण - "
-        },
-        {
-          "publisher": "abpmajha",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbHhSTVZUSU5ULVBVSUtRcDIyVVhtVkNGSU5yU3VMVHdSOThiZ295T2l1MV9GeDVMeU0zd1ppUXlQWEFZTC1RQlZXY3ZPbUdROF8zdTJGZENBRVJOQ081S1V0bmgwRTVPOC16OUxJWVpqNGFpS01hQy1oWlhRamVoVV9ISVhrTmlmU2xnbVRWMFA5TURHQko3MEtZdmt1aVZ4UjMyX3RTRi1hOWxOYjlyQk52cXI3UGNoeVRVaGdNSXI4OTlzalEyRExvV1FaTjJadXZzSTVyanJYTzhWdUNBUjlzY9IB6AFBVV95cUxON0VVbzJTUWJUcy1PNU1ya1RGMHp4cHUzYW54bkxRZENDdXFjaDJLM3hYTUUybkVHQ1BWdWt5UHFDWF9odm5NdndhUmJGYW5qak90d2lhRWphSW1HMW53ZGxTd0ZsWmwxeTRfcW93OGRET1hvd0wwQzZPY09rSnlqR09ZUlU0dmpKUzVIZTllT0VGSUxJMDlyZGV6cHBiWXF6eWNVejJYZTUwNUMwUE5nNGpSWlFqc210OTNDTHVoZUIxRXFySHhXeEY0LUZMRGhkUS1mbU1hblRZSkNpdmFlOGtQMDFvVlVG?oc=5",
-          "title": "Devendra Fadnavis and Sanjay Raut: छत्रपती संभाजी महाराजांचा अपमान केल्याच्या आरोपावरुन भाजपने - ABP Majha"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_e132aaa58f80",
-      "title": "सात जन्मांची साथ.. पतीच्या निधनानंतर पत्नीचा काही तासांतच मृत्यू, सलगरे येथील हृदयद्रावक घटना",
-      "region": "पश्चिम महाराष्ट्र",
-      "region_tier": "western_mh",
-      "category": "civic",
-      "status": "READY",
-      "virality_score": 33.0,
-      "score_breakdown": {
-        "momentum_velocity": 3.6,
-        "convergence_freshness": 10.4,
-        "hyperlocal_proximity": 12.0,
-        "shareability_arousal": 0.0,
-        "visual_production_fit": 7.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "Cross-verified by 3 publishers (lokmat, loksatta, pudhari)"
-      ],
-      "risks": [],
-      "unique_publishers": 3,
-      "publishers": [
-        "lokmat",
-        "loksatta",
-        "pudhari"
-      ],
-      "platforms": [
-        "web"
-      ],
-      "age_hours": 14.7,
-      "recommended_hook": "word_lock_stack",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "lokmat",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPRndVNzNibFNaOXA0UkZxMWtZQWltbTlzeW5UeUxQX24wVGRpUDJuVWJzb1dmMmMzNElQS1VGb2FHOGxQSHNmdkNEQ0VxZU94RjV6Z3hMRm1lT1Z1a3NxMDhiT0x4S19qWUxjd0xTVEs1cVhsdjVtQ0V2ZkxDd0lQT0J4WUJYTWhMdHB0a2RWbm1BdjF4NmlQRm51V2k3LTdHSzlKbVlSY2c3OTNJWEF5UlFFX1NMeW5tTWMtYnJ1TWJzSzAxMUM5N3JYMzAzdDVqZHJqMVdWeklJUEhkU2Z0SWk5aGR6ckhSSnVERWpabk5NbUNHaXVuSFZDS21LR2I2ZmZtUXdndmJnNU1fVEJ3WFZFOHVHS0ZY0gGeAkFVX3lxTE90WHB5d2xnbFJFS3dHUjJXdk5iVW0xYXM2QU56cVpHMjVZMUxzcXFBOUZhY2txamJTak1ZbEVWR1VHSF85dzk2dnZoZzhTcU1Jdm9jTWRudDMyelRaQXBIUXJXdTJXRGppVHlRU3J2LXZSbmxUbUdjVUxVZkk4NV9kTjR4QWNEYlNCOUJVYndjXy1lU252TWpUMTJjazBYOVpvMVVCMDI2aG5SUmRFc1N1WTduVDJpYlEtSE02UE1IbDNPRHBIVWh5V0laWlJMM2szY3NFNG5jOEVaNGViXzJQck9zYzFjcmdMT3BWY0ZSNndJQVpSX19vRlhVZmRaYk5KVXIzTXNwUFEyd2tVZk1PWjV6SzNXT25qQmJnMlE?oc=5",
-          "title": "Sangli News: सात जन्मांची साथ.. पतीच्या निधनानंतर पत्नीचा काही तासांतच मृत्यू, सलगरे येथील हृदयद्रावक घटना - Lokmat.com"
-        },
-        {
-          "publisher": "pudhari",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSlVUXzNmV2gyLWgxYmFTVHFnSE5iM1NCTHVnLW5uVFdQenF3ODJJS0dnaTNnWEZZXzRjWGI1ZDYtOGpudzYxWXpJbURrRDBZZjBoeXRHOE1kTjQtUTJLQ0VtWXZkVmFLdGRMYmhpb2prTS1NUDF3bzVmcl9Ea0ctRFU0VGpHRmNrcmU5VVJzaVVvQ0hQTDRqLXpHTXNfTmFRTGpsX3o5ZDNOby1jSG5tdA?oc=5",
-          "title": "Sangli News : पतीच्या निधनानंतर अडीच तासांत पत्नीचेही निधन - Pudhari"
-        },
-        {
-          "publisher": "loksatta",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY0R5QTlVU0lQeWpjajJkb1hjRFRlUzQ2YmplTHlTaEhNTklqSkN0Q0Y5LVFpZ20zTnlhSEJRcVBHRGNVeGlOT0hQX3JVY2J2Qmt6cUFxa2dMY0dlUmQ5N04xOXU0akl2Y3N6NngwWFpBMGlmemdXVTdYWXFfeEZlbWF5Z3NWckx3dWt6enF4alVyV0tUQ1JZR2s3b9IBogFBVV95cUxObW1hb3hzclA3SUlaa0E3YzFtaWdyYnQ0akh0bV93T19tcnJFTlNEbFhVczNCTGZVY3JMd1RBZnAxdDJyeFJUOGFKM2pabUVnZGg5YXVQYWNnNnJmM0h1elNfWkNWWEZfd2lVS0dUS2RMVVdHcG9SZUxWVkFMMlNTR0NGT0dtNkYzU3FRWWQ5SEpZSC1RTXpURmdNYm16UjY1M1E?oc=5",
-          "title": "सांगली : पतीच्या निधनानंतर अवघ्या अडीच तासात पत्नीचा मृत्यू - Loksatta"
         }
       ]
     },
@@ -2514,7 +2378,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 9.6,
+      "age_hours": 10.3,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -2533,16 +2397,170 @@
       ]
     },
     {
+      "cluster_id": "cl_851c6dc9bf4d",
+      "title": "बांगलादेशचा माजी कर्णधार मश्रफे मुर्तझाला मायदेशात अटक; वडिलांवरही पोलिसांची कारवाई, नेमकं प्रकरण काय?",
+      "region": "भारत / इतर",
+      "region_tier": "india",
+      "category": "crime",
+      "status": "READY",
+      "virality_score": 32.9,
+      "score_breakdown": {
+        "momentum_velocity": 6.4,
+        "convergence_freshness": 9.5,
+        "hyperlocal_proximity": 4.0,
+        "shareability_arousal": 6.0,
+        "visual_production_fit": 7.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "Shock number/action (अटक, कारवाई)",
+        "Cross-verified by 2 publishers (loksatta, tv9marathi)"
+      ],
+      "risks": [],
+      "unique_publishers": 2,
+      "publishers": [
+        "loksatta",
+        "tv9marathi"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "age_hours": 5.6,
+      "recommended_hook": "spotlight_dossier",
+      "recommended_voice": "male",
+      "sample_urls": [
+        {
+          "publisher": "loksatta",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRjljdldKNnlLVk9tOU5RZ3BWYXRycmQ3d2c3SVJ5ZmhkNUgxdVVJZnc2dzFJcGNMUk5FQWdPdzBtaGFxQURHZmp1bEloX0tyNElWaHVvbjdpeHRoMVF0S0xncTlJTXlRYk92RmRXWjVraUpEMkhlRlY0VWEyY3pWNkVrN2FLRkNxU004SlV5YU1DY3U3VkVwcl9sU3pfLVhuQkYxbDVhcFdGa1lTQ2QyYjZGbmJodDVvRGpCLS1MbkwyUExRaEtFNFlQb3l0N21sOGfSAdgBQVVfeXFMTXBPalZTVWxNN2w3b2NLU0NaX2NwLXBqT08yVl81cDd5YnE1cDdCb0Y5Qmw0cy16cnRBVVd6aWRBdFZVdGc1NTVyYXNad2RQXzFKRFhnOEkzT050YUsxMmdEaVI4aFY4SFJMWEgwVWVHQXk1QlZWc3dZeUdGdnd6VmQ5MEdhRjJQRFpReENuXzE1d2JyTXI1NnFqdG11eVIzakFPYWZNZ3FsVlM5SDZWeVl0Umk5WmxpbjE4RzM4ZlZzOUZWSC13V2l2M0tidkIzVkt4OHg1TWtJ?oc=5",
+          "title": "बांगलादेशचा माजी कर्णधार मश्रफे मुर्तझाला मायदेशात अटक; वडिलांवरही पोलिसांची कारवाई, नेमकं प्रकरण काय? - Loksatta"
+        },
+        {
+          "publisher": "tv9marathi",
+          "platform": "web",
+          "url": "https://www.tv9marathi.com/international/mashrafe-mortaza-and-father-arrested-in-bangladesh-political-crackdown-1838769.html",
+          "title": "बांगलादेश पुन्हा हादरला… माजी कर्णधार मशरफे मुर्तजाला वडिलांसह अटक, संध्याकाळीच मोठी घडामोड; काय घडतंय?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_6c2fb36f4d6b",
+      "title": "राऊत यांच्यावर भाजप-शिवसेनेचे शरसंधान; छत्रपती संभाजी महाराजांचा अपमान केल्याचा आरोप",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "protest",
+      "status": "READY",
+      "virality_score": 32.8,
+      "score_breakdown": {
+        "momentum_velocity": 3.6,
+        "convergence_freshness": 12.9,
+        "hyperlocal_proximity": 8.5,
+        "shareability_arousal": 2.8,
+        "visual_production_fit": 5.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High-arousal trigger (आरोप)",
+        "Cross-verified by 3 publishers (abpmajha, loksatta, maharashtratimes)"
+      ],
+      "risks": [],
+      "unique_publishers": 3,
+      "publishers": [
+        "abpmajha",
+        "loksatta",
+        "maharashtratimes"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "age_hours": 7.0,
+      "recommended_hook": "tape_strip_rip",
+      "recommended_voice": "male",
+      "sample_urls": [
+        {
+          "publisher": "loksatta",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbFhwc3lpaWN6cjNJOWlaTE1CTWgwMng4YWhfVTZCRm9LX0hDUWJ3ZzV4UDFZZnphZVA5NTJKSTNLSXlLeEZlSGJDajJRMzBteWtWVHVDWm9SN0pxblp6OXBwaHZSMXo2SDZOWUVFamtrbkNqcm9FUTZTa1pBTEVNMmo5ZEpuU2R6WkE0LThqTnB0T1hndjA3N2gtQ3JfNzRneWZKTWtaRU8yWnBESzgyV2dWVzJzaUdyeVhkS3ZNNTJBVTB2TzlSctIBzwFBVV95cUxNS1FkQ3FxT2lZSGRGOFFmOTAxeExXOHV5aG5Pd25ZbTZ1Q2JoOElBejlWVzNlWTJiWUhTQk5Xbi1zUzh1bE5vcGxmVHZrU2VhSXVsMkFxYW9GX01VMU5jZVJqcGFjOF9YYU5ZeEROOVRfeGNkV0ZLMEpWM1ZyR05WYUJ1RC1ocTF6a0hXOFYya0kxQ0VRb00yVkRkeVFrcFA2Y1ZoX0lNLURSRzhoLTAzcFZ3ZkdmeEdEbm5yUktTVmxtaUpPYms0c3l0S0plQnM?oc=5",
+          "title": "राऊत यांच्यावर भाजप-शिवसेनेचे शरसंधान; छत्रपती संभाजी महाराजांचा अपमान केल्याचा आरोप - Loksatta"
+        },
+        {
+          "publisher": "maharashtratimes",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRXlfdi1UanF0dTgzaGFHVGZDTFhRTGRfSUhpcG92RENFUHNCMm9VOU8zUFZCSGtibm5WLTZWTmhzaDFHb2pxbXJKQl9IZWFHQTliQThtV3QxS2ctSFNwVUdlWm5GV3I4Qlk5MmJXT1hBaElUZHlseWZkUTM5ajlzc01uX2lJejViX1A3SG1DcldVY1UxY2tNaTNtVHFtLXdHaGFIdkl6NXNyVkdYRlJVUlJOYXlGUFRpcl95ZzJSY0xtdXQ2UDhRWVBoMkdSR2FZZUlBTEwxdTVWMWgzNVdLeHJwTUhmeDZQTGNtdEVn0gHzAUFVX3lxTE1hSVBrMjhlVGMxQ1VZOXEwRmZsVXh0cVBiTGREbDJycHJsRDlETWtJUVJUNWJpTG5LVEFzbHpuRmpBSmxON2s1TnlCWmlTMVRtb011OXRLM1JqeXM2TEpxTU1aMlltMmFndnhRTVpPV2dBUmxvbUpWWXpLWUlVVFB0ZkhsV2RfOVNhVW1yNlhkRG02ZG1ydkxGZXkwYVRRQXUwMjJ6X055M3NRLUl1Y29ZZWJacGJqLWNEWVdDOUxBWXZibWN3emIxWXdQbS1oVkY4em91SldmSldHR1ZPcVNMRVRXUENvMGllc0dRTmVmMm94UQ?oc=5",
+          "title": "Sanjay Raut : छत्रपती संभाजी महाराजांचा खरंच अपमान केला का? संजय राऊत यांचं अखेर कथित वादग्रस्त वक्तव्यावर स्पष्टीकरण - "
+        },
+        {
+          "publisher": "abpmajha",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbHhSTVZUSU5ULVBVSUtRcDIyVVhtVkNGSU5yU3VMVHdSOThiZ295T2l1MV9GeDVMeU0zd1ppUXlQWEFZTC1RQlZXY3ZPbUdROF8zdTJGZENBRVJOQ081S1V0bmgwRTVPOC16OUxJWVpqNGFpS01hQy1oWlhRamVoVV9ISVhrTmlmU2xnbVRWMFA5TURHQko3MEtZdmt1aVZ4UjMyX3RTRi1hOWxOYjlyQk52cXI3UGNoeVRVaGdNSXI4OTlzalEyRExvV1FaTjJadXZzSTVyanJYTzhWdUNBUjlzY9IB6AFBVV95cUxON0VVbzJTUWJUcy1PNU1ya1RGMHp4cHUzYW54bkxRZENDdXFjaDJLM3hYTUUybkVHQ1BWdWt5UHFDWF9odm5NdndhUmJGYW5qak90d2lhRWphSW1HMW53ZGxTd0ZsWmwxeTRfcW93OGRET1hvd0wwQzZPY09rSnlqR09ZUlU0dmpKUzVIZTllT0VGSUxJMDlyZGV6cHBiWXF6eWNVejJYZTUwNUMwUE5nNGpSWlFqc210OTNDTHVoZUIxRXFySHhXeEY0LUZMRGhkUS1mbU1hblRZSkNpdmFlOGtQMDFvVlVG?oc=5",
+          "title": "Devendra Fadnavis and Sanjay Raut: छत्रपती संभाजी महाराजांचा अपमान केल्याच्या आरोपावरुन भाजपने - ABP Majha"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_e132aaa58f80",
+      "title": "सात जन्मांची साथ.. पतीच्या निधनानंतर पत्नीचा काही तासांतच मृत्यू, सलगरे येथील हृदयद्रावक घटना",
+      "region": "पश्चिम महाराष्ट्र",
+      "region_tier": "western_mh",
+      "category": "civic",
+      "status": "READY",
+      "virality_score": 32.8,
+      "score_breakdown": {
+        "momentum_velocity": 3.6,
+        "convergence_freshness": 10.2,
+        "hyperlocal_proximity": 12.0,
+        "shareability_arousal": 0.0,
+        "visual_production_fit": 7.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "Cross-verified by 3 publishers (lokmat, loksatta, pudhari)"
+      ],
+      "risks": [],
+      "unique_publishers": 3,
+      "publishers": [
+        "lokmat",
+        "loksatta",
+        "pudhari"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "age_hours": 15.4,
+      "recommended_hook": "word_lock_stack",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "lokmat",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPRndVNzNibFNaOXA0UkZxMWtZQWltbTlzeW5UeUxQX24wVGRpUDJuVWJzb1dmMmMzNElQS1VGb2FHOGxQSHNmdkNEQ0VxZU94RjV6Z3hMRm1lT1Z1a3NxMDhiT0x4S19qWUxjd0xTVEs1cVhsdjVtQ0V2ZkxDd0lQT0J4WUJYTWhMdHB0a2RWbm1BdjF4NmlQRm51V2k3LTdHSzlKbVlSY2c3OTNJWEF5UlFFX1NMeW5tTWMtYnJ1TWJzSzAxMUM5N3JYMzAzdDVqZHJqMVdWeklJUEhkU2Z0SWk5aGR6ckhSSnVERWpabk5NbUNHaXVuSFZDS21LR2I2ZmZtUXdndmJnNU1fVEJ3WFZFOHVHS0ZY0gGeAkFVX3lxTE90WHB5d2xnbFJFS3dHUjJXdk5iVW0xYXM2QU56cVpHMjVZMUxzcXFBOUZhY2txamJTak1ZbEVWR1VHSF85dzk2dnZoZzhTcU1Jdm9jTWRudDMyelRaQXBIUXJXdTJXRGppVHlRU3J2LXZSbmxUbUdjVUxVZkk4NV9kTjR4QWNEYlNCOUJVYndjXy1lU252TWpUMTJjazBYOVpvMVVCMDI2aG5SUmRFc1N1WTduVDJpYlEtSE02UE1IbDNPRHBIVWh5V0laWlJMM2szY3NFNG5jOEVaNGViXzJQck9zYzFjcmdMT3BWY0ZSNndJQVpSX19vRlhVZmRaYk5KVXIzTXNwUFEyd2tVZk1PWjV6SzNXT25qQmJnMlE?oc=5",
+          "title": "Sangli News: सात जन्मांची साथ.. पतीच्या निधनानंतर पत्नीचा काही तासांतच मृत्यू, सलगरे येथील हृदयद्रावक घटना - Lokmat.com"
+        },
+        {
+          "publisher": "pudhari",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSlVUXzNmV2gyLWgxYmFTVHFnSE5iM1NCTHVnLW5uVFdQenF3ODJJS0dnaTNnWEZZXzRjWGI1ZDYtOGpudzYxWXpJbURrRDBZZjBoeXRHOE1kTjQtUTJLQ0VtWXZkVmFLdGRMYmhpb2prTS1NUDF3bzVmcl9Ea0ctRFU0VGpHRmNrcmU5VVJzaVVvQ0hQTDRqLXpHTXNfTmFRTGpsX3o5ZDNOby1jSG5tdA?oc=5",
+          "title": "Sangli News : पतीच्या निधनानंतर अडीच तासांत पत्नीचेही निधन - Pudhari"
+        },
+        {
+          "publisher": "loksatta",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY0R5QTlVU0lQeWpjajJkb1hjRFRlUzQ2YmplTHlTaEhNTklqSkN0Q0Y5LVFpZ20zTnlhSEJRcVBHRGNVeGlOT0hQX3JVY2J2Qmt6cUFxa2dMY0dlUmQ5N04xOXU0akl2Y3N6NngwWFpBMGlmemdXVTdYWXFfeEZlbWF5Z3NWckx3dWt6enF4alVyV0tUQ1JZR2s3b9IBogFBVV95cUxObW1hb3hzclA3SUlaa0E3YzFtaWdyYnQ0akh0bV93T19tcnJFTlNEbFhVczNCTGZVY3JMd1RBZnAxdDJyeFJUOGFKM2pabUVnZGg5YXVQYWNnNnJmM0h1elNfWkNWWEZfd2lVS0dUS2RMVVdHcG9SZUxWVkFMMlNTR0NGT0dtNkYzU3FRWWQ5SEpZSC1RTXpURmdNYm16UjY1M1E?oc=5",
+          "title": "सांगली : पतीच्या निधनानंतर अवघ्या अडीच तासात पत्नीचा मृत्यू - Loksatta"
+        }
+      ]
+    },
+    {
       "cluster_id": "cl_14633f6b80d8",
       "title": "शेख हसीना बांगलादेशच्या सीमेवर पोहचताच जमावाकडून दगडफेक…",
       "region": "भारत / इतर",
       "region_tier": "india",
       "category": "civic",
       "status": "READY",
-      "virality_score": 32.8,
+      "virality_score": 32.6,
       "score_breakdown": {
         "momentum_velocity": 9.9,
-        "convergence_freshness": 12.9,
+        "convergence_freshness": 12.7,
         "hyperlocal_proximity": 4.0,
         "shareability_arousal": 0.0,
         "visual_production_fit": 6.0,
@@ -2564,7 +2582,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 12.4,
+      "age_hours": 13.1,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -2601,10 +2619,10 @@
       "region_tier": "kolhapur",
       "category": "culture",
       "status": "READY",
-      "virality_score": 32.8,
+      "virality_score": 32.6,
       "score_breakdown": {
         "momentum_velocity": 1.8,
-        "convergence_freshness": 7.0,
+        "convergence_freshness": 6.8,
         "hyperlocal_proximity": 15.0,
         "shareability_arousal": 0.0,
         "visual_production_fit": 9.0,
@@ -2623,7 +2641,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 9.6,
+      "age_hours": 10.2,
       "recommended_hook": "headline_curtain_split",
       "recommended_voice": "female",
       "sample_urls": [
@@ -2648,10 +2666,10 @@
       "region_tier": "maharashtra",
       "category": "protest",
       "status": "READY",
-      "virality_score": 32.7,
+      "virality_score": 32.4,
       "score_breakdown": {
         "momentum_velocity": 6.4,
-        "convergence_freshness": 10.3,
+        "convergence_freshness": 10.0,
         "hyperlocal_proximity": 8.5,
         "shareability_arousal": 2.5,
         "visual_production_fit": 5.0,
@@ -2669,7 +2687,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 3.7,
+      "age_hours": 4.4,
       "recommended_hook": "tape_strip_rip",
       "recommended_voice": "male",
       "sample_urls": [
@@ -2694,10 +2712,10 @@
       "region_tier": "kolhapur",
       "category": "civic",
       "status": "READY",
-      "virality_score": 32.3,
+      "virality_score": 32.2,
       "score_breakdown": {
         "momentum_velocity": 1.8,
-        "convergence_freshness": 8.5,
+        "convergence_freshness": 8.4,
         "hyperlocal_proximity": 15.0,
         "shareability_arousal": 0.0,
         "visual_production_fit": 7.0,
@@ -2716,7 +2734,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 9.0,
+      "age_hours": 9.6,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -2741,10 +2759,10 @@
       "region_tier": "maharashtra",
       "category": "policy",
       "status": "READY",
-      "virality_score": 32.2,
+      "virality_score": 31.9,
       "score_breakdown": {
         "momentum_velocity": 6.4,
-        "convergence_freshness": 10.3,
+        "convergence_freshness": 10.0,
         "hyperlocal_proximity": 8.5,
         "shareability_arousal": 0.0,
         "visual_production_fit": 7.0,
@@ -2762,7 +2780,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 3.7,
+      "age_hours": 4.3,
       "recommended_hook": "doc_keyline",
       "recommended_voice": "female",
       "sample_urls": [
@@ -2787,10 +2805,10 @@
       "region_tier": "maharashtra",
       "category": "civic",
       "status": "READY",
-      "virality_score": 31.9,
+      "virality_score": 31.7,
       "score_breakdown": {
         "momentum_velocity": 6.4,
-        "convergence_freshness": 10.0,
+        "convergence_freshness": 9.8,
         "hyperlocal_proximity": 8.5,
         "shareability_arousal": 0.0,
         "visual_production_fit": 7.0,
@@ -2808,7 +2826,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 4.2,
+      "age_hours": 4.9,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -2833,10 +2851,10 @@
       "region_tier": "kolhapur",
       "category": "civic",
       "status": "READY",
-      "virality_score": 31.6,
+      "virality_score": 31.5,
       "score_breakdown": {
         "momentum_velocity": 1.8,
-        "convergence_freshness": 7.8,
+        "convergence_freshness": 7.7,
         "hyperlocal_proximity": 15.0,
         "shareability_arousal": 0.0,
         "visual_production_fit": 7.0,
@@ -2855,7 +2873,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 11.9,
+      "age_hours": 12.6,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -2880,10 +2898,10 @@
       "region_tier": "india",
       "category": "alert",
       "status": "READY",
-      "virality_score": 31.1,
+      "virality_score": 31.0,
       "score_breakdown": {
         "momentum_velocity": 3.6,
-        "convergence_freshness": 10.5,
+        "convergence_freshness": 10.4,
         "hyperlocal_proximity": 4.0,
         "shareability_arousal": 8.0,
         "visual_production_fit": 5.0,
@@ -2903,7 +2921,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 14.1,
+      "age_hours": 14.7,
       "recommended_hook": "radar_lock_alert",
       "recommended_voice": "female",
       "sample_urls": [
@@ -2934,10 +2952,10 @@
       "region_tier": "western_mh",
       "category": "rural",
       "status": "READY",
-      "virality_score": 30.8,
+      "virality_score": 30.7,
       "score_breakdown": {
         "momentum_velocity": 1.8,
-        "convergence_freshness": 7.2,
+        "convergence_freshness": 7.1,
         "hyperlocal_proximity": 12.0,
         "shareability_arousal": 2.8,
         "visual_production_fit": 7.0,
@@ -2956,7 +2974,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 15.8,
+      "age_hours": 16.5,
       "recommended_hook": "callout_odometer",
       "recommended_voice": "female",
       "sample_urls": [
@@ -2981,10 +2999,10 @@
       "region_tier": "maharashtra",
       "category": "protest",
       "status": "READY",
-      "virality_score": 30.2,
+      "virality_score": 30.0,
       "score_breakdown": {
         "momentum_velocity": 1.8,
-        "convergence_freshness": 9.3,
+        "convergence_freshness": 9.1,
         "hyperlocal_proximity": 8.5,
         "shareability_arousal": 5.6,
         "visual_production_fit": 5.0,
@@ -3003,7 +3021,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 6.3,
+      "age_hours": 6.9,
       "recommended_hook": "tape_strip_rip",
       "recommended_voice": "male",
       "sample_urls": [
@@ -3028,10 +3046,10 @@
       "region_tier": "kolhapur",
       "category": "culture",
       "status": "READY",
-      "virality_score": 30.0,
+      "virality_score": 29.9,
       "score_breakdown": {
         "momentum_velocity": 1.8,
-        "convergence_freshness": 6.2,
+        "convergence_freshness": 6.1,
         "hyperlocal_proximity": 15.0,
         "shareability_arousal": 0.0,
         "visual_production_fit": 7.0,
@@ -3050,7 +3068,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 14.4,
+      "age_hours": 15.1,
       "recommended_hook": "headline_curtain_split",
       "recommended_voice": "female",
       "sample_urls": [
@@ -3075,10 +3093,10 @@
       "region_tier": "maharashtra",
       "category": "civic",
       "status": "READY",
-      "virality_score": 29.9,
+      "virality_score": 29.6,
       "score_breakdown": {
         "momentum_velocity": 3.6,
-        "convergence_freshness": 12.8,
+        "convergence_freshness": 12.5,
         "hyperlocal_proximity": 8.5,
         "shareability_arousal": 0.0,
         "visual_production_fit": 5.0,
@@ -3097,7 +3115,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 7.1,
+      "age_hours": 7.8,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -3122,16 +3140,63 @@
       ]
     },
     {
+      "cluster_id": "cl_dac2cd19c4dd",
+      "title": "वृद्धेला बोलण्यात गुंतवून पावणे दोन तोळ्यांची बोरमाळ लंपास",
+      "region": "कोल्हापूर • महाराष्ट्र",
+      "region_tier": "kolhapur",
+      "category": "civic",
+      "status": "READY",
+      "virality_score": 29.5,
+      "score_breakdown": {
+        "momentum_velocity": 1.8,
+        "convergence_freshness": 5.7,
+        "hyperlocal_proximity": 15.0,
+        "shareability_arousal": 0.0,
+        "visual_production_fit": 7.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "Cross-verified by 2 publishers (pudhari, snewskolhapur)",
+        "Hyperlocal Kolhapur audience match"
+      ],
+      "risks": [],
+      "unique_publishers": 2,
+      "publishers": [
+        "pudhari",
+        "snewskolhapur"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "age_hours": 35.8,
+      "recommended_hook": "word_lock_stack",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "snewskolhapur",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XYmt0MWc1em1VVXBTOGJ0UzJTVVVWdWdDUUFoU1VTTUsxQWtsQm04WllZQm1vd1NNZ1pZQkNXYmFOb1RhU0Z5R1Zncw?oc=5",
+          "title": "वृद्धेला बोलण्यात गुंतवून पावणे दोन तोळ्यांची बोरमाळ लंपास - snewskolhapur.com"
+        },
+        {
+          "publisher": "pudhari",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTFhjV0tyVkQtamhlUjMtc3ZrNUV2SXlLV2ZtejZLTnJCVjNOc0dSWUg2YUFWaXI5N3RnQTF2dG1MWFdmVXJkN2psSVZ2aWJienZXX2ZFeG1tMlI1S1NsZmJSVlktMkhhd2U3ZmhhenRqNTdlaExOZVpEd1lVYmZmd3FVeDd0dU51QUU0TzNvRE1ZVk55WDBIdll0ZGw4M0JVUkwzWEt5Tk1Dc1pRY2FsUlBrbjNVV3hackc3VENPdw?oc=5",
+          "title": "Gold Necklace Theft | बोलण्यात गुंतवून वृद्ध महिलेची बोरमाळ लंपास - Pudhari"
+        }
+      ]
+    },
+    {
       "cluster_id": "cl_6122d2173ba3",
       "title": "Sanjay Raut On Chhatrapati Sambhaji Maharaj | 'गद्दारी'वरून विधान संजय राऊतांवर प्रहार",
       "region": "महाराष्ट्र",
       "region_tier": "maharashtra",
       "category": "civic",
       "status": "READY",
-      "virality_score": 29.7,
+      "virality_score": 29.4,
       "score_breakdown": {
         "momentum_velocity": 6.4,
-        "convergence_freshness": 9.8,
+        "convergence_freshness": 9.5,
         "hyperlocal_proximity": 8.5,
         "shareability_arousal": 0.0,
         "visual_production_fit": 5.0,
@@ -3149,7 +3214,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 4.9,
+      "age_hours": 5.6,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -3174,10 +3239,10 @@
       "region_tier": "maharashtra",
       "category": "protest",
       "status": "READY",
-      "virality_score": 29.6,
+      "virality_score": 29.4,
       "score_breakdown": {
         "momentum_velocity": 1.8,
-        "convergence_freshness": 8.7,
+        "convergence_freshness": 8.5,
         "hyperlocal_proximity": 8.5,
         "shareability_arousal": 5.6,
         "visual_production_fit": 5.0,
@@ -3196,7 +3261,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 8.4,
+      "age_hours": 9.1,
       "recommended_hook": "tape_strip_rip",
       "recommended_voice": "male",
       "sample_urls": [
@@ -3211,53 +3276,6 @@
           "platform": "web",
           "url": "https://www.tv9marathi.com/videos/bjp-protests-sanjay-rauts-gaddar-remarks-on-chhatrapati-sambhaji-maharaj-1838627.html",
           "title": "BJP Protest Against Sanjay Raut : संजय राऊतांच्या पोस्टरला मुंबईत काळं फासलं, कोल्हापुरात जोडे मारले; छत्रपती संभाजी महा"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_dac2cd19c4dd",
-      "title": "वृद्धेला बोलण्यात गुंतवून पावणे दोन तोळ्यांची बोरमाळ लंपास",
-      "region": "कोल्हापूर • महाराष्ट्र",
-      "region_tier": "kolhapur",
-      "category": "civic",
-      "status": "READY",
-      "virality_score": 29.6,
-      "score_breakdown": {
-        "momentum_velocity": 1.8,
-        "convergence_freshness": 5.8,
-        "hyperlocal_proximity": 15.0,
-        "shareability_arousal": 0.0,
-        "visual_production_fit": 7.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "Cross-verified by 2 publishers (pudhari, snewskolhapur)",
-        "Hyperlocal Kolhapur audience match"
-      ],
-      "risks": [],
-      "unique_publishers": 2,
-      "publishers": [
-        "pudhari",
-        "snewskolhapur"
-      ],
-      "platforms": [
-        "web"
-      ],
-      "age_hours": 35.2,
-      "recommended_hook": "word_lock_stack",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "snewskolhapur",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XYmt0MWc1em1VVXBTOGJ0UzJTVVVWdWdDUUFoU1VTTUsxQWtsQm04WllZQm1vd1NNZ1pZQkNXYmFOb1RhU0Z5R1Zncw?oc=5",
-          "title": "वृद्धेला बोलण्यात गुंतवून पावणे दोन तोळ्यांची बोरमाळ लंपास - snewskolhapur.com"
-        },
-        {
-          "publisher": "pudhari",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTFhjV0tyVkQtamhlUjMtc3ZrNUV2SXlLV2ZtejZLTnJCVjNOc0dSWUg2YUFWaXI5N3RnQTF2dG1MWFdmVXJkN2psSVZ2aWJienZXX2ZFeG1tMlI1S1NsZmJSVlktMkhhd2U3ZmhhenRqNTdlaExOZVpEd1lVYmZmd3FVeDd0dU51QUU0TzNvRE1ZVk55WDBIdll0ZGw4M0JVUkwzWEt5Tk1Dc1pRY2FsUlBrbjNVV3hackc3VENPdw?oc=5",
-          "title": "Gold Necklace Theft | बोलण्यात गुंतवून वृद्ध महिलेची बोरमाळ लंपास - Pudhari"
         }
       ]
     },
@@ -3290,7 +3308,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 13.0,
+      "age_hours": 13.6,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -3315,10 +3333,10 @@
       "region_tier": "maharashtra",
       "category": "scam",
       "status": "READY",
-      "virality_score": 29.0,
+      "virality_score": 28.9,
       "score_breakdown": {
         "momentum_velocity": 1.8,
-        "convergence_freshness": 5.7,
+        "convergence_freshness": 5.6,
         "hyperlocal_proximity": 8.5,
         "shareability_arousal": 6.0,
         "visual_production_fit": 7.0,
@@ -3337,7 +3355,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 39.1,
+      "age_hours": 39.8,
       "recommended_hook": "callout_odometer",
       "recommended_voice": "male",
       "sample_urls": [
@@ -3385,7 +3403,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 16.7,
+      "age_hours": 17.3,
       "recommended_hook": "spotlight_dossier",
       "recommended_voice": "male",
       "sample_urls": [
@@ -3433,7 +3451,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 28.6,
+      "age_hours": 29.3,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -3458,10 +3476,10 @@
       "region_tier": "western_mh",
       "category": "civic",
       "status": "READY",
-      "virality_score": 27.8,
+      "virality_score": 27.7,
       "score_breakdown": {
         "momentum_velocity": 1.8,
-        "convergence_freshness": 7.0,
+        "convergence_freshness": 6.9,
         "hyperlocal_proximity": 12.0,
         "shareability_arousal": 0.0,
         "visual_production_fit": 7.0,
@@ -3479,7 +3497,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 16.8,
+      "age_hours": 17.5,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -3504,10 +3522,10 @@
       "region_tier": "india",
       "category": "civic",
       "status": "READY",
-      "virality_score": 27.0,
+      "virality_score": 26.8,
       "score_breakdown": {
         "momentum_velocity": 6.3,
-        "convergence_freshness": 7.9,
+        "convergence_freshness": 7.7,
         "hyperlocal_proximity": 4.0,
         "shareability_arousal": 2.8,
         "visual_production_fit": 6.0,
@@ -3528,7 +3546,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 11.7,
+      "age_hours": 12.4,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -3547,16 +3565,62 @@
       ]
     },
     {
+      "cluster_id": "cl_0289ae1b5fd6",
+      "title": "अमेरिकेचा क्युबावर हल्ला; क्षेपणास्त्र कार्यक्रमाला लक्ष्य केल्याचा ट्रम्प यांचा दावा; जगभरातून निषेध",
+      "region": "भारत / इतर",
+      "region_tier": "india",
+      "category": "civic",
+      "status": "READY",
+      "virality_score": 26.1,
+      "score_breakdown": {
+        "momentum_velocity": 6.4,
+        "convergence_freshness": 10.7,
+        "hyperlocal_proximity": 4.0,
+        "shareability_arousal": 0.0,
+        "visual_production_fit": 5.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "Cross-verified by 2 publishers (loksatta, saamtv)"
+      ],
+      "risks": [],
+      "unique_publishers": 2,
+      "publishers": [
+        "loksatta",
+        "saamtv"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "age_hours": 2.6,
+      "recommended_hook": "word_lock_stack",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "loksatta",
+          "platform": "web",
+          "url": "https://www.loksatta.com/desh-videsh/us-strikes-cuba-missile-program-trump-amy-95-6352009/",
+          "title": "अमेरिकेचा क्युबावर हल्ला; क्षेपणास्त्र कार्यक्रमाला लक्ष्य केल्याचा ट्रम्प यांचा दावा; जगभरातून निषेध"
+        },
+        {
+          "publisher": "saamtv",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQMDRmVnRXN0wwQnVUZ3VaZmMycmVZRHF2bEh3dnNVeE1LX013R3oxQW9FV2R4N2YwMEwwYVZKYzdrNUpzdzE2SHBCdHpYejY0eU1oM2lPeE83V0hRZGQteUNFQ3JQVmNCbG9OOVV2ME1BTkZYenR1S3JnRkNHYlJJWE1kZmJ1bVkzRnBGZjRCS3liYzhLMEE0Z1ZiaWc5RGZ5WTVaWVZRQ0JQVXpuc0xZS1dfWjZMLWZOUl8tdkc2U2dtMEZPaTI4aDY2c3hpTG0zWHBjMVFDSUppZ3dvNmVFbFVmX3JxZWFyVzFJTTJwMFhGTDRKVjJCYkxZRl9FMjFIVVRVdTNZMFlaMXJCUGtxSWRDblY0VWlZLU5QdUJYOXBXYXdKRXpodmVfZHZWeURYbUhianlhNHpPQdIBxwJBVV95cUxPcXFiV2xsZUVwZjNZcjNDcC1OV1lvVVFUMUVKX3dxUFJVTmF3cFQ1c0lEbmk0OGtNYktzWUJRVDY1eF9hVW9fN2RRZmNmSURWcEhyZWYtQURBRnQydVFnWDRHQjR1UF9qTHlLUUY5Zkc1MUJXbjllUWwxQXJTeVJ4WThDcmpBc0pJbkw1WTMzRlFFbVdydTlWaS04MlYwRmNEZGxmLTZLbWFpVnlFaUhEV3pHMWtoWExxbVdQakF3QWtvTW52RnJlT3ZpellaYkRrQ19UYmQzYTg1TzQybnJDWkxCMC1JbHlSUmFPUmNFUGRnWjVqTjJUZFdFVElHVGZQbS1hb2h5b3M3aXhNQW1XUXpLZTlxaHgxdVRERnRmSkNrV2ZYdl8yeEw5RktEMFJQbVE5c2RZVlQ4QTZuSm11R0JLZDhrZjg?oc=5",
+          "title": "क्युबावर अमेरिकेचा लष्करी हल्ला; डोनाल्ड ट्रम्प यांचा मोठा दावा - Saam Tv"
+        }
+      ]
+    },
+    {
       "cluster_id": "cl_6b64d7a95c83",
       "title": "साताऱ्यातील औंध उपसा सिंचन योजनेला 493 कोटींची प्रशासकीय मान्यता: खटाव तालुक्यातील 21 गावांचा पाणीप्रश्न सु...",
       "region": "भारत / इतर",
       "region_tier": "india",
       "category": "scam",
       "status": "READY",
-      "virality_score": 26.1,
+      "virality_score": 25.9,
       "score_breakdown": {
         "momentum_velocity": 1.8,
-        "convergence_freshness": 7.8,
+        "convergence_freshness": 7.6,
         "hyperlocal_proximity": 4.0,
         "shareability_arousal": 5.5,
         "visual_production_fit": 7.0,
@@ -3575,7 +3639,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 6.2,
+      "age_hours": 6.9,
       "recommended_hook": "callout_odometer",
       "recommended_voice": "male",
       "sample_urls": [
@@ -3600,10 +3664,10 @@
       "region_tier": "india",
       "category": "scam",
       "status": "READY",
-      "virality_score": 26.1,
+      "virality_score": 25.9,
       "score_breakdown": {
         "momentum_velocity": 1.8,
-        "convergence_freshness": 7.8,
+        "convergence_freshness": 7.6,
         "hyperlocal_proximity": 4.0,
         "shareability_arousal": 5.5,
         "visual_production_fit": 7.0,
@@ -3622,7 +3686,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 12.3,
+      "age_hours": 13.0,
       "recommended_hook": "callout_odometer",
       "recommended_voice": "male",
       "sample_urls": [
@@ -3637,52 +3701,6 @@
           "platform": "web",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQanN6bUxDcER1c0FpcEZvXzlSTzhMWFkzdG43UndlS2o5T2czS1RmdUVUdEVzWjdOVDRGc0E4ZnFleWd6Wk0ydEkwQlVhVFB2azVZLVNwYmgzUXE3NFlRelYxVlVuYVpsTFd2Sjl0dGNBMTNnYXprN1p0SDBBTjN1MFlsUm9Dei1NazZJNnVMQjVPTFpiM3NuUVJNV2Fkb2RHbHM0cmFQYktqQ0p6aVg2RmJZbHc1UVpuSlkxYUJpWE53VVFES3lzMmJ2bw?oc=5",
           "title": "IPL 2027: प्रीती झिंटाच्या PBKSचा १८ कोटींचा 'डाव' फसला? हार्दिक पांड्याबाबत आली धडकी भरवणारी अपडेट - Lokmat.com"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_82355e0d363b",
-      "title": "मुंबईच्या अंधेरी उड्डाणपुलावर भीषण साखळी अपघात; एकापाठोपाठ 7 गाड्या एकमेकांवर आदळल्या, सुदैवाने जीवितहानी नाही",
-      "region": "महाराष्ट्र",
-      "region_tier": "maharashtra",
-      "category": "civic",
-      "status": "READY",
-      "virality_score": 25.9,
-      "score_breakdown": {
-        "momentum_velocity": 1.8,
-        "convergence_freshness": 8.6,
-        "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 0.0,
-        "visual_production_fit": 7.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "Cross-verified by 2 publishers (ndtvmarathi, tv9marathi)"
-      ],
-      "risks": [],
-      "unique_publishers": 2,
-      "publishers": [
-        "ndtvmarathi",
-        "tv9marathi"
-      ],
-      "platforms": [
-        "web"
-      ],
-      "age_hours": 8.8,
-      "recommended_hook": "word_lock_stack",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "tv9marathi",
-          "platform": "web",
-          "url": "https://www.tv9marathi.com/videos/andheri-flyover-accident-seven-vehicles-collide-on-western-express-highway-no-injuries-1838685.html",
-          "title": "Andheri Flyover Accident : मुंबईच्या अंधेरी उड्डाणपुलावर भीषण साखळी अपघात; एकापाठोपाठ 7 गाड्या एकमेकांवर आदळल्या, सुदैवा"
-        },
-        {
-          "publisher": "ndtvmarathi",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORTQwQ1RjQ25PbFFET1JNZjVtNmFsX3NqeGZpb1RHRDJRT3NlZHZzU1ZlQmQ5SlctUlA0eENYeTVyS3JFQklOaE9kMWRLYnVMTEQwOU5OSUZvcE1LX1ZOSlVIWkpvNDYxa1RGSG9CV2VxU1ZfM0trRTlxdTc1cDR6azh4RnBYN3RjT2pRS3U1UTFEemFQX0xMV19MQUVfc1NKUlAtUEJYTnRpOVFRdXRBSmVrV2lFcFk?oc=5",
-          "title": "Video | Mumbai Accident | अंधेरी उड्डाणपुलावर सात वाहनांचा विचित्र अपघात, गाड्या एकमेकांवर आदळल्या | NDTV - NDTV Marathi"
         }
       ]
     },
@@ -3715,7 +3733,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 37.0,
+      "age_hours": 37.7,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -3734,16 +3752,62 @@
       ]
     },
     {
+      "cluster_id": "cl_82355e0d363b",
+      "title": "मुंबईच्या अंधेरी उड्डाणपुलावर भीषण साखळी अपघात; एकापाठोपाठ 7 गाड्या एकमेकांवर आदळल्या, सुदैवाने जीवितहानी नाही",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "civic",
+      "status": "READY",
+      "virality_score": 25.7,
+      "score_breakdown": {
+        "momentum_velocity": 1.8,
+        "convergence_freshness": 8.4,
+        "hyperlocal_proximity": 8.5,
+        "shareability_arousal": 0.0,
+        "visual_production_fit": 7.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "Cross-verified by 2 publishers (ndtvmarathi, tv9marathi)"
+      ],
+      "risks": [],
+      "unique_publishers": 2,
+      "publishers": [
+        "ndtvmarathi",
+        "tv9marathi"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "age_hours": 9.5,
+      "recommended_hook": "word_lock_stack",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "tv9marathi",
+          "platform": "web",
+          "url": "https://www.tv9marathi.com/videos/andheri-flyover-accident-seven-vehicles-collide-on-western-express-highway-no-injuries-1838685.html",
+          "title": "Andheri Flyover Accident : मुंबईच्या अंधेरी उड्डाणपुलावर भीषण साखळी अपघात; एकापाठोपाठ 7 गाड्या एकमेकांवर आदळल्या, सुदैवा"
+        },
+        {
+          "publisher": "ndtvmarathi",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORTQwQ1RjQ25PbFFET1JNZjVtNmFsX3NqeGZpb1RHRDJRT3NlZHZzU1ZlQmQ5SlctUlA0eENYeTVyS3JFQklOaE9kMWRLYnVMTEQwOU5OSUZvcE1LX1ZOSlVIWkpvNDYxa1RGSG9CV2VxU1ZfM0trRTlxdTc1cDR6azh4RnBYN3RjT2pRS3U1UTFEemFQX0xMV19MQUVfc1NKUlAtUEJYTnRpOVFRdXRBSmVrV2lFcFk?oc=5",
+          "title": "Video | Mumbai Accident | अंधेरी उड्डाणपुलावर सात वाहनांचा विचित्र अपघात, गाड्या एकमेकांवर आदळल्या | NDTV - NDTV Marathi"
+        }
+      ]
+    },
+    {
       "cluster_id": "cl_bec6aafe9d57",
       "title": "एकनाथ शिंदेंचे आमदार उद्धव ठाकरेंच्या संपर्कात? सत्तेला लाथ मारण्याची बच्चू कडूंची भाषा; वाचा आजच्या ५ घडामोडी…",
       "region": "महाराष्ट्र",
       "region_tier": "maharashtra",
       "category": "civic",
       "status": "READY",
-      "virality_score": 25.6,
+      "virality_score": 25.5,
       "score_breakdown": {
         "momentum_velocity": 1.8,
-        "convergence_freshness": 8.3,
+        "convergence_freshness": 8.2,
         "hyperlocal_proximity": 8.5,
         "shareability_arousal": 0.0,
         "visual_production_fit": 7.0,
@@ -3761,7 +3825,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 9.8,
+      "age_hours": 10.5,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -3786,10 +3850,10 @@
       "region_tier": "india",
       "category": "crime",
       "status": "READY",
-      "virality_score": 25.6,
+      "virality_score": 25.5,
       "score_breakdown": {
         "momentum_velocity": 1.8,
-        "convergence_freshness": 7.0,
+        "convergence_freshness": 6.9,
         "hyperlocal_proximity": 4.0,
         "shareability_arousal": 5.8,
         "visual_production_fit": 7.0,
@@ -3809,7 +3873,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 17.0,
+      "age_hours": 17.6,
       "recommended_hook": "spotlight_dossier",
       "recommended_voice": "male",
       "sample_urls": [
@@ -3824,59 +3888,6 @@
           "platform": "web",
           "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPS0JQS0xFSllUaTJYOC1mWVpkcmVBbFZoNFpfQnViSmFQR2JTYzN1bnBsdXR5bzFyLWE5YXlVdUNVYll5U3ppZEd0Szh2TUlmVHNDU0FxaFlaSU5zRVJPeE43bTMxc0czcEtxN3lMYS04OVlhbXM3XzZ3eVlkcjlUUGNkM2pBWGpQcDJyY2daRkJ5X09fY3ktY3ZMdk5hRVNFTGtqOTE1MXFuR0l6MGtnUE5kZjlQTHlDc0dpOEhvNE15V0pkSlBUOUJJWWN1elYtVFlWZEs5b1BvSzFXTmlZOWVlSTVGeDRHRUxpVHNYONIB9AFBVV95cUxPSEl2RV82N2tEa2pyN3Nna2FFZ0psQU51SWw0ajg5N002MElsV1p4aktBTFlVeGpsaklxMkJfb1J5eWdhRnJZaUlnTkxhWjdRVWg0dnlURnlwOUZFaEdDcnYzQ0oxcFRTX3FFaVQ1enU2Z3RkaG1rU0NGZnN6UEFGODJrNFhLUHU1SjRRVjV1dmxZZzl0NmhFVG1SSW00Rk4wX0k4T0JwLV9lbmlITDM4RzBIME54WkJBOXVzUVdaME1ybHhJNDFpX3AyOE5MV19VXzVOY081c0VXbWRMRkNyQTg2UTVaS09OUFFTT2tCOG9LM3la?oc=5",
           "title": "भारतातच शेख हसीनांच्या हत्येचा रचलेला कट! बांग्लादेश सीमेजवळ तिघांना अटक, कट उधळला; मोबाईलमध्ये सापडली खळबळजनक गोष्ट - Z"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_3f0ee395ba84",
-      "title": "दिग्दर्शक रमेश सिप्पी यांना ‘पद्मपाणि पुरस्कार’ जाहीर",
-      "region": "भारत / इतर",
-      "region_tier": "india",
-      "category": "civic",
-      "status": "READY",
-      "virality_score": 25.4,
-      "score_breakdown": {
-        "momentum_velocity": 3.6,
-        "convergence_freshness": 12.8,
-        "hyperlocal_proximity": 4.0,
-        "shareability_arousal": 0.0,
-        "visual_production_fit": 5.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "Cross-verified by 3 publishers (loksatta, pudhari, sakal)"
-      ],
-      "risks": [],
-      "unique_publishers": 3,
-      "publishers": [
-        "loksatta",
-        "pudhari",
-        "sakal"
-      ],
-      "platforms": [
-        "web"
-      ],
-      "age_hours": 7.2,
-      "recommended_hook": "word_lock_stack",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "sakal",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORnlpMGl4UC1zT0pFb1FNaC1MbXY3LXctd284NWRiS3A4Qlc0TE55ZUJ5QmpYallQTkRMOGFQSHdMVnhrc3V5cDFoTGdiR2YtUzZCQVBxVTViekN2Vm9rRGtrYk1mMC1NWkhfdlhoY3ZZeC1FUVNHYlpIa1N1N055YVB2SkhhbmFMWDV0T3JCcG1ISWt1ejB5YnJTeHdZcmdTZW5XRTdFM2FVMUhyX2tBZkpnYno0aVhWVXc?oc=5",
-          "title": "Ramesh Sippy : दिग्दर्शक रमेश सिप्पी यांना ‘पद्मपाणि पुरस्कार’ जाहीर - Esakal"
-        },
-        {
-          "publisher": "loksatta",
-          "platform": "web",
-          "url": "https://www.loksatta.com/aurangabad/ramesh-sippy-padmapani-award-ajanta-ellora-international-film-festival-2027-news-css-98-6351756/",
-          "title": "Ramesh Sippy Padmapani Award: दिग्दर्शक व निर्माते रमेश सिप्पी यांना यंदाचा पद्मपाणि पुरस्कार जाहीर"
-        },
-        {
-          "publisher": "pudhari",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOMThwbUw2czFQU1lVSWhTczh3cUp3VWJZbUhIMWpsMlQ4Q3IweGhvRGQxQTJRUnRKZ3l3ak1Gdnp5U0RCZTBPcG0wRmFQRjc3QklTWVJkUF9RZllITkFZaWUzeE1rZkZPT0todXc2Q2otaENoakc3dTYycklhREJ1RnJQS2VxU0hjS0luTVN0NHZBMU5hV2NBSGlLZjFGbW9fbW1RMVlHQmZXcEJ4MlJObWhiT2J0WktkT3ZHWUlCdmsyZVJ6TTVGNFgtTEVpTlBEWXJzTXF4YkRLNU9tbHBKclA5dFBrMlFvOVFjU0NzSU4xUHZrT090R2VEZ2tWRWhTUnZ3YjlyR3M4MzlBbWRhYkNDdE5DN1daUWxrTE84TTUybGtteDRBQWhIazlMUQ?oc=5",
-          "title": "Padmapani Award : ज्येष्ठ भारतीय चित्रपट दिग्दर्शक व निर्माते रमेश सिप्पी यांना यंदाचा पद्मपाणि पुरस्कार जाहीर - Pudhari"
         }
       ]
     },
@@ -3909,7 +3920,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 16.7,
+      "age_hours": 17.4,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -3928,16 +3939,69 @@
       ]
     },
     {
-      "cluster_id": "cl_a763bd24328b",
-      "title": "Javed Akhtar: 'धुरंधर' प्रोपगंडा नाही, या नक्कीच काहीतरी सत्य असेल', नसीरुद्दीन शाह यांच्यावर जावेद अख्तर यांचा पलटवार",
+      "cluster_id": "cl_3f0ee395ba84",
+      "title": "दिग्दर्शक रमेश सिप्पी यांना ‘पद्मपाणि पुरस्कार’ जाहीर",
       "region": "भारत / इतर",
       "region_tier": "india",
       "category": "civic",
       "status": "READY",
       "virality_score": 25.1,
       "score_breakdown": {
+        "momentum_velocity": 3.6,
+        "convergence_freshness": 12.5,
+        "hyperlocal_proximity": 4.0,
+        "shareability_arousal": 0.0,
+        "visual_production_fit": 5.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "Cross-verified by 3 publishers (loksatta, pudhari, sakal)"
+      ],
+      "risks": [],
+      "unique_publishers": 3,
+      "publishers": [
+        "loksatta",
+        "pudhari",
+        "sakal"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "age_hours": 7.9,
+      "recommended_hook": "word_lock_stack",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "sakal",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORnlpMGl4UC1zT0pFb1FNaC1MbXY3LXctd284NWRiS3A4Qlc0TE55ZUJ5QmpYallQTkRMOGFQSHdMVnhrc3V5cDFoTGdiR2YtUzZCQVBxVTViekN2Vm9rRGtrYk1mMC1NWkhfdlhoY3ZZeC1FUVNHYlpIa1N1N055YVB2SkhhbmFMWDV0T3JCcG1ISWt1ejB5YnJTeHdZcmdTZW5XRTdFM2FVMUhyX2tBZkpnYno0aVhWVXc?oc=5",
+          "title": "Ramesh Sippy : दिग्दर्शक रमेश सिप्पी यांना ‘पद्मपाणि पुरस्कार’ जाहीर - Esakal"
+        },
+        {
+          "publisher": "loksatta",
+          "platform": "web",
+          "url": "https://www.loksatta.com/aurangabad/ramesh-sippy-padmapani-award-ajanta-ellora-international-film-festival-2027-news-css-98-6351756/",
+          "title": "Ramesh Sippy Padmapani Award: दिग्दर्शक व निर्माते रमेश सिप्पी यांना यंदाचा पद्मपाणि पुरस्कार जाहीर"
+        },
+        {
+          "publisher": "pudhari",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOMThwbUw2czFQU1lVSWhTczh3cUp3VWJZbUhIMWpsMlQ4Q3IweGhvRGQxQTJRUnRKZ3l3ak1Gdnp5U0RCZTBPcG0wRmFQRjc3QklTWVJkUF9RZllITkFZaWUzeE1rZkZPT0todXc2Q2otaENoakc3dTYycklhREJ1RnJQS2VxU0hjS0luTVN0NHZBMU5hV2NBSGlLZjFGbW9fbW1RMVlHQmZXcEJ4MlJObWhiT2J0WktkT3ZHWUlCdmsyZVJ6TTVGNFgtTEVpTlBEWXJzTXF4YkRLNU9tbHBKclA5dFBrMlFvOVFjU0NzSU4xUHZrT090R2VEZ2tWRWhTUnZ3YjlyR3M4MzlBbWRhYkNDdE5DN1daUWxrTE84TTUybGtteDRBQWhIazlMUQ?oc=5",
+          "title": "Padmapani Award : ज्येष्ठ भारतीय चित्रपट दिग्दर्शक व निर्माते रमेश सिप्पी यांना यंदाचा पद्मपाणि पुरस्कार जाहीर - Pudhari"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_a763bd24328b",
+      "title": "Javed Akhtar: 'धुरंधर' प्रोपगंडा नाही, या नक्कीच काहीतरी सत्य असेल', नसीरुद्दीन शाह यांच्यावर जावेद अख्तर यांचा पलटवार",
+      "region": "भारत / इतर",
+      "region_tier": "india",
+      "category": "civic",
+      "status": "READY",
+      "virality_score": 24.9,
+      "score_breakdown": {
         "momentum_velocity": 6.4,
-        "convergence_freshness": 9.7,
+        "convergence_freshness": 9.5,
         "hyperlocal_proximity": 4.0,
         "shareability_arousal": 0.0,
         "visual_production_fit": 5.0,
@@ -3955,7 +4019,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 5.1,
+      "age_hours": 5.8,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -3980,10 +4044,10 @@
       "region_tier": "india",
       "category": "civic",
       "status": "READY",
-      "virality_score": 25.0,
+      "virality_score": 24.8,
       "score_breakdown": {
         "momentum_velocity": 7.8,
-        "convergence_freshness": 8.2,
+        "convergence_freshness": 8.0,
         "hyperlocal_proximity": 4.0,
         "shareability_arousal": 0.0,
         "visual_production_fit": 5.0,
@@ -4002,7 +4066,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 10.4,
+      "age_hours": 11.1,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -4027,10 +4091,10 @@
       "region_tier": "india",
       "category": "civic",
       "status": "READY",
-      "virality_score": 24.8,
+      "virality_score": 24.6,
       "score_breakdown": {
         "momentum_velocity": 6.3,
-        "convergence_freshness": 8.5,
+        "convergence_freshness": 8.3,
         "hyperlocal_proximity": 4.0,
         "shareability_arousal": 0.0,
         "visual_production_fit": 6.0,
@@ -4050,7 +4114,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 9.0,
+      "age_hours": 9.7,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -4075,10 +4139,10 @@
       "region_tier": "india",
       "category": "civic",
       "status": "READY",
-      "virality_score": 24.6,
+      "virality_score": 24.4,
       "score_breakdown": {
         "momentum_velocity": 6.3,
-        "convergence_freshness": 8.3,
+        "convergence_freshness": 8.1,
         "hyperlocal_proximity": 4.0,
         "shareability_arousal": 0.0,
         "visual_production_fit": 6.0,
@@ -4098,7 +4162,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 10.0,
+      "age_hours": 10.6,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -4123,10 +4187,10 @@
       "region_tier": "india",
       "category": "civic",
       "status": "READY",
-      "virality_score": 24.4,
+      "virality_score": 24.2,
       "score_breakdown": {
         "momentum_velocity": 3.6,
-        "convergence_freshness": 11.8,
+        "convergence_freshness": 11.6,
         "hyperlocal_proximity": 4.0,
         "shareability_arousal": 0.0,
         "visual_production_fit": 5.0,
@@ -4145,7 +4209,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 9.6,
+      "age_hours": 10.3,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -4166,52 +4230,6 @@
           "platform": "web",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSk9oQi04QVUzZXV6MXg4dGJ1cEFnUS1KVTZwNDNxdlQtd2hTU2d3OWUyTnVMc2J1ZFdkOWIxZi1DelB2bjJleU9IanBrRE1WLXpIWjQzSndST21zQ3ZEcE1TaURJQXVIY0FWblpWZThWWHBMbU9mS3l6VXRTYUhwb1NhZnEta3ZNcmRwS0FCV3p5eFhHVEZOTFVDcnF4MXFTX05RcFZablVsQ0h0S2h3am5Bb3hlOVlRbWVaZ0VFMlAyWXZvcWVGb2pR?oc=5",
           "title": "US Cuba Conflict: क्युबावर अमेरिकेचा एअर स्ट्राइक; ड्रोन सेंटरवर केला हल्ला, ट्रम्प म्हणाले, ‘मिसाइल आणि ड्रोन तयार करू "
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_f85edf302ffc",
-      "title": "मोठी बातमी! राष्ट्रवादी काँग्रेसच्या बड्या नेत्याचे अपघाती निधन, सुनेत्रा पवारांकडून शोक व्यक्त - Zee News 24 taas",
-      "region": "महाराष्ट्र",
-      "region_tier": "maharashtra",
-      "category": "civic",
-      "status": "READY",
-      "virality_score": 24.0,
-      "score_breakdown": {
-        "momentum_velocity": 1.8,
-        "convergence_freshness": 6.7,
-        "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 0.0,
-        "visual_production_fit": 7.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "Cross-verified by 2 publishers (news18marathi, zee24taas)"
-      ],
-      "risks": [],
-      "unique_publishers": 2,
-      "publishers": [
-        "news18marathi",
-        "zee24taas"
-      ],
-      "platforms": [
-        "web"
-      ],
-      "age_hours": 19.5,
-      "recommended_hook": "word_lock_stack",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "zee24taas",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT1czYW91UWtpcmlkajdQMXB4b0s2dzZBVF9PdnFhdmxueU80STZ5NmdveUNicWFoU3F3SU5vV01zYWF1OXlLMlVmWXctMWVhN1pxQkVoSXdTYkZHRXl2Zk9ZRVRhUUVMWkt0b3ZBUEFwWlVmUTk5aXg2MVNyQXl3eTZEVmhaMlJxTVhQRmM5UFBxY1VEZVdOSWVvNklPWnpkMjNINFRzNERLOF8zb3NiUzFjOGVwelJWVFExRjV4SGRJczRyanRIYzZoT2hoZ9IB0wFBVV95cUxPdG9wdW4yVmZzQ2d0WGpVSnJYRGszVzFxNlRLX3AtSXJLYWJ3UmRjM0g2S2xqT1ZnSzBYX2VZNlBMTFFtQ0xWZFg0WE9QeWZTSER2dVhBX0xCakdaYlF5RDdMNFJzS0Q4R013eFhIMGFyajhIVXRpeUJXWDBhVDJKcHI1QUZ3VXc2Z0tFSWJ4UExIOEZ0TFk2OVVfWFJsX0V6LUZoTU5abjhNRk8tZmVlbk92OFp1cEJzNXJsa0VZVkdZRmRvaUo2XzR4QVRIaElwNzNj?oc=5",
-          "title": "मोठी बातमी! राष्ट्रवादी काँग्रेसच्या बड्या नेत्याचे अपघाती निधन, सुनेत्रा पवारांकडून शोक व्यक्त - Zee News 24 taas"
-        },
-        {
-          "publisher": "news18marathi",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONXc0eDYxTnI1cS1MUDZvenRIUzEzR3N6Sy1zbU9OZmFrUTVZWFllam0xQ09yNlRUdGNFeGlaTEhGanFianhnSFNueksydWpDSnNmUTFObFIzWTI2bi1iekJHRWtrRUtFZlJ0VGtMVV95OW1sd1lTLWNES29qZ3lQdlhoZFg5a25RQ05ROFNuUXpjTHlRVjhrSXMyUzVLOTlmSUdKdzZwVXY4SlRXcWtmMk1VeGw5TGtnM3FFZldvSHFsZ3NpeGJCMDNWMUpVd1NlQkZnODZmRUs5c2lSZlZBWXNsQUN6N3Z5?oc=5",
-          "title": "राष्ट्रवादी काँग्रेसवर दु:खाचा डोंगर, बड्या नेत्याचं अपघाती निधन, सुनेत्रा पवारांकडून शोक व्यक्त - News18 Marathi"
         }
       ]
     },
@@ -4243,7 +4261,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 8.4,
+      "age_hours": 9.0,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -4262,16 +4280,108 @@
       ]
     },
     {
+      "cluster_id": "cl_ec5a9a587f9c",
+      "title": "सेटवर नॉनव्हेज मिळणार नाही, आदिनाथ कोठारेने अट मान्य केली, रोज खाल्ला ‘हा’ अस्सल मराठमोळा पदार्थ, प्राजक्ता माळी म्हणाली…",
+      "region": "भारत / इतर",
+      "region_tier": "india",
+      "category": "civic",
+      "status": "READY",
+      "virality_score": 23.9,
+      "score_breakdown": {
+        "momentum_velocity": 5.2,
+        "convergence_freshness": 9.7,
+        "hyperlocal_proximity": 4.0,
+        "shareability_arousal": 0.0,
+        "visual_production_fit": 5.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "Cross-verified by 2 publishers (loksatta, tv9marathi)"
+      ],
+      "risks": [],
+      "unique_publishers": 2,
+      "publishers": [
+        "loksatta",
+        "tv9marathi"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "age_hours": 5.3,
+      "recommended_hook": "word_lock_stack",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "loksatta",
+          "platform": "web",
+          "url": "https://www.loksatta.com/manoranjan/marathi-cinema/prajakta-mali-adinath-kothare-gauri-marathi-movie-no-non-veg-set-policy-pithla-bhakri-menu-sva-00-6351932/",
+          "title": "सेटवर नॉनव्हेज मिळणार नाही, आदिनाथ कोठारेने अट मान्य केली, रोज खाल्ला ‘हा’ अस्सल मराठमोळा पदार्थ, प्राजक्ता माळी म्हणाली"
+        },
+        {
+          "publisher": "tv9marathi",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQUJ1VnRQellXUW5QdW1qZkNvV2ppVWViNVlMWmdzVlR2Q1ZjVDI0dkVJUlFVYVVuSGRYcDF3OG9Qel84UDZHaldYZ2tUZ284ZkwzbUtsbzVEU0IzNVhwRk9vaTlkc0RSNEFKTlBLa1pZenhMQkwtckRaQ2Z6Uy12TGVZT3QxbUh6YmxsM1VhQ1NydXRlQ3ZXTlJIRDFXZGlEVGxkYXBTdWpWX1RuVUJ3QU14U3I1QnYtc0xkdnBHU1hkV09VSW5KejZUbzV4QdIB0wFBVV95cUxNbWRuV05yMHFpM0JwOUw0YXd3Y0dicU9sNy1XeWNQNVh4STY4MEhtWWVFZHBaRFdxZmJNNlB4SEN6bGF0OVBydkdUYkdnSXZiQ2hFYTJiUGtMRUtEWWRpNExPem9UbXdDcmd5SG5NMW1mVEJKYUU0WHhMa3o0NVlfbzFzeGlCUktpcWxKVHk3ajZfeUxPY3JlNEhVV045Ny13OWRLdml4a0p0UzhTX0JrWmxLeWxYaDJiSjJXQV9abUd1SVpfeWlyNUJEa3NFQkEzZUdZ?oc=5",
+          "title": "Adinath Kothare : प्राजक्ता माळीचा सेटवर नॅानव्हेजला स्पष्ट नकार, आदिनाथने रोज खाल्ला फक्त हा पदार्थ;... - TV9 Marathi"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_f85edf302ffc",
+      "title": "मोठी बातमी! राष्ट्रवादी काँग्रेसच्या बड्या नेत्याचे अपघाती निधन, सुनेत्रा पवारांकडून शोक व्यक्त - Zee News 24 taas",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "civic",
+      "status": "READY",
+      "virality_score": 23.9,
+      "score_breakdown": {
+        "momentum_velocity": 1.8,
+        "convergence_freshness": 6.6,
+        "hyperlocal_proximity": 8.5,
+        "shareability_arousal": 0.0,
+        "visual_production_fit": 7.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "Cross-verified by 2 publishers (news18marathi, zee24taas)"
+      ],
+      "risks": [],
+      "unique_publishers": 2,
+      "publishers": [
+        "news18marathi",
+        "zee24taas"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "age_hours": 20.2,
+      "recommended_hook": "word_lock_stack",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "zee24taas",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT1czYW91UWtpcmlkajdQMXB4b0s2dzZBVF9PdnFhdmxueU80STZ5NmdveUNicWFoU3F3SU5vV01zYWF1OXlLMlVmWXctMWVhN1pxQkVoSXdTYkZHRXl2Zk9ZRVRhUUVMWkt0b3ZBUEFwWlVmUTk5aXg2MVNyQXl3eTZEVmhaMlJxTVhQRmM5UFBxY1VEZVdOSWVvNklPWnpkMjNINFRzNERLOF8zb3NiUzFjOGVwelJWVFExRjV4SGRJczRyanRIYzZoT2hoZ9IB0wFBVV95cUxPdG9wdW4yVmZzQ2d0WGpVSnJYRGszVzFxNlRLX3AtSXJLYWJ3UmRjM0g2S2xqT1ZnSzBYX2VZNlBMTFFtQ0xWZFg0WE9QeWZTSER2dVhBX0xCakdaYlF5RDdMNFJzS0Q4R013eFhIMGFyajhIVXRpeUJXWDBhVDJKcHI1QUZ3VXc2Z0tFSWJ4UExIOEZ0TFk2OVVfWFJsX0V6LUZoTU5abjhNRk8tZmVlbk92OFp1cEJzNXJsa0VZVkdZRmRvaUo2XzR4QVRIaElwNzNj?oc=5",
+          "title": "मोठी बातमी! राष्ट्रवादी काँग्रेसच्या बड्या नेत्याचे अपघाती निधन, सुनेत्रा पवारांकडून शोक व्यक्त - Zee News 24 taas"
+        },
+        {
+          "publisher": "news18marathi",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONXc0eDYxTnI1cS1MUDZvenRIUzEzR3N6Sy1zbU9OZmFrUTVZWFllam0xQ09yNlRUdGNFeGlaTEhGanFianhnSFNueksydWpDSnNmUTFObFIzWTI2bi1iekJHRWtrRUtFZlJ0VGtMVV95OW1sd1lTLWNES29qZ3lQdlhoZFg5a25RQ05ROFNuUXpjTHlRVjhrSXMyUzVLOTlmSUdKdzZwVXY4SlRXcWtmMk1VeGw5TGtnM3FFZldvSHFsZ3NpeGJCMDNWMUpVd1NlQkZnODZmRUs5c2lSZlZBWXNsQUN6N3Z5?oc=5",
+          "title": "राष्ट्रवादी काँग्रेसवर दु:खाचा डोंगर, बड्या नेत्याचं अपघाती निधन, सुनेत्रा पवारांकडून शोक व्यक्त - News18 Marathi"
+        }
+      ]
+    },
+    {
       "cluster_id": "cl_dce114e3aa95",
       "title": "पुणेकरांसाठी मेट्रोची मोठी बातमी! तीनऐवजी धावणार सहा डब्यांची मेट्रो; प्लॅटफॉर्म वाढविण्याचीही गरज नाही",
       "region": "महाराष्ट्र",
       "region_tier": "maharashtra",
       "category": "civic",
       "status": "READY",
-      "virality_score": 23.8,
+      "virality_score": 23.6,
       "score_breakdown": {
         "momentum_velocity": 1.8,
-        "convergence_freshness": 8.5,
+        "convergence_freshness": 8.3,
         "hyperlocal_proximity": 8.5,
         "shareability_arousal": 0.0,
         "visual_production_fit": 5.0,
@@ -4289,7 +4399,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 9.1,
+      "age_hours": 9.8,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -4304,100 +4414,6 @@
           "platform": "web",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNktBRTdGYnBmM3Q2dF9wT0VrTjJ3S0lyWVBmdzUyYzM1VFM2am1FaFZGNU5lNjRoNDh1ajUtcFFpMWFQSkI0RTRQSlJwMXgtMjFpWS1nMmhZVGZyMFdqcUdyVHk3aTZ0RnExSGJmTExKcDZpU3pLc1pGcjk5UzZtWEJEamNGZ2k2dkp4ZUxwSWtOaVBJaVVKQWx6YkJwVWtUdmNhTjEtcGc2QmpTSEpWLXRR?oc=5",
           "title": "Pune Metro: पुणेकरांसाठी आनंदाची बातमी! महामेट्रोचा मेगा प्लॅन, २७ नव्या गाड्या अन् सहा डब्यांची मेट्रो, प्रवाशांना कसा "
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_06e7e605ad48",
-      "title": "अ‍ॅक्सिस बँकेवर सायबर हल्ल्याची अधिकृत कबुली; ग्राहकांचा डेटा सुरक्षित आहे की नाही? बँकेकडून तपास सुरू",
-      "region": "भारत / इतर",
-      "region_tier": "india",
-      "category": "scam",
-      "status": "READY",
-      "virality_score": 23.7,
-      "score_breakdown": {
-        "momentum_velocity": 1.8,
-        "convergence_freshness": 8.9,
-        "hyperlocal_proximity": 4.0,
-        "shareability_arousal": 4.0,
-        "visual_production_fit": 5.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High DM-share utility (सायबर)",
-        "Cross-verified by 2 publishers (pudhari, tv9marathi)"
-      ],
-      "risks": [],
-      "unique_publishers": 2,
-      "publishers": [
-        "pudhari",
-        "tv9marathi"
-      ],
-      "platforms": [
-        "web"
-      ],
-      "age_hours": 7.6,
-      "recommended_hook": "callout_odometer",
-      "recommended_voice": "male",
-      "sample_urls": [
-        {
-          "publisher": "tv9marathi",
-          "platform": "web",
-          "url": "https://www.tv9marathi.com/videos/axis-bank-cyber-attack-confirmed-services-normal-data-security-probe-on-1838736.html",
-          "title": "Axis Bank : अ‍ॅक्सिस बँकेवर सायबर हल्ल्याची अधिकृत कबुली; ग्राहकांचा डेटा सुरक्षित आहे की नाही? बँकेकडून तपास सुरू"
-        },
-        {
-          "publisher": "pudhari",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdFYwUXJYY19Nd1d4QTh0RFR5ZnBfU0oyT2lscWZjVDhRVVJubUtsUGVPYi13RTBnV0t4eHVxc2NfY0hwY1NpX0lsUHV3OG01OFVPeGpnNWs3bzhNU2ZqeG43TU9GU0xmVE9yRG1aWTlRWHhIVXdiUXh3Nm5FY3dRUGZwTXJ3NDlkRnlRQTR6N1YyY1ctekJ4SmE0M2VjekR0MHVQQVdmLV9PQzc4Zlo4SkdtQ29XNzZ4b2RjdnpwcXJMWmV5STNyU1Q5cmhrQWw4UkV5d0lUdEViSUZ3MEpFWGZ3S1hiZXQxT0JN?oc=5",
-          "title": "Axis Bank Cyber Attack: मोठी बातमी! अ‍ॅक्सिस बँकेवर सायबर हल्ला; ग्राहकांच्या पैशांचं काय झालं? बँकेने दिलं स्पष्टीकरण -"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_5167e2e4855c",
-      "title": "प्रसिद्धीसाठी चुकीचं नॅरेटिव्ह सेट करू नका; सयाजी शिंदेंना शिवेंद्रराजे भोसले यांचं प्रत्युत्तर",
-      "region": "भारत / इतर",
-      "region_tier": "india",
-      "category": "civic",
-      "status": "READY",
-      "virality_score": 22.6,
-      "score_breakdown": {
-        "momentum_velocity": 1.8,
-        "convergence_freshness": 9.0,
-        "hyperlocal_proximity": 4.0,
-        "shareability_arousal": 2.8,
-        "visual_production_fit": 5.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High-arousal trigger (आरोप)",
-        "Cross-verified by 2 publishers (abpmajha, tv9marathi)"
-      ],
-      "risks": [],
-      "unique_publishers": 2,
-      "publishers": [
-        "abpmajha",
-        "tv9marathi"
-      ],
-      "platforms": [
-        "web"
-      ],
-      "age_hours": 7.4,
-      "recommended_hook": "word_lock_stack",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "tv9marathi",
-          "platform": "web",
-          "url": "https://www.tv9marathi.com/videos/shivendraraje-bhosale-slams-false-narratives-urges-project-understanding-1838741.html",
-          "title": "Shivendraraje Bhosale On Sayaji Shinde : प्रसिद्धीसाठी चुकीचं नॅरेटिव्ह सेट करू नका; सयाजी शिंदेंना शिवेंद्रराजे भोसले य"
-        },
-        {
-          "publisher": "abpmajha",
-          "platform": "web",
-          "url": "https://marathi.abplive.com/news/satara/shivendraraje-bhosale-news-speak-only-after-properly-informing-yourself-about-the-project-do-not-create-a-false-narrative-for-the-sake-of-publicity-minister-shivendraraje-bhosale-response-to-sayaji-shinde-allegations-1449384",
-          "title": "प्रकल्पाची नीट माहिती घेऊनच बोला, प्रसिद्धीसाठी चुकीचं नॅरेटिव्ह सेट करु नये, सयाजी शिंदेंच्या आरोपांना शिवेंद्रराजे भोस"
         }
       ]
     }
@@ -4435,7 +4451,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 9.3,
+      "age_hours": 10.0,
       "recommended_hook": "headline_curtain_split",
       "recommended_voice": "female",
       "sample_urls": [
@@ -4479,7 +4495,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 8.1,
+      "age_hours": 8.7,
       "recommended_hook": "spotlight_dossier",
       "recommended_voice": "male",
       "sample_urls": [
@@ -4521,7 +4537,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 12.1,
+      "age_hours": 12.7,
       "recommended_hook": "callout_odometer",
       "recommended_voice": "male",
       "sample_urls": [
@@ -4563,7 +4579,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 15.0,
+      "age_hours": 15.7,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -4606,7 +4622,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 17.1,
+      "age_hours": 17.8,
       "recommended_hook": "callout_odometer",
       "recommended_voice": "male",
       "sample_urls": [
@@ -4647,7 +4663,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 32.6,
+      "age_hours": 33.3,
       "recommended_hook": "spotlight_dossier",
       "recommended_voice": "male",
       "sample_urls": [
@@ -4656,47 +4672,6 @@
           "platform": "web",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb3B2ZUZMQ0FDdk9qWXRFajFKTkREWHNDUXZtMS1WS2RaZnJmbGF5MWRneXVFc1UwcHpGaC13WW5OOFhwSW5SRjJDRXVvSU5yVTItckh2b1ZPTHVmR25SWFNOMkZjZUdPN0tRWF92b3c0dzdvWkE1N0pNV3pkTDF1M1Q0eWRreDRLTWFUMUFEODBJSDB1VmI4WWRfQzVwR0ZmWDhuZHJ5Z2NuX3pFc1hIZNIBtwFBVV95cUxQRjdXeFpLR2UxWTlFQUxkNWJQTGFIdUdEUmVtd2VnUHlJZlQ5Smk1aldtZ3pFZkU0UkpKYUN2eEVKSkJuZWRQM3FmQ24zbVRFS0pkVERUNHJMZnFvbWRCUXEweUNMaDJCUVFwZ0prRTdha2dJUUFxSUpOMzEwUDRuZTBka2pOOG5fRzBaYzJvRDlKdFNadTJYcDJKVFFJcVVyVU1ROFI3S3VjUEF3SUtISkw4bTRuTXc?oc=5",
           "title": "जत तालुक्यात दोन घरफोड्या उघड; दोघांना अटक, ३ लाख ३६ हजारांचा मुद्देमाल जप्त, सांगली एलसीबीची कारवाई - Loksatta"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_35819ccfc94a",
-      "title": "Pradip Purnekar Thane Case | खुशबू पुणेकरांच्या उपोषणाचा 7वा दिवस मुख्य आरोपीच्या अटकेची मागणी",
-      "region": "महाराष्ट्र",
-      "region_tier": "maharashtra",
-      "category": "protest",
-      "status": "WATCHING",
-      "virality_score": 30.0,
-      "score_breakdown": {
-        "momentum_velocity": 11.7,
-        "convergence_freshness": 0.0,
-        "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 2.8,
-        "visual_production_fit": 7.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High-arousal trigger (आरोप)"
-      ],
-      "risks": [
-        "Single source only — blocked until >=2 outlets verify"
-      ],
-      "unique_publishers": 1,
-      "publishers": [
-        "tv9marathi"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "age_hours": 3.5,
-      "recommended_hook": "tape_strip_rip",
-      "recommended_voice": "male",
-      "sample_urls": [
-        {
-          "publisher": "tv9marathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=js0NU_wXig0",
-          "title": "Pradip Purnekar Thane Case | खुशबू पुणेकरांच्या उपोषणाचा 7वा दिवस मुख्य आरोपीच्या अटकेची मागणी"
         }
       ]
     },
@@ -4730,7 +4705,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 17.1,
+      "age_hours": 17.8,
       "recommended_hook": "callout_odometer",
       "recommended_voice": "male",
       "sample_urls": [
@@ -4739,47 +4714,6 @@
           "platform": "web",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNamFrZmJvUWlJcnIxeTJyc1c5OEVZVGNNMnhJVjFkcHJ2NkM1Q0x2UHQ5bWlRVHQ5a3JJVmlKTmNHeEZaQ3gyX0QtUGt6dWNWQWpvVnA1eHk2NDVKUVZ6VXJkMDEtSm43bzhkNXhJaGRmY0NNb0xQRFZ5QVdVb2VWUzJUNnZ3VXFzZ1pqSzVfT3BJdHZHZ29JdVVMMmpZSnpBOEZpX2JNT3NFbWNNMEc1Tkx0N0lIc0lpQ19tSm1rLWVjc0ZZTy1tYzNYRHV5RlnSAdQBQVVfeXFMTU9rYkpnRGZxTzlNVHdiNWNTQjJyRW1IX2pKLWxkWkhMU3FibE9qdkZZd1NVZlgwRFhQRDZfMS04OXlBODN6RHBvZHl3eG44c2ltSGQ5SWg1Y3hqdzI0S1pDbmd5bWFpOVE4TzM0U2lrdzN3ZFpGOTFLVERacEdxcDdvZmZtU1dPY1MtSUY5QzlnbzRIeHFBTzFZcVdvb0s3QUpjMjAtTFhLdzJnY0ktcDhCdEtCeXFlSWpkeG8wU3JOQVhpS3lCRDAwRXR6UjAwODRrZ00?oc=5",
           "title": "फडणवीसांच्या आसपासच्या माणसांकडून बंदूक रोखत जमिनी ताब्यात घेतल्या जाताय: कोल्हापूर स्क्वेअर'मधील 150 कोटीं... - Divya M"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_715e50f0aa81",
-      "title": "Lokmat Mumbai Main Newspaper | Mumbai Main: Marathi Epaper | Mumbai Main: Online Marathi Epaper |Mumbai Main Daily Marathi Epaper",
-      "region": "कोल्हापूर • महाराष्ट्र",
-      "region_tier": "kolhapur",
-      "category": "civic",
-      "status": "WATCHING",
-      "virality_score": 28.6,
-      "score_breakdown": {
-        "momentum_velocity": 6.6,
-        "convergence_freshness": 0.0,
-        "hyperlocal_proximity": 15.0,
-        "shareability_arousal": 0.0,
-        "visual_production_fit": 7.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "Hyperlocal Kolhapur audience match"
-      ],
-      "risks": [
-        "Single source only — blocked until >=2 outlets verify"
-      ],
-      "unique_publishers": 1,
-      "publishers": [
-        "lokmat"
-      ],
-      "platforms": [
-        "web"
-      ],
-      "age_hours": 0.6,
-      "recommended_hook": "word_lock_stack",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "lokmat",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DZHlQbHZCSUloZEpaNFEtcnJfR0R3aGdmQ19tZ1dmdm1mNjFNdnNkQzktR3pPc3RZZGtQalgwN1ZyeWVNZjk0NWRrUUMzU3hpSE9DUG5vYk15WUkyRU1IMDJub0JlTUtzZGFubHZVZE4wVnd0?oc=5",
-          "title": "Lokmat Mumbai Main Newspaper | Mumbai Main: Marathi Epaper | Mumbai Main: Online Marathi Epaper |Mumbai Main Daily Marat"
         }
       ]
     },
@@ -4812,7 +4746,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 4.6,
+      "age_hours": 5.2,
       "recommended_hook": "tape_strip_rip",
       "recommended_voice": "male",
       "sample_urls": [
@@ -4821,6 +4755,48 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/shorts/IRX3KXNxmWw",
           "title": "Sangli News | गोळीबाराच्या घटनेनंतर विट्यात पुन्हा राडा, फुलेनगरमध्ये ३ ते ४ वाहनांची तोडफोड | N18S"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_8225cad8445a",
+      "title": "आठवड्याच्या पहिल्याच दिवशी सोने चांदीच्या दरात घसरण, मुंबई-नवी दिल्लीतील सोन्याचा दर जाणून घ्या",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "civic",
+      "status": "WATCHING",
+      "virality_score": 27.5,
+      "score_breakdown": {
+        "momentum_velocity": 6.0,
+        "convergence_freshness": 0.0,
+        "hyperlocal_proximity": 8.5,
+        "shareability_arousal": 8.0,
+        "visual_production_fit": 5.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High DM-share utility (दर, सोने)",
+        "Matches live Google Trends IN query"
+      ],
+      "risks": [
+        "Single source only — blocked until >=2 outlets verify"
+      ],
+      "unique_publishers": 1,
+      "publishers": [
+        "abpmajha"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "age_hours": 12.4,
+      "recommended_hook": "word_lock_stack",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "abpmajha",
+          "platform": "web",
+          "url": "https://marathi.abplive.com/business/gold-silver-rate-down-in-india-check-24k-and-22k-gold-rates-in-new-delhi-and-mumbai-marathi-news-1449364",
+          "title": "Gold Silver Rate : आठवड्याच्या पहिल्याच दिवशी सोने चांदीच्या दरात घसरण, मुंबई-नवी दिल्लीतील सोन्याचा दर जाणून घ्या"
         }
       ]
     },
@@ -4856,7 +4832,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 8.8,
+      "age_hours": 9.5,
       "recommended_hook": "callout_odometer",
       "recommended_voice": "female",
       "sample_urls": [
@@ -4898,7 +4874,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 15.2,
+      "age_hours": 15.8,
       "recommended_hook": "spotlight_dossier",
       "recommended_voice": "male",
       "sample_urls": [
@@ -4940,7 +4916,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 22.0,
+      "age_hours": 22.7,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -4982,7 +4958,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 38.4,
+      "age_hours": 39.1,
       "recommended_hook": "spotlight_dossier",
       "recommended_voice": "male",
       "sample_urls": [
@@ -4991,170 +4967,6 @@
           "platform": "web",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPY2JBUFU3R3gwTk1hMUpCaFBaQ3U5VmxVc1E1emNDWXZ6RTBtVlo2WVAwRi15eTNzdENrN3VHN0VOVUM3TE1mSFh3SGNWM3o0cm9pUGg0SjI2cmJpd3BMTjBZSjJJSmVUdlkyalZwekZJSnV3UEh4M01tSzh5cG8xa2dRX3p2QlZKZDdrbnlsZEhnVF9FVEx1eGN4NVRMS2pqbWRtbC1ZNEdUeFBmQnRIa2lfZHB6bUtSdllLcGVmWErSAccBQVVfeXFMTWZUX1NmODQ1OWZtLWI3UWs3ZldZekxXMzh0aTdUcjgzMjFycnF5dmsyRzk1a3JWX1JETi15N0VxdF9UX25MZlpuVkQ1clBvc1VWLTZ0TjQxdDZCa2NtQjBQNVFRVGRnLThxcWhRV2dZTldOWnhVRGxoNVdBckpMdG1mYmc3SWxfMWNiYmhLclZRdzdjd3BLOGJORVFOaVRtY044Qml5WTlqYXZVUDQ2Q0tZXzZuSDVWSnlGNWlseENnZXZIdXpOcw?oc=5",
           "title": "नाशिकमध्ये दिनकर पाटलांवर आठवा गुन्हा; भूखंड व्यवहारात ३४.५० लाखांच्या फसवणुकीचा आरोप! - Loksatta"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_da93871ece6c",
-      "title": "कोल्हापूर कृषी महाविद्यालयात कृषिभूषण डॉ. तानाजीराव चोरगे यांना 'ॲग्रीकॉस जीवनगौरव' पुरस्कार प्रदान - Ratnagiri Khabardar",
-      "region": "कोल्हापूर • महाराष्ट्र",
-      "region_tier": "kolhapur",
-      "category": "culture",
-      "status": "WATCHING",
-      "virality_score": 26.6,
-      "score_breakdown": {
-        "momentum_velocity": 4.6,
-        "convergence_freshness": 0.0,
-        "hyperlocal_proximity": 15.0,
-        "shareability_arousal": 0.0,
-        "visual_production_fit": 7.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "Hyperlocal Kolhapur audience match"
-      ],
-      "risks": [
-        "Single source only — blocked until >=2 outlets verify"
-      ],
-      "unique_publishers": 1,
-      "publishers": [
-        "ratnagirikhabardar.com"
-      ],
-      "platforms": [
-        "web"
-      ],
-      "age_hours": 5.8,
-      "recommended_hook": "headline_curtain_split",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "ratnagirikhabardar.com",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DLTNPMFRITjNlZlJURm8yd3BreUVWODZ5cWo3TnMxUVotQjN2a19tZ3Y5R25oSTd5THFrTGZEQkljZ19pQVF6NUh4QzVzWWJMQmdVZ2hn?oc=5",
-          "title": "Maharashtra News: कोल्हापूर कृषी महाविद्यालयात कृषिभूषण डॉ. तानाजीराव चोरगे यांना 'ॲग्रीकॉस जीवनगौरव' पुरस्कार प्रदान - "
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_1e03af6f26aa",
-      "title": "अस्मिता सिटी लीग फुटबॉलमध्ये छत्रपती शाहू विद्यालयाला विजेतेपद सेंट झेवियर्स स्कूल उपविजेता",
-      "region": "कोल्हापूर • महाराष्ट्र",
-      "region_tier": "kolhapur",
-      "category": "culture",
-      "status": "WATCHING",
-      "virality_score": 26.6,
-      "score_breakdown": {
-        "momentum_velocity": 4.6,
-        "convergence_freshness": 0.0,
-        "hyperlocal_proximity": 15.0,
-        "shareability_arousal": 0.0,
-        "visual_production_fit": 7.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "Hyperlocal Kolhapur audience match"
-      ],
-      "risks": [
-        "Single source only — blocked until >=2 outlets verify"
-      ],
-      "unique_publishers": 1,
-      "publishers": [
-        "snewskolhapur"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "age_hours": 5.8,
-      "recommended_hook": "headline_curtain_split",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "snewskolhapur",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Vjh6ayHIuO8",
-          "title": "अस्मिता सिटी लीग फुटबॉलमध्ये छत्रपती शाहू विद्यालयाला विजेतेपद सेंट झेवियर्स स्कूल उपविजेता"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_ad7abb0ad019",
-      "title": "शाहू छत्रपती केएसए चषक फुटबॉलमध्ये पीटीएम श्री शिवाजी यांच्यातील सामना बरोबरीत",
-      "region": "कोल्हापूर • महाराष्ट्र",
-      "region_tier": "kolhapur",
-      "category": "culture",
-      "status": "WATCHING",
-      "virality_score": 26.6,
-      "score_breakdown": {
-        "momentum_velocity": 4.6,
-        "convergence_freshness": 0.0,
-        "hyperlocal_proximity": 15.0,
-        "shareability_arousal": 0.0,
-        "visual_production_fit": 7.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "Hyperlocal Kolhapur audience match"
-      ],
-      "risks": [
-        "Single source only — blocked until >=2 outlets verify"
-      ],
-      "unique_publishers": 1,
-      "publishers": [
-        "snewskolhapur"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "age_hours": 5.8,
-      "recommended_hook": "headline_curtain_split",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "snewskolhapur",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=XhQv7sI_UTw",
-          "title": "शाहू छत्रपती केएसए चषक फुटबॉलमध्ये पीटीएम श्री शिवाजी यांच्यातील सामना बरोबरीत"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_0b1b488e5a15",
-      "title": "विद्यापीठातील ’’या’’ वादावर विधि विभाग किंवा कायदेतज्ज्ञांचा लेखी अभिप्राय घेण्याचं आवाहन",
-      "region": "कोल्हापूर • महाराष्ट्र",
-      "region_tier": "kolhapur",
-      "category": "civic",
-      "status": "WATCHING",
-      "virality_score": 26.6,
-      "score_breakdown": {
-        "momentum_velocity": 4.6,
-        "convergence_freshness": 0.0,
-        "hyperlocal_proximity": 15.0,
-        "shareability_arousal": 0.0,
-        "visual_production_fit": 7.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "Hyperlocal Kolhapur audience match"
-      ],
-      "risks": [
-        "Single source only — blocked until >=2 outlets verify"
-      ],
-      "unique_publishers": 1,
-      "publishers": [
-        "snewskolhapur"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "age_hours": 5.9,
-      "recommended_hook": "word_lock_stack",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "snewskolhapur",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=f0DuxJxP2Jk",
-          "title": "विद्यापीठातील ’’या’’ वादावर विधि विभाग किंवा कायदेतज्ज्ञांचा लेखी अभिप्राय घेण्याचं आवाहन"
         }
       ]
     },
@@ -5187,7 +4999,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 13.7,
+      "age_hours": 14.3,
       "recommended_hook": "callout_odometer",
       "recommended_voice": "male",
       "sample_urls": [
@@ -5228,7 +5040,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 20.0,
+      "age_hours": 20.7,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5269,7 +5081,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 4.5,
+      "age_hours": 5.2,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5311,7 +5123,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 9.0,
+      "age_hours": 9.7,
       "recommended_hook": "headline_curtain_split",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5353,7 +5165,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 11.1,
+      "age_hours": 11.8,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5395,7 +5207,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 13.8,
+      "age_hours": 14.4,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5437,7 +5249,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 36.2,
+      "age_hours": 36.8,
       "recommended_hook": "headline_curtain_split",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5479,7 +5291,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 11.9,
+      "age_hours": 12.6,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5521,7 +5333,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 30.8,
+      "age_hours": 31.5,
       "recommended_hook": "doc_keyline",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5564,7 +5376,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 22.6,
+      "age_hours": 23.3,
       "recommended_hook": "callout_odometer",
       "recommended_voice": "male",
       "sample_urls": [
@@ -5605,7 +5417,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 3.5,
+      "age_hours": 4.2,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5647,7 +5459,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 29.5,
+      "age_hours": 30.1,
       "recommended_hook": "tape_strip_rip",
       "recommended_voice": "male",
       "sample_urls": [
@@ -5656,6 +5468,214 @@
           "platform": "web",
           "url": "https://www.tv9marathi.com/maharashtra/name-the-pune-ring-road-after-ajit-dada-or-else-face-a-major-agitation-rohit-pawar-1838126.html",
           "title": "पुणे रिंगरोडला अजितदादांचे नाव द्या, अन्यथा काटेवाडीत २५ जानेवारीला मोठे आंदोलन, रोहित पवार यांचा इशारा"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_d89838e9816a",
+      "title": "नवीन वर्षाच्या तोंडावर विमान प्रवास महाग; तिकिटांचे दर थेट दुप्पट, मुंबई-गुवाहाटी 56 हजारांवर",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "civic",
+      "status": "WATCHING",
+      "virality_score": 25.0,
+      "score_breakdown": {
+        "momentum_velocity": 0.0,
+        "convergence_freshness": 0.0,
+        "hyperlocal_proximity": 8.5,
+        "shareability_arousal": 9.5,
+        "visual_production_fit": 7.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High DM-share utility (दर)",
+        "Shock number/action (हजार)"
+      ],
+      "risks": [
+        "Single source only — blocked until >=2 outlets verify"
+      ],
+      "unique_publishers": 1,
+      "publishers": [
+        "maharashtratimes"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "age_hours": 17.8,
+      "recommended_hook": "word_lock_stack",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "maharashtratimes",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNdEhRcXBBdHJaZUxfNUhHUU93YV9TZVk5V3RpelBKdjhSRWZqR3hCdDJzRzlyZ2hnYUtsWVdJQ0dIeHRlSDgyNmJDeVFrR1dmUGZrUXhOSlNJbXRyX2pCSlZmdzdkcDExcFpZVnhrUkpYNkEzZHFvaDBKVlZmQ0ZEamxhU2VHbmltbWlCal9GM2lOdEFvZlZvbmw3X2pTcWMwSGhLUDVlaWJON1h0SXhvU2F2X1p3b0drdTB0RFZ0Wjc3VXB4SXVMRzctY0kwOUlObndjVDQydDNZb0sxWW1FSkxEaFZLdnlBMHcwMDFmTFAyTzVCOHB3QnBKcXZ4S0XSAYQCQVVfeXFMTlVLcFRYM1FUdGxtNjliVHhnX3l1NHJDbFIwVl9hcFlUZjM1cUV6c2pCZDFuLUhua0gtOVNHeVZ4Q0I3eDZ3MFNsQ21kZjA2NVAyYWttNk4tY3l5ZHFHdkFWbFlWaXpUNDVDUENpY2lGSlRJZTQ0VEk0YWdSNWMwTXRNX3F6U2Z1azh2a2ZSOFo1azMtaTlfWUhXZko5aW9Sbl8zVmF4Q2FodHZuaWtXcmRZUlNuekxXZzRjQUYtNURyaU9FWUpBQUVYWXNyNm9UZzN2TVNTRWpSSVdCSEhHSkdWTjhEaFVXZXBRam5SQTlFRUxqZGc2VHRVY0czRlF6RUJ0RFk?oc=5",
+          "title": "Flight Ticket Price Hike: नवीन वर्षाच्या तोंडावर विमान प्रवास महाग; तिकिटांचे दर थेट दुप्पट, मुंबई-गुवाहाटी 56 हजारांवर "
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_fed708777c65",
+      "title": "महाराष्ट्रात गावागावात उडणार निवडणुकीचा धुरळा! 14 हजार ग्रामपंचायतींचा मार्ग मोकळा; कोर्टाकडून अंतिम तारीख जाहीर - Zee News 24 taas",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "civic",
+      "status": "WATCHING",
+      "virality_score": 25.0,
+      "score_breakdown": {
+        "momentum_velocity": 0.0,
+        "convergence_freshness": 0.0,
+        "hyperlocal_proximity": 8.5,
+        "shareability_arousal": 9.5,
+        "visual_production_fit": 7.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High DM-share utility (अंतिम तारीख)",
+        "Shock number/action (हजार)"
+      ],
+      "risks": [
+        "Single source only — blocked until >=2 outlets verify"
+      ],
+      "unique_publishers": 1,
+      "publishers": [
+        "zee24taas"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "age_hours": 37.6,
+      "recommended_hook": "word_lock_stack",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "zee24taas",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQakdvWmZRLVhjMUVZTkMyNzI2WGlRTHY1Mk1VcXktcHM2eWpDelVuVE1lcUNuV1NPZUc5YUZmeVVGRGhGYnUtQWZvSUR0ZGNna085MFNRcy1rMGVGMlljY0ktb2hSc1ZqclZpSjJhRVlwUTdvTDNLWG1EU2VIUEtIMVNIMDR5VFByeUNSSktzeFZMcnZyUTNqUFNrMlVmU2I0ZWRXa0o4NzVEcmYyc05mSlpfSWdPNXNTdTdwZE1xMHlUcWRpTWVaVzZKSEJXSEpZRUpJYUVGSzBUbWFnbjVJcDhKY3ZpWVczWUHSAe8BQVVfeXFMTlNPYmVwdEtSSjI5akd0NkFNcEUtN2toRlFVMEV1N0oxZGNuQXpUcE4zTFJyRk9HWGdEd1dDQ3FqOVR1Q0pPdUl1SFpaaXQ2R25WdzVNWDkxaUpOdG9ITEd3emdtSFY4aXN0M2FKWGJDTWt4ekt4TDJDVWQycmNFYjFMQjhENG9ESGlmWFdEd19yVWZDVDBjSFpfVVIxOGp3Mjdnb3l0QVBzR3VybzNRbFpWRzB1eUhSaVhwTERlMkczWDJUckNRN0RfdV9KQkFZdk9aR3RPTGprRFQ3SzQ0X0dVRmxmSWlJZUJrM2pFeFU?oc=5",
+          "title": "महाराष्ट्रात गावागावात उडणार निवडणुकीचा धुरळा! 14 हजार ग्रामपंचायतींचा मार्ग मोकळा; कोर्टाकडून अंतिम तारीख जाहीर - Zee N"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_95e198470328",
+      "title": "बालिंगा पंपिंग हाऊसची गळती काढा अन्यथा आंदोलन करू काँग्रेसचे महापालिकेतील गटनेते इंद्रजीत बोंद्रे.",
+      "region": "कोल्हापूर • महाराष्ट्र",
+      "region_tier": "kolhapur",
+      "category": "protest",
+      "status": "WATCHING",
+      "virality_score": 24.8,
+      "score_breakdown": {
+        "momentum_velocity": 0.0,
+        "convergence_freshness": 0.0,
+        "hyperlocal_proximity": 15.0,
+        "shareability_arousal": 2.8,
+        "visual_production_fit": 7.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High-arousal trigger (आंदोलन)",
+        "Hyperlocal Kolhapur audience match"
+      ],
+      "risks": [
+        "Single source only — blocked until >=2 outlets verify"
+      ],
+      "unique_publishers": 1,
+      "publishers": [
+        "snewskolhapur"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "age_hours": 9.2,
+      "recommended_hook": "tape_strip_rip",
+      "recommended_voice": "male",
+      "sample_urls": [
+        {
+          "publisher": "snewskolhapur",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/Q2xsuXo6foM",
+          "title": "बालिंगा पंपिंग हाऊसची गळती काढा अन्यथा आंदोलन करू काँग्रेसचे महापालिकेतील गटनेते इंद्रजीत बोंद्रे."
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_19847a8bcf33",
+      "title": "राज्यात कुठे थंडी, कुठे पारा किती? काय आहे हवामानाचा अंदाज? | IMD",
+      "region": "भारत / इतर",
+      "region_tier": "india",
+      "category": "weather",
+      "status": "WATCHING",
+      "virality_score": 24.6,
+      "score_breakdown": {
+        "momentum_velocity": 4.6,
+        "convergence_freshness": 0.0,
+        "hyperlocal_proximity": 4.0,
+        "shareability_arousal": 11.0,
+        "visual_production_fit": 5.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High DM-share utility (हवामान, थंडी, imd)"
+      ],
+      "risks": [
+        "Single source only — blocked until >=2 outlets verify"
+      ],
+      "unique_publishers": 1,
+      "publishers": [
+        "lokmat"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "age_hours": 5.2,
+      "recommended_hook": "map_to_place",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "lokmat",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=E7NgRbBzc9A",
+          "title": "Maharashtra Weather Updates : राज्यात कुठे थंडी, कुठे पारा किती? काय आहे हवामानाचा अंदाज? | IMD"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_321fd90d8ec5",
+      "title": "पुणे ग्रँड टूर २०२७ बाबत मुख्यमंत्र्यांची पत्रकार परिषद!",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "civic",
+      "status": "WATCHING",
+      "virality_score": 24.6,
+      "score_breakdown": {
+        "momentum_velocity": 9.1,
+        "convergence_freshness": 0.0,
+        "hyperlocal_proximity": 8.5,
+        "shareability_arousal": 0.0,
+        "visual_production_fit": 7.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "General Maharashtra news coverage"
+      ],
+      "risks": [
+        "Single source only — blocked until >=2 outlets verify"
+      ],
+      "unique_publishers": 1,
+      "publishers": [
+        "sakal"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "age_hours": 0.2,
+      "recommended_hook": "word_lock_stack",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "sakal",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=FR2rq68_RfM",
+          "title": "Devendra Fadnavis Live : पुणे ग्रँड टूर २०२७ बाबत मुख्यमंत्र्यांची पत्रकार परिषद!"
         }
       ]
     }
