@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Rokhthok Trend Radar — Live Virality Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="page">
+    <!-- TOP BAR -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true"><span>TR</span></div>
+        <div class="brand-text">
+          <div class="brand-title">
+            <span class="devanagari">रोखठोक</span> Trend Radar
+            <span class="live-chip" id="statusChip"><span class="pulse-dot"></span><span id="statusText">LIVE</span></span>
+          </div>
+          <p class="brand-sub">Maharashtra &amp; Kolhapur Viral News Intelligence · 100-Point Scoring Desk</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <div class="sync-stamp" id="syncStamp">Loading snapshot…</div>
+        <button class="icon-btn" id="themeBtn" type="button" title="Toggle Light / Dark Desk" aria-label="Toggle theme">☾ Dark</button>
+        <button class="icon-btn primary-ghost" id="reloadBtn" type="button" title="Reload latest data/radar.json">↻ Refresh</button>
+      </div>
+    </header>
+
+    <div class="error-banner" id="errorBanner" hidden></div>
+
+    <!-- KPI STRIP -->
+    <section class="kpi-row" id="kpiRow" aria-label="Key metrics">
+      <div class="kpi-card skeleton"><div class="kpi-label">Loading…</div></div>
+    </section>
+
+    <!-- ANALYTICS GRID: CATEGORY HEAT + EMPIRICAL HISTORY -->
+    <section class="section-grid-2">
+      <article class="card">
+        <div class="card-head">
+          <div>
+            <p class="eyebrow">Live Radar Heat</p>
+            <h2>Which Kind of News Has Higher Points?</h2>
+            <p class="card-sub">Average vs peak virality score across verified stories · click a category bar to filter</p>
+          </div>
+          <span class="count-pill" id="catCountPill">—</span>
+        </div>
+        <div class="chart-box">
+          <canvas id="categoryChart"></canvas>
+        </div>
+        <div class="chip-strip" id="categoryQuickPills"></div>
+      </article>
+
+      <article class="card">
+        <div class="card-head wrap">
+          <div>
+            <p class="eyebrow">Historical Pattern Check</p>
+            <h2>Empirical Reel Outcomes</h2>
+            <p class="card-sub" id="empiricalNote">Loading sample size…</p>
+          </div>
+          <div class="segmented" id="empMetricToggle" role="tablist" aria-label="Empirical metric">
+            <button type="button" class="active" data-metric="median_views">Views</button>
+            <button type="button" data-metric="median_sends_pct">Sends%</button>
+            <button type="button" data-metric="median_hold3s_pct">3s Hold</button>
+          </div>
+        </div>
+        <div class="chart-box chart-box-sm">
+          <canvas id="empiricalChart"></canvas>
+        </div>
+        <ul class="insight-list" id="breakoutRules"></ul>
+      </article>
+    </section>
+
+    <!-- REGION + 100-POINT SCORING MODEL -->
+    <section class="section-grid-2 compact-grid">
+      <article class="card">
+        <div class="card-head">
+          <div>
+            <p class="eyebrow">Geographic Signal</p>
+            <h2>Regional Score Breakdown</h2>
+            <p class="card-sub">Verified story volume and average points by region · click to filter</p>
+          </div>
+        </div>
+        <div class="region-bars" id="regionBars"></div>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <div>
+            <p class="eyebrow">Scoring Transparency</p>
+            <h2>How Each Story Earns 100 Points</h2>
+            <p class="card-sub">Weights anchored to DM shares &amp; 3-second hold</p>
+          </div>
+        </div>
+        <div class="formula-stack" aria-label="Scoring weights">
+          <div class="seg seg-mom" style="width: 30%" title="Momentum & Velocity: 30 pts">30</div>
+          <div class="seg seg-share" style="width: 25%" title="Shareability & Arousal: 25 pts">25</div>
+          <div class="seg seg-conv" style="width: 20%" title="Convergence & Freshness: 20 pts">20</div>
+          <div class="seg seg-prox" style="width: 15%" title="Hyperlocal Proximity: 15 pts">15</div>
+          <div class="seg seg-vis" style="width: 10%" title="Visual & Production Fit: 10 pts">10</div>
+        </div>
+        <div class="formula-legend">
+          <span><i class="dot-mom"></i><b>Momentum</b> 30 — velocity, burst, Trends, IG</span>
+          <span><i class="dot-share"></i><b>Shareability</b> 25 — utility, numbers, arousal</span>
+          <span><i class="dot-conv"></i><b>Convergence</b> 20 — 2–4+ outlets, freshness</span>
+          <span><i class="dot-prox"></i><b>Hyperlocal</b> 15 — Kolhapur / W.MH / MH</span>
+          <span><i class="dot-vis"></i><b>Visual Fit</b> 10 — hook clarity &amp; multi-platform</span>
+        </div>
+        <div class="penalty-row">
+          <span class="gate-badge gate-block">Single source → Blocked from Top 5</span>
+          <span class="gate-badge">Already covered → −40</span>
+          <span class="gate-badge">Routine / low arousal → −15</span>
+          <span class="gate-badge">Repeat category → −8</span>
+        </div>
+      </article>
+    </section>
+
+    <!-- TOP 5 SCHEDULER PICK -->
+    <section class="spotlight-section" id="top5Section">
+      <div class="section-title-row">
+        <div>
+          <p class="eyebrow">4-Hour Scheduler Handoff</p>
+          <h2>Current Top 5 Pitch Picks <span class="subtle-note">(Diverse, ≥2 Verified Sources)</span></h2>
+        </div>
+        <span class="meta-mono" id="top5Meta">—</span>
+      </div>
+      <div class="top5-grid" id="top5Grid"></div>
+    </section>
+
+    <!-- FULL TRENDING BOARD -->
+    <section class="card board-card">
+      <div class="card-head wrap">
+        <div>
+          <p class="eyebrow">Live News Desk</p>
+          <h2>All Tracked Stories</h2>
+          <p class="card-sub">Search headlines in Marathi or English · click any story for exact point breakdown</p>
+        </div>
+        <div class="segmented" id="statusFilter" role="tablist" aria-label="Story status">
+          <button type="button" class="active" data-status="READY">Ready (≥2)</button>
+          <button type="button" data-status="WATCHING">Watching (1)</button>
+          <button type="button" data-status="ALL">All</button>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-wrap">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input id="searchInput" type="search" placeholder="Search Marathi/English headline, region, or publisher…" />
+        </div>
+        <select id="regionSelect" aria-label="Filter by region">
+          <option value="ALL">All Regions</option>
+          <option value="kolhapur">Kolhapur (कोल्हापूर)</option>
+          <option value="western_mh">Western MH (पश्चिम महाराष्ट्र)</option>
+          <option value="maharashtra">Maharashtra (महाराष्ट्र)</option>
+          <option value="india">India / Other</option>
+        </select>
+        <select id="categorySelect" aria-label="Filter by category">
+          <option value="ALL">All Categories</option>
+        </select>
+        <select id="sortSelect" aria-label="Sort stories">
+          <option value="score">Sort: Highest Points</option>
+          <option value="newest">Sort: Newest First</option>
+          <option value="sources">Sort: Most Sources</option>
+        </select>
+        <button class="icon-btn" id="clearFiltersBtn" type="button" hidden>Clear filters</button>
+      </div>
+
+      <div class="result-meta" id="resultMeta">—</div>
+      <div class="story-list" id="storyList"></div>
+    </section>
+
+    <!-- SOURCE HEALTH FOOTER -->
+    <footer class="source-footer" id="sourceFooter">
+      <div class="source-grid" id="sourceGrid"></div>
+      <p class="footer-note">
+        Rokhthok Trend Radar · Public headline &amp; scoring feed only (zero secrets, zero tokens).
+        Local radar polls every <strong>10 min</strong>; dashboard syncs automatically every <strong>30 min</strong> when online.
+      </p>
+    </footer>
+  </div>
+
+  <!-- DETAIL DRAWER -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="drawer" id="detailDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" hidden>
+    <div class="drawer-head">
+      <div class="drawer-badges" id="drawerBadges"></div>
+      <button class="close-btn" id="drawerClose" type="button" aria-label="Close detail panel">✕</button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+  </aside>
+</body>
+</html>
