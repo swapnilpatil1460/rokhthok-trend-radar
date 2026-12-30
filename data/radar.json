@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-30T03:22:57+00:00",
-  "generated_at_ist": "2026-12-30T08:52:57+05:30",
-  "generated_at_ist_label": "30 Dec 2026, 08:52 AM IST",
+  "generated_at": "2026-12-30T03:56:49+00:00",
+  "generated_at_ist": "2026-12-30T09:26:49+05:30",
+  "generated_at_ist_label": "30 Dec 2026, 09:26 AM IST",
   "counts": {
-    "window_raw_items": 5937,
-    "new_inserted_this_cycle": 546,
-    "clusters_total": 2960,
-    "ready": 447,
-    "watching": 2154,
-    "covered": 145
+    "window_raw_items": 6039,
+    "new_inserted_this_cycle": 29,
+    "clusters_total": 3002,
+    "ready": 434,
+    "watching": 2167,
+    "covered": 178
   },
   "health": {
     "status": "online",
-    "feeds_ok": 42,
-    "feeds_not_modified": 2,
-    "feeds_failed": 1,
+    "feeds_ok": 32,
+    "feeds_not_modified": 1,
+    "feeds_failed": 12,
     "web_feeds_configured": 31,
     "yt_channels_configured": 14,
-    "elapsed_sec": 103.15,
-    "new_items": 546,
+    "elapsed_sec": 133.37,
+    "new_items": 29,
     "instagram_discovery": {
       "status": "awaiting_meta_token",
       "handles_configured": 13
@@ -95,34 +95,34 @@
     ],
     "live_category_heat": [
       {
-        "category": "policy",
-        "ready_stories": 9,
-        "avg_score": 65.2,
-        "max_score": 80.7
-      },
-      {
         "category": "protest",
-        "ready_stories": 22,
-        "avg_score": 65.9,
+        "ready_stories": 16,
+        "avg_score": 65.3,
         "max_score": 79.9
       },
       {
-        "category": "rural",
-        "ready_stories": 6,
-        "avg_score": 67.1,
-        "max_score": 75.1
-      },
-      {
         "category": "crime",
-        "ready_stories": 6,
-        "avg_score": 63.6,
+        "ready_stories": 7,
+        "avg_score": 62.7,
         "max_score": 70.4
       },
       {
+        "category": "rural",
+        "ready_stories": 4,
+        "avg_score": 66.2,
+        "max_score": 70.1
+      },
+      {
+        "category": "policy",
+        "ready_stories": 8,
+        "avg_score": 62.4,
+        "max_score": 69.2
+      },
+      {
         "category": "civic",
-        "ready_stories": 27,
-        "avg_score": 62.3,
-        "max_score": 69.6
+        "ready_stories": 31,
+        "avg_score": 61.6,
+        "max_score": 69.2
       },
       {
         "category": "court",
@@ -132,53 +132,52 @@
       },
       {
         "category": "weather",
-        "ready_stories": 2,
-        "avg_score": 65.5,
+        "ready_stories": 4,
+        "avg_score": 61.2,
         "max_score": 68.6
       },
       {
         "category": "scam",
-        "ready_stories": 6,
-        "avg_score": 63.6,
+        "ready_stories": 7,
+        "avg_score": 62.6,
         "max_score": 66.3
       },
       {
         "category": "alert",
-        "ready_stories": 1,
-        "avg_score": 58.9,
-        "max_score": 58.9
+        "ready_stories": 2,
+        "avg_score": 59.3,
+        "max_score": 60.0
       }
     ]
   },
   "top5_scheduler_picks": [
     {
-      "cluster_id": "cl_ff940c978ba0",
-      "title": "Video | Akluj येथील कृषी मंडळ कृषी अधिकाऱ्याकडून पैशांची मागणी,पैसे मागितल्याची अधिकाऱ्याकडून कबुली | NDTV",
-      "region": "पश्चिम महाराष्ट्र",
-      "region_tier": "western_mh",
-      "category": "policy",
+      "cluster_id": "cl_7c31f774e884",
+      "title": "मासळीचे पाणी स्टेशनवर सांडल्यास दंड, संजय राऊतांचा लोढांचं नाव घेऊन थेट रेल्वेला सवाल",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "protest",
       "status": "READY",
-      "virality_score": 80.7,
+      "virality_score": 79.9,
       "score_breakdown": {
         "momentum_velocity": 26.5,
-        "convergence_freshness": 19.2,
-        "hyperlocal_proximity": 12.0,
-        "shareability_arousal": 13.0,
-        "visual_production_fit": 10.0,
+        "convergence_freshness": 17.4,
+        "hyperlocal_proximity": 8.5,
+        "shareability_arousal": 19.5,
+        "visual_production_fit": 8.0,
         "penalty": 0.0
       },
       "why_viral": [
-        "High DM-share utility (अनुदान)",
+        "High DM-share utility (इशारा, रेल्वे)",
         "Shock number/action (हजार)",
-        "High-arousal trigger (viral)",
-        "Cross-verified by 5 publishers (ndtvmarathi, news18marathi, sakal, tv9marathi)"
+        "High-arousal trigger (संताप, इशारा)",
+        "Cross-verified by 4 publishers (abpmajha, maharashtratimes, tv9marathi, zee24taas)"
       ],
       "risks": [],
-      "unique_publishers": 5,
+      "unique_publishers": 4,
       "publishers": [
-        "ndtvmarathi",
-        "news18marathi",
-        "sakal",
+        "abpmajha",
+        "maharashtratimes",
         "tv9marathi",
         "zee24taas"
       ],
@@ -186,155 +185,33 @@
         "web",
         "youtube"
       ],
-      "age_hours": 17.0,
-      "recommended_hook": "raw_quote_freeze",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "ndtvmarathi",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObVRmMlR5enRNSGdFbWxUUjhBS0RaZ0hMVGQ0WXZUVmVMR3dmQVFMaS1KOFYzbkFHWHk3WjB4WUhnbkF2dWV2akd3ODVyYWxZaDNZQ3lDSlVKalZQMW9sWXh1bzlwRmZuZEpvQ1hySFBDNjFjQ0FWMjNRS2JEWXNLZnBiMmpkRjVOdzZoMTNyTjVkdDdyS0NJSmw3RndQTWFPX1ZUX3NEcjF4LUxsSkdBUTI4Q2VFcXZDbVhtVHBuWndUMWFWSEoyUmZkVmhsSlRWR21NNGVkMA?oc=5",
-          "title": "Video | Akluj येथील कृषी मंडळ कृषी अधिकाऱ्याकडून पैशांची मागणी,पैसे मागितल्याची अधिकाऱ्याकडून कबुली | NDTV - NDTV Marath"
-        },
-        {
-          "publisher": "news18marathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=H_W7l1APiG4",
-          "title": "Malshiras News | अनुदानासाठी कृषी अधिकाऱ्यांची पैशांची मागणी?"
-        },
-        {
-          "publisher": "tv9marathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=UuWzzVZoXb0",
-          "title": "Solapur | अधिकाऱ्याची शेतकऱ्याकडून पैशांची मागणी आणि शिवीगाळ"
-        },
-        {
-          "publisher": "zee24taas",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=bpVTZH8gabc",
-          "title": "Solapur Agriculture Officer | अनुदानासाठी 4 हजारांची मागणी, कृषी अधिकाऱ्याचा VIDEO | Zee 24 Taas"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_531073594c5b",
-      "title": "पंचगंगेतील प्रदूषणाचा उद्रेक! लाखो मृत मासे घेऊन नागरिक जिल्हाधिकारी कार्यालयात",
-      "region": "कोल्हापूर • महाराष्ट्र",
-      "region_tier": "kolhapur",
-      "category": "rural",
-      "status": "READY",
-      "virality_score": 75.1,
-      "score_breakdown": {
-        "momentum_velocity": 22.4,
-        "convergence_freshness": 15.7,
-        "hyperlocal_proximity": 15.0,
-        "shareability_arousal": 12.0,
-        "visual_production_fit": 10.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High DM-share utility (शेतकरी)",
-        "Shock number/action (लाख)",
-        "High-arousal trigger (मृत मासे, प्रदूषण)",
-        "Cross-verified by 3 publishers (pudhari, saamtv, tv9marathi)"
-      ],
-      "risks": [],
-      "unique_publishers": 3,
-      "publishers": [
-        "pudhari",
-        "saamtv",
-        "tv9marathi"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 16.4,
-      "recommended_hook": "raw_quote_freeze",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "tv9marathi",
-          "platform": "web",
-          "url": "https://www.tv9marathi.com/videos/panchganga-river-pollution-sparks-protest-as-farmers-bring-dead-fish-1839259.html",
-          "title": "पंचगंगेतील प्रदूषणाचा उद्रेक! लाखो मृत मासे घेऊन नागरिक जिल्हाधिकारी कार्यालयात"
-        },
-        {
-          "publisher": "saamtv",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/la7I0YPxKVE",
-          "title": "मृत माशांचा खच घेऊन शेतकरी जिल्हाधिकारी कार्यालयात | Kolhapur Panchganga River Pollution"
-        },
-        {
-          "publisher": "pudhari",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=UNYTkE5aez4",
-          "title": "Panchganga River Pollution | जिल्हाधिकारी कार्यालयात आलेल्या शेतकऱ्यांना पोलिसांनी रोखलं"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_59d3e58fdc63",
-      "title": "Video | Udayanraje Bhosale | संजय राऊतांची लायकी काय? ठाकरेंनी राऊतांना पक्षातून काढावं - उदयनराजे भोसले",
-      "region": "महाराष्ट्र",
-      "region_tier": "maharashtra",
-      "category": "protest",
-      "status": "READY",
-      "virality_score": 71.3,
-      "score_breakdown": {
-        "momentum_velocity": 26.5,
-        "convergence_freshness": 19.8,
-        "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 8.5,
-        "visual_production_fit": 8.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "Shock number/action (लाख)",
-        "High-arousal trigger (आक्रमक)",
-        "Cross-verified by 6 publishers (lokmat, ndtvmarathi, pudhari, sakal)",
-        "Multi-platform pickup: web + youtube"
-      ],
-      "risks": [],
-      "unique_publishers": 6,
-      "publishers": [
-        "lokmat",
-        "ndtvmarathi",
-        "pudhari",
-        "sakal",
-        "tv9marathi"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 17.2,
+      "age_hours": 22.0,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "male",
       "sample_urls": [
         {
-          "publisher": "ndtvmarathi",
+          "publisher": "tv9marathi",
           "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYVRHV0Zlbm5ZWFZnMzJOTFpTSF9fLXNMaER5OGlLUE1oVE82RUNSWjdHUVpIZGt0emxJaGZzVVYtOHBqTGJlMGlIMmJBbl8zMlB4VXNJdXJ0OElkbDdkQTBXSzRRRUZCcFlzanMxMDBwYjZIMHFEMktnOVZid2ZzNzl0TTh3X0l5ZkxRSzgyZUR3YzZmT3c2YkZmQnBfdElERGtxZ01ybWRnN053SHdPWUU1cXpTclVCUzNsaWJLNDZiSFFxNjhiMlc5c04?oc=5",
-          "title": "Video | Udayanraje Bhosale | संजय राऊतांची लायकी काय? ठाकरेंनी राऊतांना पक्षातून काढावं - उदयनराजे भोसले - NDTV Marathi"
+          "url": "https://www.tv9marathi.com/national/central-railways-rs-1000-fish-water-fine-koli-protest-and-sanjay-rauts-outcry-1838989.html",
+          "title": "मासळीचे पाणी स्टेशनवर सांडल्यास दंड, संजय राऊतांचा लोढांचं नाव घेऊन थेट रेल्वेला सवाल"
         },
         {
-          "publisher": "lokmat",
+          "publisher": "maharashtratimes",
           "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRVZjMjE1MzV4blE0WC1acVhGMno0SDZfUUVjR1lkVGVtcG45ZDRXRzdkTzVVbVRCTmw4TXl0WnVUM3dTNjVXenpDNi1fYWJZYU5mTHJCZkZyLVBkNmN0MXBwQk9ubVQ0Z2hRckhiTTd3M0xVeHRLTV9LcVZvNWw5QmtPVU4yTDZmMWZnMVZXbllUY2xwYXBNS0RidV9yUE16LXFjVzBvcVBRR0dOOTF2ZDRwWFdGd0ZhdEJkcjAwZVprT2hRZlFNeldPMkpldlAxbWRqb08xY2NoSk5UUXpUOVJOWmk5eW_SAewBQVVfeXFMTnBxN1Q5anVrbTFzaEY1Q243cnNvYzIwcmhoRXM0Q3hhT0RiMXZGY0hUc0pZdFJCRmE0QmdvRFNoNDJBQzZwTFpGcUs0cnNDNklnVVZBMl8tTmxOTDFMZnctM2Zkc2dQSW5OUUxhTUVBWVhIamdFNnJvNTIwYTR4OEZBYlVZWlFLTTVjeFZnLUVqd2FDY0Z2Y29Ud21TclFoTWRnRkxiVm8zbWU5dWxEUWtrQ0NkcV9oQlhPVExEdS05U3VfVkJsVVlGUTZKbHU5SUxPWndwMFhfc3pQdTJRdl9RanhJSTlsMGEtZlA?oc=5",
-          "title": "संजय राऊतांच्या कथित वक्तव्याने नागपुरात भाजप आक्रमक; फोटोला काळे फासण्याचा प्रयत्न. Sanjay Raut - Lokmat.com"
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPOF9oVF9HMXFUWFo2cDNKN1NpTkZib19OY2hGWDNjUU9IOU5IQjlLQjNuT3pRd3FhQmliUFNUTHdrb1IzeFVCYng0QnMtZlBwaklZMW5xTktwbDk1dTFLYUpoQTIxMEdMel9qSEZwRnI1a2NCSnZlN05BeDExRWU4WWtZSi1SYUoxY1lfb2lYS0EtazNPaHFoc0N6akZZbDBZV0QyQ1ZWQnIxdXhpbnpNMVEyWlJ2RHRWMlJCVVMyOWlMc0EzRWV3RlBwVC12dVAxQ19JNjYwaF84V1hQOUZKVWQyZUVHSHNKNnotV01nY3I4RGVueVNkandXNNIBgAJBVV95cUxPVDZpRkEydXlScXhFVzhmQTR0aG1qdDBaSG9xZlJOR1RfZUtnOWlXSEFieTNaWmZMeHFXU2lYdnNMTjlBNlRKRExyZ3NFRzRQZ29Qb1YyM3VhU1FodHdaQnEzYXQ0aXhxaXg1LTY3cjRTQWhnUGJCN3VrczdYRk4telFJQWdvNGQwaUk2UHdKM0xZUURYNXVFamZWOWFYSVNOeXMxc0lzdnVSUklSeTBpLXNqRFdlXzAzVFlya0NmUGNUQ1dCUEZIdXc0ZDVuTTFZNDlOWVk0MjBUazVia0hKRGxSOElmbnBBYVhkSVFjOWRSQ3ZTRkt0WFZVY0VDVy1m?oc=5",
+          "title": "Mumbai News : कोळी बांधवांना रेल्वेचाही दणका, मासळीचे पाणी लोकल-फलाटावर सांडल्यास दंड, मच्छी मार्केट स्थलांतराच्या संकटा"
         },
         {
-          "publisher": "pudhari",
+          "publisher": "abpmajha",
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Lal0cTOUoMg",
-          "title": "udyanraje bhosale on sanjay raut संजय राऊतांच्या वक्तव्याविरोधात उदयनराजे आक्रमक"
+          "url": "https://www.youtube.com/watch?v=Phksu1hk4UY",
+          "title": "Koli Community in CSMT Local :मासळीचे पाणी सांडल्यास १ हजारांचा दंड, कोळी बांधवांचा संताप, म्हणाले.."
         },
         {
-          "publisher": "sakal",
+          "publisher": "zee24taas",
           "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/KHACtTPLkW0",
-          "title": "संजय राऊतांविरोधात मराठा समाज आक्रमक; 11 लाखांच्या बक्षिसाची घोषणा | Sanjay Raut"
+          "url": "https://www.youtube.com/watch?v=6OdVw9PRleQ",
+          "title": "Devendra Tandel | मासळीचे पाणी सांडल्यास 1000 रुपये दंड, तांडेलांचा रेल्वेला इशारा | Zee 24 Taas"
         }
       ]
     },
@@ -372,7 +249,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 12.9,
+      "age_hours": 13.5,
       "recommended_hook": "cctv_night_rec",
       "recommended_voice": "male",
       "sample_urls": [
@@ -403,16 +280,81 @@
       ]
     },
     {
+      "cluster_id": "cl_f200c89f85d2",
+      "title": "मृत मासे घेऊन जिल्हाधिकारी कार्यालयात घुसण्याचा प्रयत्न",
+      "region": "कोल्हापूर • महाराष्ट्र",
+      "region_tier": "kolhapur",
+      "category": "rural",
+      "status": "READY",
+      "virality_score": 70.1,
+      "score_breakdown": {
+        "momentum_velocity": 13.8,
+        "convergence_freshness": 17.3,
+        "hyperlocal_proximity": 15.0,
+        "shareability_arousal": 14.0,
+        "visual_production_fit": 10.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High DM-share utility (शेतकरी)",
+        "Shock number/action (लाख)",
+        "High-arousal trigger (आक्रमक, मृत मासे, प्रदूषण)",
+        "Cross-verified by 5 publishers (loksatta, ndtvmarathi, pudhari, saamtv)"
+      ],
+      "risks": [],
+      "unique_publishers": 5,
+      "publishers": [
+        "loksatta",
+        "ndtvmarathi",
+        "pudhari",
+        "saamtv",
+        "tv9marathi"
+      ],
+      "platforms": [
+        "web",
+        "youtube"
+      ],
+      "age_hours": 3.4,
+      "recommended_hook": "raw_quote_freeze",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "tv9marathi",
+          "platform": "web",
+          "url": "https://www.tv9marathi.com/videos/panchganga-river-pollution-sparks-protest-as-farmers-bring-dead-fish-1839259.html",
+          "title": "पंचगंगेतील प्रदूषणाचा उद्रेक! लाखो मृत मासे घेऊन नागरिक जिल्हाधिकारी कार्यालयात"
+        },
+        {
+          "publisher": "pudhari",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOY2dscEtTbEdCREc2ZDlJeS1uRjRVWFdiUmd0eUM4alVpbk9KeWNsTlZkazU4VWU3VEl2QllzWlEyNHEwT2RUVmxlVzJBRkpqREl0NnlkdEJPZFZDbFNqMlpHM242aXhtcUh3SDg3MmZybWtCRi1OejZWa0R5cDJwYnpSd0Q3NElTdVJONnpvd2RWSkxJd3JqemtsZUlxcGpEbVVXaERERQ?oc=5",
+          "title": "Kolhapur News : मृत मासे घेऊन जिल्हाधिकारी कार्यालयात घुसण्याचा प्रयत्न - Pudhari News"
+        },
+        {
+          "publisher": "loksatta",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSWtpY1pIWW9YWUUtdDRKZl94YzJ0SjQwdzJlMUhla3BUV2lnZW5ZTHpYZkY1NzZHSUg0bE1NY0NvNm1hUTdDZTZUQXkwcFloTG9wQWpiY2VjdWxpVnhKcFFpLUhVeHJieDZNRTlGZk1oNEZDallkR0lpd013M1dzY1g0eDhZc3V3ZzVtY0hQQnpnSkhEaVVMdkxZN1BmaVFOQ0wydW5xbWpLWmx5dWc4dExyczhsVzlTdnVkdNIBwwFBVV95cUxNblR1Z0FEeF9jdzlKOGx5SjJUNkpqT3hvNzdhOHJMSklONFlaajA4Q09kaG95elBiSDBIenB4Y01OTzMwMVRiTl9yUm1mN2c4em1qRDFZWk9HUmpiV2U2M0xfN3ZibDdaWk1RY1RnUXlBR1JSa29KdGhkeS1UYnJvdkNtbV9nMWtjQlNMWDNrbUtLOGRVdmhoNnFjM2Z2Q0t5WEw5MVZKMnZzUmZLWWNDWndiLWstSzFVaV9zbnNhUkZjakk?oc=5",
+          "title": "कोल्हापुरात मृत मासे घेवून जिल्हाधिकारी कार्यालयात घुसण्याचा शेतकऱ्यांचा प्रयत्न - Loksatta"
+        },
+        {
+          "publisher": "ndtvmarathi",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/-WnwrZzk-FI",
+          "title": "Kolhapur | कोल्हापुरात स्वाभिमानीचे कार्यकर्ते आक्रमक, मृत मास घेऊन जिल्हाधिकारी कार्यालयावर धडकले"
+        }
+      ]
+    },
+    {
       "cluster_id": "cl_19661ba98ec8",
       "title": "पाच हजारांची लाच भोवली; शाहूवाडी पोलिस ठाण्याच्या तत्कालीन हवालदाराला तीन वर्षे सक्तमजुरी",
       "region": "कोल्हापूर • महाराष्ट्र",
       "region_tier": "kolhapur",
       "category": "civic",
       "status": "READY",
-      "virality_score": 69.6,
+      "virality_score": 69.2,
       "score_breakdown": {
         "momentum_velocity": 24.3,
-        "convergence_freshness": 16.8,
+        "convergence_freshness": 16.4,
         "hyperlocal_proximity": 15.0,
         "shareability_arousal": 3.5,
         "visual_production_fit": 10.0,
@@ -435,7 +377,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 0.3,
+      "age_hours": 0.9,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -458,74 +400,65 @@
           "title": "लाच घेतल्याचं सिध्द झालं. हवालदाराला तीन वर्षे सक्तमजूरीची शिक्षा."
         }
       ]
-    }
-  ],
-  "ready_stories": [
+    },
     {
-      "cluster_id": "cl_ff940c978ba0",
-      "title": "Video | Akluj येथील कृषी मंडळ कृषी अधिकाऱ्याकडून पैशांची मागणी,पैसे मागितल्याची अधिकाऱ्याकडून कबुली | NDTV",
-      "region": "पश्चिम महाराष्ट्र",
-      "region_tier": "western_mh",
-      "category": "policy",
+      "cluster_id": "cl_c3d72d564165",
+      "title": "उत्तर भारतात थंडीची लाट, महाराष्ट्रातही गारठा वाढणार, हवामान विभागाचा अलर्ट",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "weather",
       "status": "READY",
-      "virality_score": 80.7,
+      "virality_score": 68.6,
       "score_breakdown": {
-        "momentum_velocity": 26.5,
-        "convergence_freshness": 19.2,
-        "hyperlocal_proximity": 12.0,
-        "shareability_arousal": 13.0,
-        "visual_production_fit": 10.0,
+        "momentum_velocity": 24.3,
+        "convergence_freshness": 16.3,
+        "hyperlocal_proximity": 8.5,
+        "shareability_arousal": 13.5,
+        "visual_production_fit": 6.0,
         "penalty": 0.0
       },
       "why_viral": [
-        "High DM-share utility (अनुदान)",
-        "Shock number/action (हजार)",
-        "High-arousal trigger (viral)",
-        "Cross-verified by 5 publishers (ndtvmarathi, news18marathi, sakal, tv9marathi)"
+        "High DM-share utility (पाऊस, हवामान, थंडी)",
+        "Cross-verified by 3 publishers (bbcmarathi, sakal, tv9marathi)",
+        "Multi-platform pickup: web + youtube"
       ],
       "risks": [],
-      "unique_publishers": 5,
+      "unique_publishers": 3,
       "publishers": [
-        "ndtvmarathi",
-        "news18marathi",
+        "bbcmarathi",
         "sakal",
-        "tv9marathi",
-        "zee24taas"
+        "tv9marathi"
       ],
       "platforms": [
         "web",
         "youtube"
       ],
-      "age_hours": 17.0,
-      "recommended_hook": "raw_quote_freeze",
+      "age_hours": 14.7,
+      "recommended_hook": "map_to_place",
       "recommended_voice": "female",
       "sample_urls": [
         {
-          "publisher": "ndtvmarathi",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObVRmMlR5enRNSGdFbWxUUjhBS0RaZ0hMVGQ0WXZUVmVMR3dmQVFMaS1KOFYzbkFHWHk3WjB4WUhnbkF2dWV2akd3ODVyYWxZaDNZQ3lDSlVKalZQMW9sWXh1bzlwRmZuZEpvQ1hySFBDNjFjQ0FWMjNRS2JEWXNLZnBiMmpkRjVOdzZoMTNyTjVkdDdyS0NJSmw3RndQTWFPX1ZUX3NEcjF4LUxsSkdBUTI4Q2VFcXZDbVhtVHBuWndUMWFWSEoyUmZkVmhsSlRWR21NNGVkMA?oc=5",
-          "title": "Video | Akluj येथील कृषी मंडळ कृषी अधिकाऱ्याकडून पैशांची मागणी,पैसे मागितल्याची अधिकाऱ्याकडून कबुली | NDTV - NDTV Marath"
-        },
-        {
-          "publisher": "news18marathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=H_W7l1APiG4",
-          "title": "Malshiras News | अनुदानासाठी कृषी अधिकाऱ्यांची पैशांची मागणी?"
-        },
-        {
           "publisher": "tv9marathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=UuWzzVZoXb0",
-          "title": "Solapur | अधिकाऱ्याची शेतकऱ्याकडून पैशांची मागणी आणि शिवीगाळ"
+          "platform": "web",
+          "url": "https://www.tv9marathi.com/photo-gallery/imd-weather-forecast-cold-wave-in-north-india-temperatures-to-drop-in-maharashtra-1839407.html",
+          "title": "Weather Forecast : उत्तर भारतात थंडीची लाट, महाराष्ट्रातही गारठा वाढणार, हवामान विभागाचा अलर्ट"
         },
         {
-          "publisher": "zee24taas",
+          "publisher": "sakal",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNXzJ4Nm44dGVnV1h3N0laaTVSY1E2V2EyemU0UnpMNW9GT3J0UHBQS2VrWUJKb09EVGlRVHNBZ0VoeWI0Nng4SzRDUkRnclk1ZnFhWF9RZDUxMXFXSGtTZGhIRGdPV1pGNWYxSjMwV0ZIZGJHa1hybk55dWpFdHIwNm9RZG1yTlNCUk56VGJZT0dwbGF3V0J1U3J1NkVvZmQ5ZEo4YzBMeWlTTEtWNHV4cGNjUVZyNWxTNXd1clEzOG0wRk1neVE?oc=5",
+          "title": "Mumbai Weather: मुंबईत हुडहुडी वाढणार! पुढील दोन-तीन दिवसांत पारा आणखी घसरणार; हवामान विभागाचा नवा अलर्ट - Esakal"
+        },
+        {
+          "publisher": "bbcmarathi",
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=bpVTZH8gabc",
-          "title": "Solapur Agriculture Officer | अनुदानासाठी 4 हजारांची मागणी, कृषी अधिकाऱ्याचा VIDEO | Zee 24 Taas"
+          "url": "https://www.youtube.com/watch?v=uHVHOpRX2Yw",
+          "title": "उत्तर भारतात थंडीचा ऑरेंज अलर्ट, महाराष्ट्रातही तापमान घसरणार? | BBC News Marathi"
         }
       ]
-    },
+    }
+  ],
+  "ready_stories": [
     {
       "cluster_id": "cl_7c31f774e884",
       "title": "मासळीचे पाणी स्टेशनवर सांडल्यास दंड, संजय राऊतांचा लोढांचं नाव घेऊन थेट रेल्वेला सवाल",
@@ -560,7 +493,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 21.4,
+      "age_hours": 22.0,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "male",
       "sample_urls": [
@@ -625,7 +558,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 16.0,
+      "age_hours": 16.6,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "male",
       "sample_urls": [
@@ -652,63 +585,6 @@
           "platform": "web",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYVRHV0Zlbm5ZWFZnMzJOTFpTSF9fLXNMaER5OGlLUE1oVE82RUNSWjdHUVpIZGt0emxJaGZzVVYtOHBqTGJlMGlIMmJBbl8zMlB4VXNJdXJ0OElkbDdkQTBXSzRRRUZCcFlzanMxMDBwYjZIMHFEMktnOVZid2ZzNzl0TTh3X0l5ZkxRSzgyZUR3YzZmT3c2YkZmQnBfdElERGtxZ01ybWRnN053SHdPWUU1cXpTclVCUzNsaWJLNDZiSFFxNjhiMlc5c04?oc=5",
           "title": "Video | Udayanraje Bhosale | संजय राऊतांची लायकी काय? ठाकरेंनी राऊतांना पक्षातून काढावं - उदयनराजे भोसले - NDTV Marathi"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_531073594c5b",
-      "title": "पंचगंगेतील प्रदूषणाचा उद्रेक! लाखो मृत मासे घेऊन नागरिक जिल्हाधिकारी कार्यालयात",
-      "region": "कोल्हापूर • महाराष्ट्र",
-      "region_tier": "kolhapur",
-      "category": "rural",
-      "status": "READY",
-      "virality_score": 75.1,
-      "score_breakdown": {
-        "momentum_velocity": 22.4,
-        "convergence_freshness": 15.7,
-        "hyperlocal_proximity": 15.0,
-        "shareability_arousal": 12.0,
-        "visual_production_fit": 10.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High DM-share utility (शेतकरी)",
-        "Shock number/action (लाख)",
-        "High-arousal trigger (मृत मासे, प्रदूषण)",
-        "Cross-verified by 3 publishers (pudhari, saamtv, tv9marathi)"
-      ],
-      "risks": [],
-      "unique_publishers": 3,
-      "publishers": [
-        "pudhari",
-        "saamtv",
-        "tv9marathi"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 16.4,
-      "recommended_hook": "raw_quote_freeze",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "tv9marathi",
-          "platform": "web",
-          "url": "https://www.tv9marathi.com/videos/panchganga-river-pollution-sparks-protest-as-farmers-bring-dead-fish-1839259.html",
-          "title": "पंचगंगेतील प्रदूषणाचा उद्रेक! लाखो मृत मासे घेऊन नागरिक जिल्हाधिकारी कार्यालयात"
-        },
-        {
-          "publisher": "saamtv",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/la7I0YPxKVE",
-          "title": "मृत माशांचा खच घेऊन शेतकरी जिल्हाधिकारी कार्यालयात | Kolhapur Panchganga River Pollution"
-        },
-        {
-          "publisher": "pudhari",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=UNYTkE5aez4",
-          "title": "Panchganga River Pollution | जिल्हाधिकारी कार्यालयात आलेल्या शेतकऱ्यांना पोलिसांनी रोखलं"
         }
       ]
     },
@@ -747,7 +623,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 14.2,
+      "age_hours": 14.7,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "male",
       "sample_urls": [
@@ -774,71 +650,6 @@
           "platform": "web",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYVRHV0Zlbm5ZWFZnMzJOTFpTSF9fLXNMaER5OGlLUE1oVE82RUNSWjdHUVpIZGt0emxJaGZzVVYtOHBqTGJlMGlIMmJBbl8zMlB4VXNJdXJ0OElkbDdkQTBXSzRRRUZCcFlzanMxMDBwYjZIMHFEMktnOVZid2ZzNzl0TTh3X0l5ZkxRSzgyZUR3YzZmT3c2YkZmQnBfdElERGtxZ01ybWRnN053SHdPWUU1cXpTclVCUzNsaWJLNDZiSFFxNjhiMlc5c04?oc=5",
           "title": "Video | Udayanraje Bhosale | संजय राऊतांची लायकी काय? ठाकरेंनी राऊतांना पक्षातून काढावं - उदयनराजे भोसले - NDTV Marathi"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_59d3e58fdc63",
-      "title": "Video | Udayanraje Bhosale | संजय राऊतांची लायकी काय? ठाकरेंनी राऊतांना पक्षातून काढावं - उदयनराजे भोसले",
-      "region": "महाराष्ट्र",
-      "region_tier": "maharashtra",
-      "category": "protest",
-      "status": "READY",
-      "virality_score": 71.3,
-      "score_breakdown": {
-        "momentum_velocity": 26.5,
-        "convergence_freshness": 19.8,
-        "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 8.5,
-        "visual_production_fit": 8.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "Shock number/action (लाख)",
-        "High-arousal trigger (आक्रमक)",
-        "Cross-verified by 6 publishers (lokmat, ndtvmarathi, pudhari, sakal)",
-        "Multi-platform pickup: web + youtube"
-      ],
-      "risks": [],
-      "unique_publishers": 6,
-      "publishers": [
-        "lokmat",
-        "ndtvmarathi",
-        "pudhari",
-        "sakal",
-        "tv9marathi"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 17.2,
-      "recommended_hook": "raw_quote_freeze",
-      "recommended_voice": "male",
-      "sample_urls": [
-        {
-          "publisher": "ndtvmarathi",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYVRHV0Zlbm5ZWFZnMzJOTFpTSF9fLXNMaER5OGlLUE1oVE82RUNSWjdHUVpIZGt0emxJaGZzVVYtOHBqTGJlMGlIMmJBbl8zMlB4VXNJdXJ0OElkbDdkQTBXSzRRRUZCcFlzanMxMDBwYjZIMHFEMktnOVZid2ZzNzl0TTh3X0l5ZkxRSzgyZUR3YzZmT3c2YkZmQnBfdElERGtxZ01ybWRnN053SHdPWUU1cXpTclVCUzNsaWJLNDZiSFFxNjhiMlc5c04?oc=5",
-          "title": "Video | Udayanraje Bhosale | संजय राऊतांची लायकी काय? ठाकरेंनी राऊतांना पक्षातून काढावं - उदयनराजे भोसले - NDTV Marathi"
-        },
-        {
-          "publisher": "lokmat",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRVZjMjE1MzV4blE0WC1acVhGMno0SDZfUUVjR1lkVGVtcG45ZDRXRzdkTzVVbVRCTmw4TXl0WnVUM3dTNjVXenpDNi1fYWJZYU5mTHJCZkZyLVBkNmN0MXBwQk9ubVQ0Z2hRckhiTTd3M0xVeHRLTV9LcVZvNWw5QmtPVU4yTDZmMWZnMVZXbllUY2xwYXBNS0RidV9yUE16LXFjVzBvcVBRR0dOOTF2ZDRwWFdGd0ZhdEJkcjAwZVprT2hRZlFNeldPMkpldlAxbWRqb08xY2NoSk5UUXpUOVJOWmk5eW_SAewBQVVfeXFMTnBxN1Q5anVrbTFzaEY1Q243cnNvYzIwcmhoRXM0Q3hhT0RiMXZGY0hUc0pZdFJCRmE0QmdvRFNoNDJBQzZwTFpGcUs0cnNDNklnVVZBMl8tTmxOTDFMZnctM2Zkc2dQSW5OUUxhTUVBWVhIamdFNnJvNTIwYTR4OEZBYlVZWlFLTTVjeFZnLUVqd2FDY0Z2Y29Ud21TclFoTWRnRkxiVm8zbWU5dWxEUWtrQ0NkcV9oQlhPVExEdS05U3VfVkJsVVlGUTZKbHU5SUxPWndwMFhfc3pQdTJRdl9RanhJSTlsMGEtZlA?oc=5",
-          "title": "संजय राऊतांच्या कथित वक्तव्याने नागपुरात भाजप आक्रमक; फोटोला काळे फासण्याचा प्रयत्न. Sanjay Raut - Lokmat.com"
-        },
-        {
-          "publisher": "pudhari",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Lal0cTOUoMg",
-          "title": "udyanraje bhosale on sanjay raut संजय राऊतांच्या वक्तव्याविरोधात उदयनराजे आक्रमक"
-        },
-        {
-          "publisher": "sakal",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/KHACtTPLkW0",
-          "title": "संजय राऊतांविरोधात मराठा समाज आक्रमक; 11 लाखांच्या बक्षिसाची घोषणा | Sanjay Raut"
         }
       ]
     },
@@ -877,7 +688,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 15.2,
+      "age_hours": 15.7,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "male",
       "sample_urls": [
@@ -904,71 +715,6 @@
           "platform": "web",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYVRHV0Zlbm5ZWFZnMzJOTFpTSF9fLXNMaER5OGlLUE1oVE82RUNSWjdHUVpIZGt0emxJaGZzVVYtOHBqTGJlMGlIMmJBbl8zMlB4VXNJdXJ0OElkbDdkQTBXSzRRRUZCcFlzanMxMDBwYjZIMHFEMktnOVZid2ZzNzl0TTh3X0l5ZkxRSzgyZUR3YzZmT3c2YkZmQnBfdElERGtxZ01ybWRnN053SHdPWUU1cXpTclVCUzNsaWJLNDZiSFFxNjhiMlc5c04?oc=5",
           "title": "Video | Udayanraje Bhosale | संजय राऊतांची लायकी काय? ठाकरेंनी राऊतांना पक्षातून काढावं - उदयनराजे भोसले - NDTV Marathi"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_f200c89f85d2",
-      "title": "मृत मासे घेऊन जिल्हाधिकारी कार्यालयात घुसण्याचा प्रयत्न",
-      "region": "कोल्हापूर • महाराष्ट्र",
-      "region_tier": "kolhapur",
-      "category": "rural",
-      "status": "READY",
-      "virality_score": 70.5,
-      "score_breakdown": {
-        "momentum_velocity": 13.8,
-        "convergence_freshness": 17.7,
-        "hyperlocal_proximity": 15.0,
-        "shareability_arousal": 14.0,
-        "visual_production_fit": 10.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High DM-share utility (शेतकरी)",
-        "Shock number/action (लाख)",
-        "High-arousal trigger (आक्रमक, मृत मासे, प्रदूषण)",
-        "Cross-verified by 5 publishers (loksatta, ndtvmarathi, pudhari, saamtv)"
-      ],
-      "risks": [],
-      "unique_publishers": 5,
-      "publishers": [
-        "loksatta",
-        "ndtvmarathi",
-        "pudhari",
-        "saamtv",
-        "tv9marathi"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 2.8,
-      "recommended_hook": "raw_quote_freeze",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "tv9marathi",
-          "platform": "web",
-          "url": "https://www.tv9marathi.com/videos/panchganga-river-pollution-sparks-protest-as-farmers-bring-dead-fish-1839259.html",
-          "title": "पंचगंगेतील प्रदूषणाचा उद्रेक! लाखो मृत मासे घेऊन नागरिक जिल्हाधिकारी कार्यालयात"
-        },
-        {
-          "publisher": "pudhari",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOY2dscEtTbEdCREc2ZDlJeS1uRjRVWFdiUmd0eUM4alVpbk9KeWNsTlZkazU4VWU3VEl2QllzWlEyNHEwT2RUVmxlVzJBRkpqREl0NnlkdEJPZFZDbFNqMlpHM242aXhtcUh3SDg3MmZybWtCRi1OejZWa0R5cDJwYnpSd0Q3NElTdVJONnpvd2RWSkxJd3JqemtsZUlxcGpEbVVXaERERQ?oc=5",
-          "title": "Kolhapur News : मृत मासे घेऊन जिल्हाधिकारी कार्यालयात घुसण्याचा प्रयत्न - Pudhari News"
-        },
-        {
-          "publisher": "loksatta",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSWtpY1pIWW9YWUUtdDRKZl94YzJ0SjQwdzJlMUhla3BUV2lnZW5ZTHpYZkY1NzZHSUg0bE1NY0NvNm1hUTdDZTZUQXkwcFloTG9wQWpiY2VjdWxpVnhKcFFpLUhVeHJieDZNRTlGZk1oNEZDallkR0lpd013M1dzY1g0eDhZc3V3ZzVtY0hQQnpnSkhEaVVMdkxZN1BmaVFOQ0wydW5xbWpLWmx5dWc4dExyczhsVzlTdnVkdNIBwwFBVV95cUxNblR1Z0FEeF9jdzlKOGx5SjJUNkpqT3hvNzdhOHJMSklONFlaajA4Q09kaG95elBiSDBIenB4Y01OTzMwMVRiTl9yUm1mN2c4em1qRDFZWk9HUmpiV2U2M0xfN3ZibDdaWk1RY1RnUXlBR1JSa29KdGhkeS1UYnJvdkNtbV9nMWtjQlNMWDNrbUtLOGRVdmhoNnFjM2Z2Q0t5WEw5MVZKMnZzUmZLWWNDWndiLWstSzFVaV9zbnNhUkZjakk?oc=5",
-          "title": "कोल्हापुरात मृत मासे घेवून जिल्हाधिकारी कार्यालयात घुसण्याचा शेतकऱ्यांचा प्रयत्न - Loksatta"
-        },
-        {
-          "publisher": "ndtvmarathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/-WnwrZzk-FI",
-          "title": "Kolhapur | कोल्हापुरात स्वाभिमानीचे कार्यकर्ते आक्रमक, मृत मास घेऊन जिल्हाधिकारी कार्यालयावर धडकले"
         }
       ]
     },
@@ -1006,7 +752,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 12.9,
+      "age_hours": 13.5,
       "recommended_hook": "cctv_night_rec",
       "recommended_voice": "male",
       "sample_urls": [
@@ -1037,67 +783,67 @@
       ]
     },
     {
-      "cluster_id": "cl_35c10d909db5",
-      "title": "मराठा आरक्षणाच्या मागण्या मान्य न झाल्यास पुन्हा आंदोलन छेडणार; मनोज जरांगेंचा सरकारला इशारा",
-      "region": "भारत / इतर",
-      "region_tier": "india",
-      "category": "protest",
+      "cluster_id": "cl_f200c89f85d2",
+      "title": "मृत मासे घेऊन जिल्हाधिकारी कार्यालयात घुसण्याचा प्रयत्न",
+      "region": "कोल्हापूर • महाराष्ट्र",
+      "region_tier": "kolhapur",
+      "category": "rural",
       "status": "READY",
-      "virality_score": 70.3,
+      "virality_score": 70.1,
       "score_breakdown": {
-        "momentum_velocity": 26.5,
-        "convergence_freshness": 16.8,
-        "hyperlocal_proximity": 4.0,
-        "shareability_arousal": 15.0,
-        "visual_production_fit": 8.0,
+        "momentum_velocity": 13.8,
+        "convergence_freshness": 17.3,
+        "hyperlocal_proximity": 15.0,
+        "shareability_arousal": 14.0,
+        "visual_production_fit": 10.0,
         "penalty": 0.0
       },
       "why_viral": [
-        "High DM-share utility (इशारा)",
+        "High DM-share utility (शेतकरी)",
         "Shock number/action (लाख)",
-        "High-arousal trigger (आंदोलन, इशारा)",
-        "Cross-verified by 6 publishers (abpmajha, ndtvmarathi, pudhari, sakal)"
+        "High-arousal trigger (आक्रमक, मृत मासे, प्रदूषण)",
+        "Cross-verified by 5 publishers (loksatta, ndtvmarathi, pudhari, saamtv)"
       ],
       "risks": [],
-      "unique_publishers": 6,
+      "unique_publishers": 5,
       "publishers": [
-        "abpmajha",
+        "loksatta",
         "ndtvmarathi",
         "pudhari",
-        "sakal",
+        "saamtv",
         "tv9marathi"
       ],
       "platforms": [
         "web",
         "youtube"
       ],
-      "age_hours": 19.0,
+      "age_hours": 3.4,
       "recommended_hook": "raw_quote_freeze",
-      "recommended_voice": "male",
+      "recommended_voice": "female",
       "sample_urls": [
         {
           "publisher": "tv9marathi",
           "platform": "web",
-          "url": "https://www.tv9marathi.com/videos/manoj-jarange-agitation-looms-over-maratha-reservation-kunbi-certificates-1839063.html",
-          "title": "Manoj Jarange Patil : मराठा आरक्षणाच्या मागण्या मान्य न झाल्यास पुन्हा आंदोलन छेडणार; मनोज जरांगेंचा सरकारला इशारा"
+          "url": "https://www.tv9marathi.com/videos/panchganga-river-pollution-sparks-protest-as-farmers-bring-dead-fish-1839259.html",
+          "title": "पंचगंगेतील प्रदूषणाचा उद्रेक! लाखो मृत मासे घेऊन नागरिक जिल्हाधिकारी कार्यालयात"
+        },
+        {
+          "publisher": "pudhari",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOY2dscEtTbEdCREc2ZDlJeS1uRjRVWFdiUmd0eUM4alVpbk9KeWNsTlZkazU4VWU3VEl2QllzWlEyNHEwT2RUVmxlVzJBRkpqREl0NnlkdEJPZFZDbFNqMlpHM242aXhtcUh3SDg3MmZybWtCRi1OejZWa0R5cDJwYnpSd0Q3NElTdVJONnpvd2RWSkxJd3JqemtsZUlxcGpEbVVXaERERQ?oc=5",
+          "title": "Kolhapur News : मृत मासे घेऊन जिल्हाधिकारी कार्यालयात घुसण्याचा प्रयत्न - Pudhari News"
+        },
+        {
+          "publisher": "loksatta",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSWtpY1pIWW9YWUUtdDRKZl94YzJ0SjQwdzJlMUhla3BUV2lnZW5ZTHpYZkY1NzZHSUg0bE1NY0NvNm1hUTdDZTZUQXkwcFloTG9wQWpiY2VjdWxpVnhKcFFpLUhVeHJieDZNRTlGZk1oNEZDallkR0lpd013M1dzY1g0eDhZc3V3ZzVtY0hQQnpnSkhEaVVMdkxZN1BmaVFOQ0wydW5xbWpLWmx5dWc4dExyczhsVzlTdnVkdNIBwwFBVV95cUxNblR1Z0FEeF9jdzlKOGx5SjJUNkpqT3hvNzdhOHJMSklONFlaajA4Q09kaG95elBiSDBIenB4Y01OTzMwMVRiTl9yUm1mN2c4em1qRDFZWk9HUmpiV2U2M0xfN3ZibDdaWk1RY1RnUXlBR1JSa29KdGhkeS1UYnJvdkNtbV9nMWtjQlNMWDNrbUtLOGRVdmhoNnFjM2Z2Q0t5WEw5MVZKMnZzUmZLWWNDWndiLWstSzFVaV9zbnNhUkZjakk?oc=5",
+          "title": "कोल्हापुरात मृत मासे घेवून जिल्हाधिकारी कार्यालयात घुसण्याचा शेतकऱ्यांचा प्रयत्न - Loksatta"
         },
         {
           "publisher": "ndtvmarathi",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ0xGTEpITTRfMFRCdFF6Y1lrbEhkM3BOdU53TVhNNzdKXzhfU0NSSHpwSm1TUDIzcFhnUnQ3Zy1oZVJtS1FMYXNSWnVTblJpandVV1Fjc2JGaVlsNVJIOFVYd0o0YzNmT3MzRV9JeFRGbU8wdm15TGFpbTdqRDVuakUzT3NaTWdnb1g5V1dmQUpwdGlnNndRdEdySVJ2WGhuaVltWFVFNEhDV1RqVnlldmRaMmN5T0N2czFXc1l4NGs?oc=5",
-          "title": "Video | मागण्या मान्य न झाल्यास पुन्हा आंदोलन करणार, Manoj Jarange यांचा इशारा | Maratha reservation | NDTV - NDTV Marat"
-        },
-        {
-          "publisher": "sakal",
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=K7K-Lz6STlw",
-          "title": "Live Manoj Jarange Patil : 'मी पुन्हा आंदोलन करणार'; जरांगेंनी स्पष्ट केली भूमिका | Live"
-        },
-        {
-          "publisher": "zee24taas",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=HfjOyckKoGs",
-          "title": "Manoj Jarange Patil Exclusive | 54 लाख प्रमाणपत्रांचा दावा, जरांगेंचा सरकारला पुन्हा इशारा"
+          "url": "https://www.youtube.com/shorts/-WnwrZzk-FI",
+          "title": "Kolhapur | कोल्हापुरात स्वाभिमानीचे कार्यकर्ते आक्रमक, मृत मास घेऊन जिल्हाधिकारी कार्यालयावर धडकले"
         }
       ]
     },
@@ -1134,7 +880,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 18.6,
+      "age_hours": 19.2,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "male",
       "sample_urls": [
@@ -1155,63 +901,6 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=f5oVvUPl5eY",
           "title": "Kolhapur | कोल्हापुरात Sanjay Raut यांच्याविरोधात भाजप युवा मोर्चाचं आंदोलन"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_19661ba98ec8",
-      "title": "पाच हजारांची लाच भोवली; शाहूवाडी पोलिस ठाण्याच्या तत्कालीन हवालदाराला तीन वर्षे सक्तमजुरी",
-      "region": "कोल्हापूर • महाराष्ट्र",
-      "region_tier": "kolhapur",
-      "category": "civic",
-      "status": "READY",
-      "virality_score": 69.6,
-      "score_breakdown": {
-        "momentum_velocity": 24.3,
-        "convergence_freshness": 16.8,
-        "hyperlocal_proximity": 15.0,
-        "shareability_arousal": 3.5,
-        "visual_production_fit": 10.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "Shock number/action (हजार)",
-        "Cross-verified by 3 publishers (pudhari, sakal, snewskolhapur)",
-        "Multi-platform pickup: web + youtube",
-        "Hyperlocal Kolhapur audience match"
-      ],
-      "risks": [],
-      "unique_publishers": 3,
-      "publishers": [
-        "pudhari",
-        "sakal",
-        "snewskolhapur"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 0.3,
-      "recommended_hook": "word_lock_stack",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "sakal",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPOGhHbEhjSjh4eHpCajk3dW8ySThnQ0k3VzYxSmhPc3did3VNYjQyd0cwejAxaVdHLTc4bXhQSnV6YnBkMU5FNFpfMmVRYUxscGxBdVhQWlNkQWNGVzhFN2RmV3ZKaW13N0VpY0tPa3BKcmhLdmNfOUhUTkd1Mk41LWR6T3F3MEw2Z2ZhM3ozZ1Zxby1MNlR1TGZLamJMaVJPeks0Z2g5WmRIV1kwSmVQTm41bzJoSHpLWlBjSk1CR3Y3eno3U0tGVEw3aWNIa0RxLWNFNEFjVmpLOWF4Z0lrYlZFbnVibTFVNGRNZVVjdjB0QTBrT25wb2NrLWRsc2EwcDVkN2Y0RHZXNEYx?oc=5",
-          "title": "Kolhapur Bribery Case: पाच हजारांची लाच भोवली; शाहूवाडी पोलिस ठाण्याच्या तत्कालीन हवालदाराला तीन वर्षे सक्तमजुरी - Esaka"
-        },
-        {
-          "publisher": "pudhari",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOS1KNmJ3MU9MMVA3RVVBWVFMaTRFTGg1b29IYnc5bFNtWXhkbVlXaE9GSWFZaXJxdURiNWV2ajRTMHFfdVRDTVVRdC1aS05lYklTdGFaRFdlMW42TE84d3pDSmExcFYyZG1sc18zNXJnWmJxVlljUVU0TmdfRzhDTkNEMlB0YURlODh4a2ZmUVNxblhHOHcxTzdCanpWYUV5Q2JGRVJyZWN1Y0JNMTRpQnpIcFdxSklDeFNTM1Z6d3k3Rk9lTnpfU2xwcExuMWQ1ejE0?oc=5",
-          "title": "Kolhapur Bribery Case| पाच हजारांची लाच घेणार्‍या पोलिसाला तीन वर्षांची सक्तमजुरी - Pudhari News"
-        },
-        {
-          "publisher": "snewskolhapur",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=0o6CIxFaayI",
-          "title": "लाच घेतल्याचं सिध्द झालं. हवालदाराला तीन वर्षे सक्तमजूरीची शिक्षा."
         }
       ]
     },
@@ -1248,7 +937,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 16.0,
+      "age_hours": 16.6,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "female",
       "sample_urls": [
@@ -1275,6 +964,63 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=nQtKHZ_CNLM",
           "title": "Mumbai | नववर्षाच्या स्वागतासाठी मुंबई पोलिसांकडून तगडा बंदोबस्त"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_19661ba98ec8",
+      "title": "पाच हजारांची लाच भोवली; शाहूवाडी पोलिस ठाण्याच्या तत्कालीन हवालदाराला तीन वर्षे सक्तमजुरी",
+      "region": "कोल्हापूर • महाराष्ट्र",
+      "region_tier": "kolhapur",
+      "category": "civic",
+      "status": "READY",
+      "virality_score": 69.2,
+      "score_breakdown": {
+        "momentum_velocity": 24.3,
+        "convergence_freshness": 16.4,
+        "hyperlocal_proximity": 15.0,
+        "shareability_arousal": 3.5,
+        "visual_production_fit": 10.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "Shock number/action (हजार)",
+        "Cross-verified by 3 publishers (pudhari, sakal, snewskolhapur)",
+        "Multi-platform pickup: web + youtube",
+        "Hyperlocal Kolhapur audience match"
+      ],
+      "risks": [],
+      "unique_publishers": 3,
+      "publishers": [
+        "pudhari",
+        "sakal",
+        "snewskolhapur"
+      ],
+      "platforms": [
+        "web",
+        "youtube"
+      ],
+      "age_hours": 0.9,
+      "recommended_hook": "word_lock_stack",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "sakal",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPOGhHbEhjSjh4eHpCajk3dW8ySThnQ0k3VzYxSmhPc3did3VNYjQyd0cwejAxaVdHLTc4bXhQSnV6YnBkMU5FNFpfMmVRYUxscGxBdVhQWlNkQWNGVzhFN2RmV3ZKaW13N0VpY0tPa3BKcmhLdmNfOUhUTkd1Mk41LWR6T3F3MEw2Z2ZhM3ozZ1Zxby1MNlR1TGZLamJMaVJPeks0Z2g5WmRIV1kwSmVQTm41bzJoSHpLWlBjSk1CR3Y3eno3U0tGVEw3aWNIa0RxLWNFNEFjVmpLOWF4Z0lrYlZFbnVibTFVNGRNZVVjdjB0QTBrT25wb2NrLWRsc2EwcDVkN2Y0RHZXNEYx?oc=5",
+          "title": "Kolhapur Bribery Case: पाच हजारांची लाच भोवली; शाहूवाडी पोलिस ठाण्याच्या तत्कालीन हवालदाराला तीन वर्षे सक्तमजुरी - Esaka"
+        },
+        {
+          "publisher": "pudhari",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNOS1KNmJ3MU9MMVA3RVVBWVFMaTRFTGg1b29IYnc5bFNtWXhkbVlXaE9GSWFZaXJxdURiNWV2ajRTMHFfdVRDTVVRdC1aS05lYklTdGFaRFdlMW42TE84d3pDSmExcFYyZG1sc18zNXJnWmJxVlljUVU0TmdfRzhDTkNEMlB0YURlODh4a2ZmUVNxblhHOHcxTzdCanpWYUV5Q2JGRVJyZWN1Y0JNMTRpQnpIcFdxSklDeFNTM1Z6d3k3Rk9lTnpfU2xwcExuMWQ1ejE0?oc=5",
+          "title": "Kolhapur Bribery Case| पाच हजारांची लाच घेणार्‍या पोलिसाला तीन वर्षांची सक्तमजुरी - Pudhari News"
+        },
+        {
+          "publisher": "snewskolhapur",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=0o6CIxFaayI",
+          "title": "लाच घेतल्याचं सिध्द झालं. हवालदाराला तीन वर्षे सक्तमजूरीची शिक्षा."
         }
       ]
     },
@@ -1311,7 +1057,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 22.3,
+      "age_hours": 22.8,
       "recommended_hook": "doc_keyline",
       "recommended_voice": "male",
       "sample_urls": [
@@ -1367,7 +1113,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 16.1,
+      "age_hours": 16.7,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "female",
       "sample_urls": [
@@ -1423,7 +1169,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 14.1,
+      "age_hours": 14.7,
       "recommended_hook": "map_to_place",
       "recommended_voice": "female",
       "sample_urls": [
@@ -1479,7 +1225,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 14.7,
+      "age_hours": 15.3,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "female",
       "sample_urls": [
@@ -1542,7 +1288,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 13.9,
+      "age_hours": 14.4,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -1598,7 +1344,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 18.1,
+      "age_hours": 18.7,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "male",
       "sample_urls": [
@@ -1663,7 +1409,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 18.1,
+      "age_hours": 18.7,
       "recommended_hook": "evidence_stamp",
       "recommended_voice": "male",
       "sample_urls": [
@@ -1725,7 +1471,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 12.9,
+      "age_hours": 13.4,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -1752,55 +1498,6 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=Y_qYPia5RPQ",
           "title": "Solapur Municipal Corporation | सोलापूर महापालिकेच्या आयुक्तपदी यशनी नागराजन | Zee 24 Taas"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_4cb0eea3b781",
-      "title": "Solapur Agriculture Officer Video News | अनुदानासाठी कृषी अधिकाऱ्याने पैसे मागितले?,व्हिडिओ व्हायरल",
-      "region": "पश्चिम महाराष्ट्र",
-      "region_tier": "western_mh",
-      "category": "policy",
-      "status": "READY",
-      "virality_score": 66.2,
-      "score_breakdown": {
-        "momentum_velocity": 20.6,
-        "convergence_freshness": 11.6,
-        "hyperlocal_proximity": 12.0,
-        "shareability_arousal": 13.0,
-        "visual_production_fit": 9.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High DM-share utility (अनुदान)",
-        "Shock number/action (हजार)",
-        "High-arousal trigger (व्हायरल)",
-        "Cross-verified by 2 publishers (news18marathi, zee24taas)"
-      ],
-      "risks": [],
-      "unique_publishers": 2,
-      "publishers": [
-        "news18marathi",
-        "zee24taas"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "age_hours": 16.2,
-      "recommended_hook": "raw_quote_freeze",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "news18marathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=ljTuRGYFKVA",
-          "title": "Solapur Agriculture Officer Video News | अनुदानासाठी कृषी अधिकाऱ्याने पैसे मागितले?,व्हिडिओ व्हायरल"
-        },
-        {
-          "publisher": "zee24taas",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=bpVTZH8gabc",
-          "title": "Solapur Agriculture Officer | अनुदानासाठी 4 हजारांची मागणी, कृषी अधिकाऱ्याचा VIDEO | Zee 24 Taas"
         }
       ]
     },
@@ -1839,7 +1536,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 19.9,
+      "age_hours": 20.5,
       "recommended_hook": "evidence_stamp",
       "recommended_voice": "male",
       "sample_urls": [
@@ -1903,7 +1600,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 12.3,
+      "age_hours": 12.8,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -1964,7 +1661,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 14.1,
+      "age_hours": 14.7,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -2022,7 +1719,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 20.2,
+      "age_hours": 20.7,
       "recommended_hook": "warning_siren_flash",
       "recommended_voice": "female",
       "sample_urls": [
@@ -2084,7 +1781,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 19.9,
+      "age_hours": 20.5,
       "recommended_hook": "warning_siren_flash",
       "recommended_voice": "male",
       "sample_urls": [
@@ -2139,7 +1836,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 13.9,
+      "age_hours": 14.4,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -2196,7 +1893,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 18.2,
+      "age_hours": 18.8,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "male",
       "sample_urls": [
@@ -2253,7 +1950,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 21.1,
+      "age_hours": 21.7,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -2316,7 +2013,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 17.4,
+      "age_hours": 18.0,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "male",
       "sample_urls": [
@@ -2337,70 +2034,6 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/shorts/a9qYVmCzgn8",
           "title": "Udayanraje Bhosale | Satara | उदयन राजे भोसले संजय राऊतांवर वाईट चिडले, उद्धव ठाकरेंना ही सुनावले"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_db1088f9aca4",
-      "title": "संजय राऊतांच्या घराबाहेर शिंदेंच्या शिवसेनेचे आंदोलन, संभाजी महाराजांच्या वक्तव्यावरून संताप",
-      "region": "महाराष्ट्र",
-      "region_tier": "maharashtra",
-      "category": "protest",
-      "status": "READY",
-      "virality_score": 64.1,
-      "score_breakdown": {
-        "momentum_velocity": 26.5,
-        "convergence_freshness": 17.1,
-        "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 6.0,
-        "visual_production_fit": 6.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High-arousal trigger (संताप, आंदोलन, वाद)",
-        "Cross-verified by 8 publishers (abpmajha, bbcmarathi, loksatta, maharashtratimes)",
-        "Multi-platform pickup: web + youtube"
-      ],
-      "risks": [],
-      "unique_publishers": 8,
-      "publishers": [
-        "abpmajha",
-        "bbcmarathi",
-        "loksatta",
-        "maharashtratimes",
-        "saamtv"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 16.4,
-      "recommended_hook": "raw_quote_freeze",
-      "recommended_voice": "male",
-      "sample_urls": [
-        {
-          "publisher": "tv9marathi",
-          "platform": "web",
-          "url": "https://www.tv9marathi.com/videos/shinde-sena-protests-outside-sanjay-raut-house-over-sambhaji-maharaj-remarks-1839165.html",
-          "title": "संजय राऊतांच्या घराबाहेर शिंदेंच्या शिवसेनेचे आंदोलन, संभाजी महाराजांच्या वक्तव्यावरून संताप"
-        },
-        {
-          "publisher": "loksatta",
-          "platform": "web",
-          "url": "https://www.loksatta.com/kolhapur/bjp-yuva-morcha-protest-miraj-sanjay-raut-chhatrapati-sambhaji-maharaj-statement-amy-95-6351760/",
-          "title": "छत्रपती संभाजी महाराजांवरील वक्तव्याच्या निषेधार्थ मिरजेत भाजप युवा मोर्चाचे आंदोलन; संजय राऊत यांच्या प्रतिमेला जोडे मा"
-        },
-        {
-          "publisher": "saamtv",
-          "platform": "web",
-          "url": "https://saamtv.esakal.com/maharashtra/bjp-maharashtra-chief-ravindra-chavan-targets-sanjay-raut-over-sambhaji-maharaj-remark-bbj88",
-          "title": "संभाजी महाराजांवरील वक्तव्याने राजकीय वाद पेटला; रविंद्र चव्हाणांचा संजय राऊतांवर घणाघात"
-        },
-        {
-          "publisher": "sakal",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQXhIVkl3NEVZMzUtMHc4OTRVcUxQdVd4QkJpZGdtMG9jZm0tdFNxLXJNTEZQOVdnWF80dVAwMmcwLVNrMXdIWmNubGFBcExyVVRzaEZBNzEteHhyR29xRURITnZkZDQzTzhkRmQ0emNlbkRnRWU4XzFiUjVCV05ucHRXSUsyWmZTNllhc1pYRmwyRU5JTmltNlcteWtNdUZyV1hhNU52dlNWWGNjSDhtUGV1b3FlZV80REpvWWpVd2V4Qno1S015c29rU3Q?oc=5",
-          "title": "Sanjay Raut: संभाजी महाराजांविषयी वादग्रस्त वक्तव्याने वाद, संजय राऊत यांची अखेर दिलगिरी - Esakal"
         }
       ]
     },
@@ -2438,7 +2071,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 20.5,
+      "age_hours": 21.1,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -2490,7 +2123,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 11.8,
+      "age_hours": 12.4,
       "recommended_hook": "cctv_night_rec",
       "recommended_voice": "male",
       "sample_urls": [
@@ -2553,7 +2186,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 14.1,
+      "age_hours": 14.7,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -2574,70 +2207,6 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=J1jujox7Ehs",
           "title": "प्लॅटफॉर्मवर मासळीचं पाणी सांडल्यास 1 हजारांचा दंड? | कोळी बांधवांमध्ये नाराजी | Mumbai Local News"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_11b1ba6d00ad",
-      "title": "संजय राऊतांच्या घराबाहेर शिंदेंच्या शिवसेनेचे आंदोलन, संभाजी महाराजांच्या वक्तव्यावरून संताप",
-      "region": "महाराष्ट्र",
-      "region_tier": "maharashtra",
-      "category": "protest",
-      "status": "READY",
-      "virality_score": 63.5,
-      "score_breakdown": {
-        "momentum_velocity": 26.5,
-        "convergence_freshness": 18.5,
-        "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 4.0,
-        "visual_production_fit": 6.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High-arousal trigger (संताप, आंदोलन)",
-        "Cross-verified by 5 publishers (abpmajha, news18marathi, pudhari, tv9marathi)",
-        "Multi-platform pickup: web + youtube"
-      ],
-      "risks": [],
-      "unique_publishers": 5,
-      "publishers": [
-        "abpmajha",
-        "news18marathi",
-        "pudhari",
-        "tv9marathi",
-        "zee24taas"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 17.9,
-      "recommended_hook": "raw_quote_freeze",
-      "recommended_voice": "male",
-      "sample_urls": [
-        {
-          "publisher": "tv9marathi",
-          "platform": "web",
-          "url": "https://www.tv9marathi.com/videos/shinde-sena-protests-outside-sanjay-raut-house-over-sambhaji-maharaj-remarks-1839165.html",
-          "title": "संजय राऊतांच्या घराबाहेर शिंदेंच्या शिवसेनेचे आंदोलन, संभाजी महाराजांच्या वक्तव्यावरून संताप"
-        },
-        {
-          "publisher": "zee24taas",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=BQDRL1Z1Z84",
-          "title": "Sanjay Raut | दिल्लीत राऊतांविरोधात शिंदेंच्या शिवसेनेचं आंदोलन; वक्तव्याचा निषेध | Zee 24 Taas"
-        },
-        {
-          "publisher": "pudhari",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=pTaWDWx3eNQ",
-          "title": "sanjay raut delhi house संजय राऊतांच्या दिल्लीतील घराबाहेर शिंदेंच्या सेनेचं आंदोलन"
-        },
-        {
-          "publisher": "news18marathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=3atuqrBFEIw",
-          "title": "Sanjay Raut Controversy | दिल्लीत राऊतांच्या घराबाहेर युवासेनेचं आंदोलन | Marathi News"
         }
       ]
     },
@@ -2672,7 +2241,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 18.1,
+      "age_hours": 18.7,
       "recommended_hook": "warning_siren_flash",
       "recommended_voice": "female",
       "sample_urls": [
@@ -2735,7 +2304,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 15.2,
+      "age_hours": 15.8,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "female",
       "sample_urls": [
@@ -2796,7 +2365,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 12.9,
+      "age_hours": 13.4,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -2854,7 +2423,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 16.7,
+      "age_hours": 17.3,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -2881,69 +2450,6 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/shorts/WaUSt3rA2hw",
           "title": "Shivendraraje Bhosale | 'संजय राऊतांनी महाराष्ट्राची माफी मागावी' | Zee 24 Taas"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_598584e44fbe",
-      "title": "संजय राऊतांच्या घराबाहेर शिंदेंच्या शिवसेनेचे आंदोलन, संभाजी महाराजांच्या वक्तव्यावरून संताप",
-      "region": "महाराष्ट्र",
-      "region_tier": "maharashtra",
-      "category": "protest",
-      "status": "READY",
-      "virality_score": 63.3,
-      "score_breakdown": {
-        "momentum_velocity": 26.5,
-        "convergence_freshness": 18.3,
-        "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 4.0,
-        "visual_production_fit": 6.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High-arousal trigger (संताप, आंदोलन)",
-        "Cross-verified by 4 publishers (news18marathi, pudhari, sakal, tv9marathi)",
-        "Multi-platform pickup: web + youtube"
-      ],
-      "risks": [],
-      "unique_publishers": 4,
-      "publishers": [
-        "news18marathi",
-        "pudhari",
-        "sakal",
-        "tv9marathi"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 15.2,
-      "recommended_hook": "raw_quote_freeze",
-      "recommended_voice": "male",
-      "sample_urls": [
-        {
-          "publisher": "tv9marathi",
-          "platform": "web",
-          "url": "https://www.tv9marathi.com/videos/shinde-sena-protests-outside-sanjay-raut-house-over-sambhaji-maharaj-remarks-1839165.html",
-          "title": "संजय राऊतांच्या घराबाहेर शिंदेंच्या शिवसेनेचे आंदोलन, संभाजी महाराजांच्या वक्तव्यावरून संताप"
-        },
-        {
-          "publisher": "sakal",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/yJUsLkzLr6A",
-          "title": "Mumbai: संजय राऊतांच्या घराबाहेर पोलिसांचा पहारा; वादग्रस्त वक्तव्यावरून वातावरण तापलं | Sanjay Raut"
-        },
-        {
-          "publisher": "pudhari",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=pTaWDWx3eNQ",
-          "title": "sanjay raut delhi house संजय राऊतांच्या दिल्लीतील घराबाहेर शिंदेंच्या सेनेचं आंदोलन"
-        },
-        {
-          "publisher": "news18marathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=3atuqrBFEIw",
-          "title": "Sanjay Raut Controversy | दिल्लीत राऊतांच्या घराबाहेर युवासेनेचं आंदोलन | Marathi News"
         }
       ]
     },
@@ -2979,7 +2485,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 24.7,
+      "age_hours": 25.2,
       "recommended_hook": "evidence_stamp",
       "recommended_voice": "male",
       "sample_urls": [
@@ -3038,7 +2544,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 24.3,
+      "age_hours": 24.8,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -3065,56 +2571,6 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=CAUiIST2ZSE",
           "title": "Mumbai- Goa Mahamarg Accident | मुंबई- गोवा महामार्गावर भीषण अपघात"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_ea06d8de776e",
-      "title": "दुष्काळग्रस्त शेतकऱ्यांना जानेवारीच्या दुसऱ्या आठवड्यात २ हजारांचा पहिला हप्ता; कृषिमंत्र्यांची माहिती",
-      "region": "कोल्हापूर • महाराष्ट्र",
-      "region_tier": "kolhapur",
-      "category": "civic",
-      "status": "READY",
-      "virality_score": 63.0,
-      "score_breakdown": {
-        "momentum_velocity": 15.4,
-        "convergence_freshness": 11.6,
-        "hyperlocal_proximity": 15.0,
-        "shareability_arousal": 11.0,
-        "visual_production_fit": 10.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High DM-share utility (मदत)",
-        "Shock number/action (हजार)",
-        "Cross-verified by 2 publishers (pudhari, snewskolhapur)",
-        "Multi-platform pickup: web + youtube"
-      ],
-      "risks": [],
-      "unique_publishers": 2,
-      "publishers": [
-        "pudhari",
-        "snewskolhapur"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 0.8,
-      "recommended_hook": "word_lock_stack",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "pudhari",
-          "platform": "web",
-          "url": "https://pudhari.news/maharashtra/mumbai/maharashtra-drought-relief-farmers-10000-rupees-five-months-january-may-sb97",
-          "title": "Maharashtra Drought Relief: दुष्काळग्रस्त शेतकऱ्यांना जानेवारीच्या दुसऱ्या आठवड्यात २ हजारांचा पहिला हप्ता; कृषिमंत्र्या"
-        },
-        {
-          "publisher": "snewskolhapur",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=BMNgcRNEx98",
-          "title": "दुष्काळग्रस्त शेतकऱ्यांना दोन हजाराची मदत कधी मिळणार ? कृषीमंत्र्यांनी दिली माहिती."
         }
       ]
     },
@@ -3152,7 +2608,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 12.3,
+      "age_hours": 12.8,
       "recommended_hook": "doc_keyline",
       "recommended_voice": "male",
       "sample_urls": [
@@ -3215,7 +2671,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 19.7,
+      "age_hours": 20.3,
       "recommended_hook": "evidence_stamp",
       "recommended_voice": "male",
       "sample_urls": [
@@ -3278,7 +2734,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 13.6,
+      "age_hours": 14.2,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "male",
       "sample_urls": [
@@ -3335,7 +2791,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 13.4,
+      "age_hours": 14.0,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "female",
       "sample_urls": [
@@ -3393,7 +2849,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 13.9,
+      "age_hours": 14.4,
       "recommended_hook": "map_to_place",
       "recommended_voice": "female",
       "sample_urls": [
@@ -3457,7 +2913,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 19.3,
+      "age_hours": 19.9,
       "recommended_hook": "price_slash_slam",
       "recommended_voice": "female",
       "sample_urls": [
@@ -3484,133 +2940,6 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=Z6umSVTdpro",
           "title": "Sanjay Raut PC | प्रत्येक आरोपाला जशास तसं उत्तर! संजय राऊत प्रेसमध्ये काय बोलले? | N18V"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_447f06a9bb2a",
-      "title": "Video | Chhatrapati Sambhajinagar पालिकेच्या सभेत गोंधळ, संजय राऊतांच्या विधानाचा निषेध प्रस्ताव | NDTV",
-      "region": "महाराष्ट्र",
-      "region_tier": "maharashtra",
-      "category": "protest",
-      "status": "READY",
-      "virality_score": 62.3,
-      "score_breakdown": {
-        "momentum_velocity": 26.5,
-        "convergence_freshness": 19.3,
-        "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 2.0,
-        "visual_production_fit": 6.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High-arousal trigger (राडा)",
-        "Cross-verified by 5 publishers (abpmajha, lokmat, ndtvmarathi, sakal)",
-        "Multi-platform pickup: web + youtube"
-      ],
-      "risks": [],
-      "unique_publishers": 5,
-      "publishers": [
-        "abpmajha",
-        "lokmat",
-        "ndtvmarathi",
-        "sakal",
-        "tv9marathi"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 18.9,
-      "recommended_hook": "raw_quote_freeze",
-      "recommended_voice": "male",
-      "sample_urls": [
-        {
-          "publisher": "ndtvmarathi",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSFAwUE10QkxUeVFlUERITXhKa2paangzV2RzV1RwXzVpZmJZV09ZUFFyMkNRUlBJYWY2VHNVM3ZTS1lrbmRxS2lzZHRFOGhyT3hyTHkwZ01qUExCQnMyU0NOd1JDNS1iRlJyeHMwSnNOc3NBUmdKenpzQXFtT19kbWxCeHhHbzFnbFItN3g3ZllMODdQclMzRThZY2ZDWGJzR2tXa2FWMDFvdFJRWFFJVWQ5UHBMbHRNVU5RdlZEc3dxSktfdWJtOA?oc=5",
-          "title": "Video | Chhatrapati Sambhajinagar पालिकेच्या सभेत गोंधळ, संजय राऊतांच्या विधानाचा निषेध प्रस्ताव | NDTV - NDTV Marathi"
-        },
-        {
-          "publisher": "abpmajha",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNcVV5QkNMV0gwcDNfNUdZb3dyclp3TFRUTFdiMlA5WlNoT3JOYnVWcGwyRkJLM3ZES2pneHhIZk9OTTlJRmUyWDBfc2xSaTNid1ZLeEJwbGZvZjBzT2UtVnRlU1htVDJaUVc3OHBCRERCb1o1SVRteXZndnpjMmpERnUxaWFrbW02R0V0T1VJd3F2MzlGaHhKZXhXbG9UVkdVZWEyTklhM2ppV3ZWTXU2YTk0VnF6V1phd2IyV3MxRXozRHNtV2xMV0R6N3VteVlmbHc0VlFlcG1TajVnWUNYVnI1QXUwUTRudUlkZkJlRjZYQjh0aUxWUDNQZFYtaV96TDdlQndyb0hTRE9PUXUyZUsyMVNuaFNqUGfSAZ8CQVVfeXFMUG1Dclg5MmhIc05GVHJmY3VrTFdYTjZDWm1sM3d4UUc3aGtNaXlOV0E0amFQaDVaN3hnbFBRN0c2LWJtUW1WaEg5QzF3RHIyamdMS3Q4WkhCbWpRUTh2djZBM1pQTWx0TG00ZXBYMlJ6U0RBVk0xU3NiT3BOa1U1VkNveUVTWnMxWk9oQjlKT21RY2QwUGdkSnZyTzVPZFRwYUpjanNQOUFLaVdxMElhd2tzOWlILV9YRVVUZlRjYi1ieGhCZTZsTy1FdkM4MnJlaFY2YjBDbmtpV1UtUUZpanZEYWpoRUJaN1NfUElEZDNkREtweUwtOGV0ME1KQUpzQ1c2eTUtRUc0OVBDMjBYSDlUMnU2V0p2VFI4TFVUMGM?oc=5",
-          "title": "Eknath Shinde On Sanjay Raut : संजय राऊतांच्या छत्रपती संभाजी महाराजांबाबतच्या वक्तव्यावरून - ABP Majha"
-        },
-        {
-          "publisher": "tv9marathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Pii-1dusF-I",
-          "title": "Chhatrapati Sambhajinagar महापालिकेत गोंधळ, Sanjay Raut यांच्या विधानाचा निषेध प्रस्ताव"
-        },
-        {
-          "publisher": "lokmat",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=MjQ3NS-0eF8",
-          "title": "दोघांनी पकडलं आणि तिसऱ्यानं.. छत्रपती संभाजीनगर का हादरलं? | Chhatrapati Sambhajinagar Crime News"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_3fe2165abe4c",
-      "title": "Video | Chhatrapati Sambhajinagar पालिकेच्या सभेत गोंधळ, संजय राऊतांच्या विधानाचा निषेध प्रस्ताव | NDTV",
-      "region": "महाराष्ट्र",
-      "region_tier": "maharashtra",
-      "category": "protest",
-      "status": "READY",
-      "virality_score": 62.2,
-      "score_breakdown": {
-        "momentum_velocity": 26.5,
-        "convergence_freshness": 19.2,
-        "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 2.0,
-        "visual_production_fit": 6.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High-arousal trigger (राडा)",
-        "Cross-verified by 4 publishers (lokmat, ndtvmarathi, sakal, tv9marathi)",
-        "Multi-platform pickup: web + youtube"
-      ],
-      "risks": [],
-      "unique_publishers": 4,
-      "publishers": [
-        "lokmat",
-        "ndtvmarathi",
-        "sakal",
-        "tv9marathi"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 18.9,
-      "recommended_hook": "raw_quote_freeze",
-      "recommended_voice": "male",
-      "sample_urls": [
-        {
-          "publisher": "ndtvmarathi",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSFAwUE10QkxUeVFlUERITXhKa2paangzV2RzV1RwXzVpZmJZV09ZUFFyMkNRUlBJYWY2VHNVM3ZTS1lrbmRxS2lzZHRFOGhyT3hyTHkwZ01qUExCQnMyU0NOd1JDNS1iRlJyeHMwSnNOc3NBUmdKenpzQXFtT19kbWxCeHhHbzFnbFItN3g3ZllMODdQclMzRThZY2ZDWGJzR2tXa2FWMDFvdFJRWFFJVWQ5UHBMbHRNVU5RdlZEc3dxSktfdWJtOA?oc=5",
-          "title": "Video | Chhatrapati Sambhajinagar पालिकेच्या सभेत गोंधळ, संजय राऊतांच्या विधानाचा निषेध प्रस्ताव | NDTV - NDTV Marathi"
-        },
-        {
-          "publisher": "tv9marathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Pii-1dusF-I",
-          "title": "Chhatrapati Sambhajinagar महापालिकेत गोंधळ, Sanjay Raut यांच्या विधानाचा निषेध प्रस्ताव"
-        },
-        {
-          "publisher": "lokmat",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=MjQ3NS-0eF8",
-          "title": "दोघांनी पकडलं आणि तिसऱ्यानं.. छत्रपती संभाजीनगर का हादरलं? | Chhatrapati Sambhajinagar Crime News"
-        },
-        {
-          "publisher": "sakal",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=0m6DoD2FHY0",
-          "title": "तीन वर्षांपासून पाइपलाइन रखडली; महिलांचा हंडा मोर्चा! Chhatrapati Sambhajinagar"
         }
       ]
     },
@@ -3647,7 +2976,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 13.5,
+      "age_hours": 14.0,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -3674,70 +3003,6 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=lzeubuILjfo",
           "title": "\"ठाकरेंनी Sanjay Raut यांना पक्षातून काढून टाकावं\" Udayanraje Bhosale यांचा हल्लाबोल"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_52fb6077104d",
-      "title": "हजारो शेतकरी,आदिवासींचा मुंबई मंत्रालयावर भव्य वाहन मोर्चा; २९ डिसेंबरला मुंबईत एल्गार! - Marathi e-Batmya",
-      "region": "महाराष्ट्र",
-      "region_tier": "maharashtra",
-      "category": "rural",
-      "status": "READY",
-      "virality_score": 62.1,
-      "score_breakdown": {
-        "momentum_velocity": 17.8,
-        "convergence_freshness": 19.8,
-        "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 8.0,
-        "visual_production_fit": 8.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High DM-share utility (शेतकरी)",
-        "Shock number/action (हजार)",
-        "Cross-verified by 4 publishers (abpmajha, marathiebatmya.com, sakal, zee24taas)",
-        "Multi-platform pickup: web + youtube"
-      ],
-      "risks": [],
-      "unique_publishers": 4,
-      "publishers": [
-        "abpmajha",
-        "marathiebatmya.com",
-        "sakal",
-        "zee24taas"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 0.2,
-      "recommended_hook": "raw_quote_freeze",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "marathiebatmya.com",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZTNuWnE4RXczV1ZUa0ljN00zQ0xLNGRaa1dJRGNVMy1BNUEtQlVvV1dqU3BHNElwX0xSR2Q4ZnZJVXVtb0JxYktzS25EYk9xTG5vMGNZaVdGa0k1Z0Q5MWhIS1I0ajc5OHpaRVV5bzExLVpPZ21EZ2VEZ1dqUVpQZHBoOGx6anNfQnVVUG9sX240TjN2RTktRi1jODVPNnVzV0tiakhkMlJ2RC1ZT09naG9pYVNERHBRWFRHdVBLTExoX19lR2tORdIBzgFBVV95cUxOSjVCenZ4ZTZScl8zbW9jM3p0SlEzeXlKa0JDeEN3aDdXNjBFTWN6blpWQnhiU1lMSlBZZHpHaDRJOTdieFNjeVlvenpJV3Z0MkpwTVExS0pzcXdaSDZ0U01TVWx2UDZoeDZKS1AtY0xwb053aXBIY2IyNEE1VDc0LWVpek10ZVp1VnYtNUJHU1hZaUZOM3N3UVgwRlJyZ0RBeEJ2aXZlbWpEdk42dWtSSHpiS3lkek1RNmFNNmpsLUJBdXhlUzdSaHAyODU1UQ?oc=5",
-          "title": "हजारो शेतकरी,आदिवासींचा मुंबई मंत्रालयावर भव्य वाहन मोर्चा; २९ डिसेंबरला मुंबईत एल्गार! - Marathi e-Batmya"
-        },
-        {
-          "publisher": "sakal",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/Sn9HgXenGz8",
-          "title": "मालेगावातून हजारो शेतकरी-आदिवासींचा मुंबईवर वाहन मोर्चा Malegaon News"
-        },
-        {
-          "publisher": "abpmajha",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=MhLmWeMt7fc",
-          "title": "Malegaon Protest : हजारो शेतकरी-आदिवासींचा मुंबईकडे वाहन मोर्चा! मंत्रालयावर धडकणार"
-        },
-        {
-          "publisher": "zee24taas",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=OZfi5w_NxUU",
-          "title": "Malegaon Farmers Protest | शेतकरी-आदिवासींचा मुंबईकडे कूच, विविध मागण्यांसाठी मोर्चा | Zee 24 Taas"
         }
       ]
     },
@@ -3771,7 +3036,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 15.2,
+      "age_hours": 15.7,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -3829,7 +3094,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 15.6,
+      "age_hours": 16.1,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "male",
       "sample_urls": [
@@ -3860,16 +3125,142 @@
       ]
     },
     {
+      "cluster_id": "cl_52fb6077104d",
+      "title": "हजारो शेतकरी,आदिवासींचा मुंबई मंत्रालयावर भव्य वाहन मोर्चा; २९ डिसेंबरला मुंबईत एल्गार! - Marathi e-Batmya",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "rural",
+      "status": "READY",
+      "virality_score": 61.6,
+      "score_breakdown": {
+        "momentum_velocity": 17.8,
+        "convergence_freshness": 19.3,
+        "hyperlocal_proximity": 8.5,
+        "shareability_arousal": 8.0,
+        "visual_production_fit": 8.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High DM-share utility (शेतकरी)",
+        "Shock number/action (हजार)",
+        "Cross-verified by 4 publishers (abpmajha, marathiebatmya.com, sakal, zee24taas)",
+        "Multi-platform pickup: web + youtube"
+      ],
+      "risks": [],
+      "unique_publishers": 4,
+      "publishers": [
+        "abpmajha",
+        "marathiebatmya.com",
+        "sakal",
+        "zee24taas"
+      ],
+      "platforms": [
+        "web",
+        "youtube"
+      ],
+      "age_hours": 0.8,
+      "recommended_hook": "raw_quote_freeze",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "marathiebatmya.com",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZTNuWnE4RXczV1ZUa0ljN00zQ0xLNGRaa1dJRGNVMy1BNUEtQlVvV1dqU3BHNElwX0xSR2Q4ZnZJVXVtb0JxYktzS25EYk9xTG5vMGNZaVdGa0k1Z0Q5MWhIS1I0ajc5OHpaRVV5bzExLVpPZ21EZ2VEZ1dqUVpQZHBoOGx6anNfQnVVUG9sX240TjN2RTktRi1jODVPNnVzV0tiakhkMlJ2RC1ZT09naG9pYVNERHBRWFRHdVBLTExoX19lR2tORdIBzgFBVV95cUxOSjVCenZ4ZTZScl8zbW9jM3p0SlEzeXlKa0JDeEN3aDdXNjBFTWN6blpWQnhiU1lMSlBZZHpHaDRJOTdieFNjeVlvenpJV3Z0MkpwTVExS0pzcXdaSDZ0U01TVWx2UDZoeDZKS1AtY0xwb053aXBIY2IyNEE1VDc0LWVpek10ZVp1VnYtNUJHU1hZaUZOM3N3UVgwRlJyZ0RBeEJ2aXZlbWpEdk42dWtSSHpiS3lkek1RNmFNNmpsLUJBdXhlUzdSaHAyODU1UQ?oc=5",
+          "title": "हजारो शेतकरी,आदिवासींचा मुंबई मंत्रालयावर भव्य वाहन मोर्चा; २९ डिसेंबरला मुंबईत एल्गार! - Marathi e-Batmya"
+        },
+        {
+          "publisher": "sakal",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/Sn9HgXenGz8",
+          "title": "मालेगावातून हजारो शेतकरी-आदिवासींचा मुंबईवर वाहन मोर्चा Malegaon News"
+        },
+        {
+          "publisher": "abpmajha",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=MhLmWeMt7fc",
+          "title": "Malegaon Protest : हजारो शेतकरी-आदिवासींचा मुंबईकडे वाहन मोर्चा! मंत्रालयावर धडकणार"
+        },
+        {
+          "publisher": "zee24taas",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=OZfi5w_NxUU",
+          "title": "Malegaon Farmers Protest | शेतकरी-आदिवासींचा मुंबईकडे कूच, विविध मागण्यांसाठी मोर्चा | Zee 24 Taas"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_cd8b0a9ffa63",
+      "title": "Pune Water Cut | पुणेकरांनो, आजपासून 20 टक्के पाणीकपात, एक दिवसाआड पाणी",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "policy",
+      "status": "READY",
+      "virality_score": 61.5,
+      "score_breakdown": {
+        "momentum_velocity": 12.0,
+        "convergence_freshness": 19.5,
+        "hyperlocal_proximity": 8.5,
+        "shareability_arousal": 14.5,
+        "visual_production_fit": 7.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High DM-share utility (पाणीकपात)",
+        "Shock number/action (लाख, टक्के)",
+        "Cross-verified by 4 publishers (news18marathi, pudhari, tv9marathi, zee24taas)"
+      ],
+      "risks": [],
+      "unique_publishers": 4,
+      "publishers": [
+        "news18marathi",
+        "pudhari",
+        "tv9marathi",
+        "zee24taas"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "age_hours": 0.6,
+      "recommended_hook": "raw_quote_freeze",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "zee24taas",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=G2LUHFQ-8Ho",
+          "title": "Pune Water Cut | पुणेकरांनो, आजपासून 20 टक्के पाणीकपात, एक दिवसाआड पाणी | Zee 24 Taas"
+        },
+        {
+          "publisher": "pudhari",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/McvWx6Bjaus",
+          "title": "Pune Water Cut | पुणे पालिकेकडून 20 टक्के पाणीकपातीचा निर्णय"
+        },
+        {
+          "publisher": "tv9marathi",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=wD_7US4mazc",
+          "title": "Nilesh Nikam On Pune Water | 'पुण्याला एक दिवसाआड पाणी का? प्रशासनाला जाब विचारा!'"
+        },
+        {
+          "publisher": "news18marathi",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/qv288MccS08",
+          "title": "Pune Water Crisis | पुण्यात एकीकडे पाणीकपात, दुसरीकडे लाखो लिटर पाणी रस्त्यावर!"
+        }
+      ]
+    },
+    {
       "cluster_id": "cl_3897537d8f46",
       "title": "तहसीलदारांच्या अंगावर नकली नोटा उधळल्याप्रकरणी मनसे शहराध्यक्ष साईनाथ बाबर अटकेत",
       "region": "महाराष्ट्र",
       "region_tier": "maharashtra",
       "category": "crime",
       "status": "READY",
-      "virality_score": 61.7,
+      "virality_score": 61.3,
       "score_breakdown": {
         "momentum_velocity": 18.3,
-        "convergence_freshness": 19.9,
+        "convergence_freshness": 19.5,
         "hyperlocal_proximity": 8.5,
         "shareability_arousal": 7.0,
         "visual_production_fit": 8.0,
@@ -3893,7 +3284,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 0.1,
+      "age_hours": 0.6,
       "recommended_hook": "cctv_night_rec",
       "recommended_voice": "male",
       "sample_urls": [
@@ -3920,56 +3311,6 @@
           "platform": "web",
           "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQU3lrMkxjRXRRSm1zMjRDeF94aXctdDhzWVFQQ2hQQW5Qc0V2YW9TN2tyOEJwa3NTZXJEMTZ5TUppd1Fvb0dDSWxkUnotc0t2Y2wtY2R4bDR1TFJOS2dvdF9ZWUVGRjhJdW9QQUphLTc5REFIX2VKdjJ0QmJzc0M0emhBVS1jWG5ROE5RTjZhWTd3aE9tRmEyMjUyZ2Zza0czSlVVVHVrUkk3YnIzYkpFOWg1dmdIMUMzZEctbjczc196Z0tOWlVTREZrZTVaeDh4VHhQLXBoTklwcGtiOHJyZTEydE8xSWNuU1lJMFctbXJ0V3ZpbG5zYXM4S3VtZWdnS295dUxuS3I4ZDJtUFlOX1NRc1VtXzhiUnFvTVlvQWFrWk43ZkdV0gGsAkFVX3lxTE16TXkwM2tsTFdKeUJ6Mlh0dmtYdDNDUGQ5ZDJvTzBGbUlMY09RSFI4cXV4UXdfZ09NOEl4VzRDVy1iNlUxMFh6SmpjTGZTbHhuLTFlTjBNTFhWNzBDZ3R3SG5tbmp6Q2t3ZnBIR1R4UmFsZXJiTzFqYVNTRGxLR0FSel9UcWNMeWs2WFAzT3NCNUVBb2Vuc2NSRFhlZGNUenRUMW54dW0wamRySmJSWmxDcXg1WjFSNTI2ajJNRG9yOTNxQUliUVZsOXhwRkQ2U1NjSENNaXhGdU5ta1ZzNmNRblR0MURwT0ZnMExvc3Zid3JqeHFIV09qdGFkaXZYS1IwRUNEWFEwM1FhcWpPeldQZlBmRTl3cXdjX3JkeTZXQnVwczZOY0R3UEgwaQ?oc=5",
           "title": "Pune News : तहसीलदारांसमोर नोटांची उधळण मनसेला भोवली; शहराध्यक्ष साईनाथ बाबरांसह दहा जणांवर विनयभंगाचा गुन्हा - Maharash"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_1db7752c8a78",
-      "title": "शेतकऱ्यांना मोठा दणका! 'गोकुळ'च्या महालक्ष्मी पशुखाद्याच्या दरात थेट 300 रुपयांची वाढ; आज मध्यरात्रीपासून नवे दर लागू",
-      "region": "कोल्हापूर • महाराष्ट्र",
-      "region_tier": "kolhapur",
-      "category": "rural",
-      "status": "READY",
-      "virality_score": 61.6,
-      "score_breakdown": {
-        "momentum_velocity": 18.0,
-        "convergence_freshness": 10.6,
-        "hyperlocal_proximity": 15.0,
-        "shareability_arousal": 8.0,
-        "visual_production_fit": 10.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High DM-share utility (दर)",
-        "Shock number/action (दणका)",
-        "Cross-verified by 2 publishers (sakal, tv9marathi)",
-        "Multi-platform pickup: web + youtube"
-      ],
-      "risks": [],
-      "unique_publishers": 2,
-      "publishers": [
-        "sakal",
-        "tv9marathi"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 23.1,
-      "recommended_hook": "word_lock_stack",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "sakal",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMGdsM1ZPQjA1WWhGM2c2RUluYUxBRlFNaVlLTlNvX3lRRTUyTnBtMndVTnpjSXJRWEFjMVdlMkNIaEhZQmR2MFUta2xmNEQwdXRQSjl3SE43bE41bzRBTkdFQ0c0ODc5TnpMZnpGeFg4YmZicklwZnJhaWtLNWozVmptTjR4Vk9uWVRQTGdkZWRhQThQYzNfOGNPU085ZlVZdWNqaExFdTRMWkZzLTRIcnoxejNtWkkzako3MW1ETV9hb2ZxSVNnQi1DbHBuNTRIVzRRblVpQlR3alFhdHJ3TmY3YmM4SlFjRlE?oc=5",
-          "title": "Gokul Cattle Feed Price Hike 2026 : शेतकऱ्यांना मोठा दणका! 'गोकुळ'च्या महालक्ष्मी पशुखाद्याच्या दरात थेट 300 रुपयांची वा"
-        },
-        {
-          "publisher": "tv9marathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Dq0wyerkAhQ",
-          "title": "Gokul | गोकुळ पशुखाद्य विक्री दरात 300 रुपयांची वाढ"
         }
       ]
     },
@@ -4006,7 +3347,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 13.4,
+      "age_hours": 13.9,
       "recommended_hook": "cctv_night_rec",
       "recommended_voice": "male",
       "sample_urls": [
@@ -4066,7 +3407,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 25.1,
+      "age_hours": 25.7,
       "recommended_hook": "callout_odometer",
       "recommended_voice": "male",
       "sample_urls": [
@@ -4085,65 +3426,58 @@
       ]
     },
     {
-      "cluster_id": "cl_0a9a5f8c31e9",
-      "title": "Video | Chhatrapati Sambhajinagar पालिकेच्या सभेत गोंधळ, संजय राऊतांच्या विधानाचा निषेध प्रस्ताव | NDTV",
-      "region": "महाराष्ट्र",
-      "region_tier": "maharashtra",
-      "category": "protest",
+      "cluster_id": "cl_83d7750596d5",
+      "title": "कोकणाकडे जाणाऱ्या अवजड वाहनांना सहा दिवस वाहतूकबंदी",
+      "region": "पश्चिम महाराष्ट्र",
+      "region_tier": "western_mh",
+      "category": "alert",
       "status": "READY",
-      "virality_score": 60.9,
+      "virality_score": 60.0,
       "score_breakdown": {
-        "momentum_velocity": 26.5,
-        "convergence_freshness": 19.9,
-        "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 0.0,
-        "visual_production_fit": 6.0,
+        "momentum_velocity": 15.9,
+        "convergence_freshness": 16.6,
+        "hyperlocal_proximity": 12.0,
+        "shareability_arousal": 7.5,
+        "visual_production_fit": 8.0,
         "penalty": 0.0
       },
       "why_viral": [
-        "Cross-verified by 5 publishers (ndtvmarathi, pudhari, saamtv, sakal)",
+        "High DM-share utility (बंदी)",
+        "Cross-verified by 3 publishers (loksatta, tv9marathi, zee24taas)",
         "Multi-platform pickup: web + youtube"
       ],
       "risks": [],
-      "unique_publishers": 5,
+      "unique_publishers": 3,
       "publishers": [
-        "ndtvmarathi",
-        "pudhari",
-        "saamtv",
-        "sakal",
-        "tv9marathi"
+        "loksatta",
+        "tv9marathi",
+        "zee24taas"
       ],
       "platforms": [
         "web",
         "youtube"
       ],
-      "age_hours": 19.0,
-      "recommended_hook": "tweet_quote_frame",
-      "recommended_voice": "male",
+      "age_hours": 0.5,
+      "recommended_hook": "whatsapp_rumor_card",
+      "recommended_voice": "female",
       "sample_urls": [
         {
-          "publisher": "ndtvmarathi",
+          "publisher": "loksatta",
           "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSFAwUE10QkxUeVFlUERITXhKa2paangzV2RzV1RwXzVpZmJZV09ZUFFyMkNRUlBJYWY2VHNVM3ZTS1lrbmRxS2lzZHRFOGhyT3hyTHkwZ01qUExCQnMyU0NOd1JDNS1iRlJyeHMwSnNOc3NBUmdKenpzQXFtT19kbWxCeHhHbzFnbFItN3g3ZllMODdQclMzRThZY2ZDWGJzR2tXa2FWMDFvdFJRWFFJVWQ5UHBMbHRNVU5RdlZEc3dxSktfdWJtOA?oc=5",
-          "title": "Video | Chhatrapati Sambhajinagar पालिकेच्या सभेत गोंधळ, संजय राऊतांच्या विधानाचा निषेध प्रस्ताव | NDTV - NDTV Marathi"
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTmpiaE5NVzVFWHZEZHlFRFNjRWZrY0Vtb3h0SDB2SzhUdmJHcTIyZlJNbFJsRGJLVFVRY3k0ZFRxS01kdmttT1FaS0E1dWVaUExiZXJYTWViV0hHeFN1WjcxY3RxaEJfYTIwS3A1UkFEaTBpLUU0R2taSERFYmVaOTNjZ1pLRlRwMm9HX2g4UHdFd1J0VGfSAZwBQVVfeXFMTThvVFNnLU54aXNHazZXTGduOE0xUWxOb2FlWjZrVDF3bVd1YnZwRFFFcVZrMERzcUxBdEhlU3B3ZzN3T09nSVZ3ck92NmdzRldMZzN1WXE0RlpUWjN0RV9nV3N6YmxZNzV2c1NEM2I5cldKdzNyQi00OTNkcV9YYTR1RlNpam1lQ0lGa0ZSUUNXQjByMVF6NE51b1Zq?oc=5",
+          "title": "कोकणाकडे जाणाऱ्या अवजड वाहनांना सहा दिवस वाहतूकबंदी - Loksatta"
+        },
+        {
+          "publisher": "zee24taas",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=X-tvDXBIo0w",
+          "title": "Raigad Traffic Update | कोकणाकडे जाणाऱ्या अवजड वाहनांना 6 दिवस वाहतूकबंदी | Zee 24 Taas"
         },
         {
           "publisher": "tv9marathi",
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Pii-1dusF-I",
-          "title": "Chhatrapati Sambhajinagar महापालिकेत गोंधळ, Sanjay Raut यांच्या विधानाचा निषेध प्रस्ताव"
-        },
-        {
-          "publisher": "saamtv",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=putsN_My9nU",
-          "title": "संभाजीनगर महापालिकेत गोंधळ, राऊतांविरोधात निषेधाचा ठराव | Sambhajinagar | Sanjay Raut"
-        },
-        {
-          "publisher": "sakal",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=0m6DoD2FHY0",
-          "title": "तीन वर्षांपासून पाइपलाइन रखडली; महिलांचा हंडा मोर्चा! Chhatrapati Sambhajinagar"
+          "url": "https://www.youtube.com/shorts/35vkMjLhUk8",
+          "title": "Raigad Traffic Update | थर्टी फर्स्टच्या सेलिब्रेशनसाठी पर्यटकांची अलिबागकडे धाव!"
         }
       ]
     },
@@ -4181,7 +3515,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 24.2,
+      "age_hours": 24.8,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -4243,7 +3577,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 18.7,
+      "age_hours": 19.2,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "male",
       "sample_urls": [
@@ -4299,7 +3633,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 18.2,
+      "age_hours": 18.8,
       "recommended_hook": "cctv_night_rec",
       "recommended_voice": "male",
       "sample_urls": [
@@ -4361,7 +3695,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 20.6,
+      "age_hours": 21.1,
       "recommended_hook": "warning_siren_flash",
       "recommended_voice": "female",
       "sample_urls": [
@@ -4424,7 +3758,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 19.2,
+      "age_hours": 19.8,
       "recommended_hook": "warning_siren_flash",
       "recommended_voice": "female",
       "sample_urls": [
@@ -4488,7 +3822,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 23.6,
+      "age_hours": 24.2,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -4551,7 +3885,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 19.2,
+      "age_hours": 19.8,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -4613,7 +3947,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 17.2,
+      "age_hours": 17.7,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "female",
       "sample_urls": [
@@ -4673,7 +4007,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 14.2,
+      "age_hours": 14.8,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -4694,177 +4028,6 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=1FO5lUGeER4",
           "title": "Santosh Deshmukh Case | संतोष देशमुख प्रकरणाच्या खटल्याला वेग; पुढील सुनावणी 31 डिसेंबरला"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_6ac5502c454a",
-      "title": "सांगली: किरकोळ वादातून झालेल्या गोळीबारानंतर विट्यात हिंसाचार, बससह मोटारींची तोडफोड",
-      "region": "पश्चिम महाराष्ट्र",
-      "region_tier": "western_mh",
-      "category": "protest",
-      "status": "READY",
-      "virality_score": 59.1,
-      "score_breakdown": {
-        "momentum_velocity": 12.7,
-        "convergence_freshness": 14.4,
-        "hyperlocal_proximity": 12.0,
-        "shareability_arousal": 10.0,
-        "visual_production_fit": 10.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High DM-share utility (एसटी)",
-        "Shock number/action (अटक)",
-        "High-arousal trigger (राडा)",
-        "Cross-verified by 3 publishers (lokmat, loksatta, sakal)"
-      ],
-      "risks": [],
-      "unique_publishers": 3,
-      "publishers": [
-        "lokmat",
-        "loksatta",
-        "sakal"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 14.9,
-      "recommended_hook": "raw_quote_freeze",
-      "recommended_voice": "male",
-      "sample_urls": [
-        {
-          "publisher": "loksatta",
-          "platform": "web",
-          "url": "https://www.loksatta.com/kolhapur/vita-sangli-violence-firing-aftermath-st-buses-vehicles-vandalised-srpf-deployed-gss-99-6353321/",
-          "title": "सांगली: किरकोळ वादातून झालेल्या गोळीबारानंतर विट्यात हिंसाचार, बससह मोटारींची तोडफोड"
-        },
-        {
-          "publisher": "lokmat",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeGtsZE82NDBVbEh6R2xhTHUwVExOX09PeFgwblNPZ3pFbTRfbHE0U3pldnVOckNXcXhsOUtKTmw4XzF5U2hRLWxpNG4zUUhlZU12aVFYS3dJSUVNUW1WeTFhcGJmNXMwRGpoRUtRb3BMcjlRZ09WbkZBd053bnR6eDNBbnh1a2tYSDVkTktNcV9Sbm9UMXNJdmtzRzNqUFZPeDVtM1ZPLUbSAa4BQVVfeXFMT2xGZkNVOWVXelY2aUZlZ194UUFxWHlkV05rM0tWMUNzWXA2WWxTbmZDM2l5S1JYUUNXSGVMQkxodkdhV3hzdHV6eGdMbU5sdFVPMnlpZVNEYkJQOHNJNEJic2ZtdnRUQnA0dlVoN2xZT01FejJxVVViQkZKWjk5S3NCRTFLMnZDUmtNU1BqVDhPMmdXa2loemxhZGxjQVIyUV9tRlRLRTR3ZnRCa2Zn?oc=5",
-          "title": "Sangli Crime: विट्यात किरकोळ कारणावरून गोळीबार, दोन जखमी - Lokmat.com"
-        },
-        {
-          "publisher": "sakal",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/8FGznmHzYW0",
-          "title": "सांगलीच्या विट्यात गोळीबारानंतर दोन गटांत राडा; एसटी बससह खासगी वाहनांची तोडफोड | Sangli News"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_c4803e902d90",
-      "title": "अनुदानासाठी पैशांची मागणी आणि... कृषी मंडळ अधिकारी आणि शेतकऱ्याच्या चर्चेचा व्हिडीओ | Viral Video",
-      "region": "पश्चिम महाराष्ट्र",
-      "region_tier": "western_mh",
-      "category": "policy",
-      "status": "READY",
-      "virality_score": 59.0,
-      "score_breakdown": {
-        "momentum_velocity": 13.5,
-        "convergence_freshness": 11.5,
-        "hyperlocal_proximity": 12.0,
-        "shareability_arousal": 13.0,
-        "visual_production_fit": 9.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High DM-share utility (अनुदान)",
-        "Shock number/action (हजार)",
-        "High-arousal trigger (viral)",
-        "Cross-verified by 2 publishers (ndtvmarathi, zee24taas)"
-      ],
-      "risks": [],
-      "unique_publishers": 2,
-      "publishers": [
-        "ndtvmarathi",
-        "zee24taas"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "age_hours": 17.8,
-      "recommended_hook": "raw_quote_freeze",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "ndtvmarathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=O8BHu37PTTI",
-          "title": "अनुदानासाठी पैशांची मागणी आणि... कृषी मंडळ अधिकारी आणि शेतकऱ्याच्या चर्चेचा व्हिडीओ | Viral Video"
-        },
-        {
-          "publisher": "zee24taas",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=bpVTZH8gabc",
-          "title": "Solapur Agriculture Officer | अनुदानासाठी 4 हजारांची मागणी, कृषी अधिकाऱ्याचा VIDEO | Zee 24 Taas"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_11e958ed3cc9",
-      "title": "संजय राऊत छत्रपती संभाजी महाराजांबद्दल नेमकं काय म्हणाले होते? Sanjay Raut Full Statement",
-      "region": "महाराष्ट्र",
-      "region_tier": "maharashtra",
-      "category": "alert",
-      "status": "READY",
-      "virality_score": 58.9,
-      "score_breakdown": {
-        "momentum_velocity": 18.3,
-        "convergence_freshness": 19.3,
-        "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 6.8,
-        "visual_production_fit": 6.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High DM-share utility (इशारा)",
-        "High-arousal trigger (इशारा)",
-        "Cross-verified by 5 publishers (lokmat, maharashtratimes, ndtvmarathi, sakal)",
-        "Multi-platform pickup: web + youtube"
-      ],
-      "risks": [],
-      "unique_publishers": 5,
-      "publishers": [
-        "lokmat",
-        "maharashtratimes",
-        "ndtvmarathi",
-        "sakal",
-        "tv9marathi"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 25.9,
-      "recommended_hook": "radar_lock_alert",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "tv9marathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=yH8CcVts9fY",
-          "title": "Navnath Ban | छत्रपती संभाजी महाराजांना Sanjay Raut यांनी गद्दार म्हटलं नवनाथ बन"
-        },
-        {
-          "publisher": "ndtvmarathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=IGwT72Z9xa0",
-          "title": "भाजप मुख्य प्रवक्ते नवनाथ बन यांची पत्रकार परिषद LIVE l Navnath Ban | NDTV Marathi"
-        },
-        {
-          "publisher": "maharashtratimes",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=aDnj3bfa_Hw",
-          "title": "Sanjay Raut यांना काळं फासणार, BJP चा इशारा; छत्रपती संभाजी महाराजांवरील वक्तव्याचे सोलापुरात पडसाद"
-        },
-        {
-          "publisher": "sakal",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/MoDutpqAvgc",
-          "title": "Devendra Fadnavis : 'छत्रपती संभाजी महाराजांना गद्दार म्हणणं ही महाराष्ट्राशी गद्दारी';"
         }
       ]
     },
@@ -4900,7 +4063,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 18.9,
+      "age_hours": 19.5,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "male",
       "sample_urls": [
@@ -4954,7 +4117,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 12.9,
+      "age_hours": 13.5,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "male",
       "sample_urls": [
@@ -4975,6 +4138,190 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/shorts/SQJqWHjcZ9Y",
           "title": "Sainath Babar Arrest | मनसे शहराध्यक्ष साईनाथ बाबर यांना जानेवारीपर्यंत पोलीस कोठडी!"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_1b7e0ae7333d",
+      "title": "BJP: एका नोंदीचा घोळ भोवला! भाजप नगरसेविकेचं जात प्रमाणपत्र रद्द, पदावर टांगती तलवार",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "civic",
+      "status": "READY",
+      "virality_score": 58.7,
+      "score_breakdown": {
+        "momentum_velocity": 19.0,
+        "convergence_freshness": 19.7,
+        "hyperlocal_proximity": 8.5,
+        "shareability_arousal": 3.5,
+        "visual_production_fit": 8.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "Shock number/action (रद्द)",
+        "Cross-verified by 4 publishers (news18marathi, pudhari, saamtv, tv9marathi)",
+        "Multi-platform pickup: web + youtube"
+      ],
+      "risks": [],
+      "unique_publishers": 4,
+      "publishers": [
+        "news18marathi",
+        "pudhari",
+        "saamtv",
+        "tv9marathi"
+      ],
+      "platforms": [
+        "web",
+        "youtube"
+      ],
+      "age_hours": 0.4,
+      "recommended_hook": "word_lock_stack",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "news18marathi",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU1g1TDBkd0FMRUxWWnFUSnh4aFNzclNQQklKcEJMS3BjaVAxcE9iYnk1MmVhWEx1V1ViOFptUHdCV3JKUGg0eURkSGx3SEJHbzA0XzZpZDlSbE43X2NlLXJJejRhYldHeEp1cDB2Y3dLZ0tZcDZOdjdJODc0X2RKZHlwZkFfSlJZWlp0dF9CenNrUEpQMVBsQTVKUXZndlZmX09ZbDFvSjBhbVN0WGZzbTVVMkVrVWJ1M0VsaHFTYw?oc=5",
+          "title": "BJP: एका नोंदीचा घोळ भोवला! भाजप नगरसेविकेचं जात प्रमाणपत्र रद्द, पदावर टांगती तलवार - News18 Marathi"
+        },
+        {
+          "publisher": "pudhari",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=YqLicaTmVME",
+          "title": "Nagpur BJP Corporator | नागपूरमध्ये भाजपच्या आणखी एका नगरसेविकेचे जात प्रमाणपत्र रद्द?"
+        },
+        {
+          "publisher": "tv9marathi",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=aC-dH1E8CC4",
+          "title": "Nagpur | भाजपच्या नगरसेविका पूजा पाठक यांचं जातप्रमाणपत्र अवैध | Pooja Pathak"
+        },
+        {
+          "publisher": "saamtv",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/M7Z45Dugo58",
+          "title": "भाजप नगरसेविका पूजा पाठक यांचं जात प्रमाणपत्र अवैध | Pooja Pathak Nagpur | BJP"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_89fd97e98dd0",
+      "title": "मेंढ्यांची चोरी; २ लाख १७ हजारांचा ऐवज लंपास",
+      "region": "कोल्हापूर • महाराष्ट्र",
+      "region_tier": "kolhapur",
+      "category": "alert",
+      "status": "READY",
+      "virality_score": 58.6,
+      "score_breakdown": {
+        "momentum_velocity": 8.1,
+        "convergence_freshness": 11.0,
+        "hyperlocal_proximity": 15.0,
+        "shareability_arousal": 14.5,
+        "visual_production_fit": 10.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High DM-share utility (बंद)",
+        "Shock number/action (लाख, हजार)",
+        "Cross-verified by 3 publishers (pudhari, sakal, snewskolhapur)",
+        "Multi-platform pickup: web + youtube"
+      ],
+      "risks": [],
+      "unique_publishers": 3,
+      "publishers": [
+        "pudhari",
+        "sakal",
+        "snewskolhapur"
+      ],
+      "platforms": [
+        "web",
+        "youtube"
+      ],
+      "age_hours": 12.5,
+      "recommended_hook": "whatsapp_rumor_card",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "sakal",
+          "platform": "web",
+          "url": "https://www.esakal.com/uttar-maharashtra/nashik/sheep-theft-talegaon",
+          "title": "मेंढ्यांची चोरी; २ लाख १७ हजारांचा ऐवज लंपास"
+        },
+        {
+          "publisher": "pudhari",
+          "platform": "web",
+          "url": "https://pudhari.news/maharashtra/marathwada/parbhani/parbhani-thieves-loot-valuables-worth-rs-1-10-lakh-from-locked-house-dc95",
+          "title": "Parbhani House Burglary : बंद घर फोडून १ लाख १० हजारांचा ऐवज लंपास"
+        },
+        {
+          "publisher": "snewskolhapur",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=6TVPmgKSKkI",
+          "title": "कोल्हापुरात सेवानिवृत्त शासकीय अधिकार्‍याच्या घरी चोरी. सव्वा लाखांचा ऐवज लंपास"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_fe488efb0ed8",
+      "title": "प्लॅटफॉर्मवर मासळीचं पाणी सांडल तर 1 हजार दंड? 'माशांचा त्रास लोढांना? राऊतांची टीका",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "civic",
+      "status": "READY",
+      "virality_score": 58.6,
+      "score_breakdown": {
+        "momentum_velocity": 15.9,
+        "convergence_freshness": 13.2,
+        "hyperlocal_proximity": 8.5,
+        "shareability_arousal": 13.0,
+        "visual_production_fit": 8.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High DM-share utility (रेल्वे)",
+        "Shock number/action (हजार)",
+        "High-arousal trigger (viral)",
+        "Cross-verified by 4 publishers (marathi.freepressjournal.in, ndtvmarathi, saamtv, zee24taas)"
+      ],
+      "risks": [],
+      "unique_publishers": 4,
+      "publishers": [
+        "marathi.freepressjournal.in",
+        "ndtvmarathi",
+        "saamtv",
+        "zee24taas"
+      ],
+      "platforms": [
+        "web",
+        "youtube"
+      ],
+      "age_hours": 11.7,
+      "recommended_hook": "word_lock_stack",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "saamtv",
+          "platform": "web",
+          "url": "https://saamtv.esakal.com/maharashtra/central-railway-rs-1000-fine-for-fishermen-fish-water-spillage-on-platforms-mumbai-koli-community-protests-railway-decision-sanjay-raut-om0906",
+          "title": "प्लॅटफॉर्मवर मासळीचं पाणी सांडल तर 1 हजार दंड? 'माशांचा त्रास लोढांना? राऊतांची टीका"
+        },
+        {
+          "publisher": "marathi.freepressjournal.in",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVW5pWjV0Yzhrc2pJb0tsSmxwY2FOc3Rkc2dnZlVqX3VWalFDTHU5blhpNkpfM1MtVUgtcnN1Nlpma0NOaVo3SjFXLWVOaE0xYmxmRE13c3J6T2UzcnByLUJYd1BDUk80YUd2MWNpRnVIY1d4RFZvNGpvcmxib0UxWkRCblRnT3BiRDYyRGVfSlU0Y0h4NnRqNWlsT2lLYzdoUDdGanY3WFhyYXRhUmVPczk0c0ttV25IVVZUWFN2MzdNYzlDckVwWFFxdGRPaXJ0LUt6V2tjUkl5N2NuMVBPUnktdl9HME5hT3Fr0gH4AUFVX3lxTE00V2M2LWVieW1BWWs3ZG1CUUFTZ1dOdXduUG8telFTZm92Zlp2YWl1TTR0ODAzbkxrT1hFcTJlb3p6ZHkzeWpWZGJMTlZweTYyUUtHU2pkaEpmYm13NkdsZ1Z2RVRvbVFLZ1lJalJJTXM3NnVXY0dDR1FUZlRwa1kybk9HYVBrb3lRejNQNFQ4SFZoQ0tyVVY3T2Z0M2dwUWtJZTNBWTBNOWhLclA1VXlkMVQ2U2xQNWZqQ0hhSHdIRlRhY0gxUjFSNi1yVnE2Z2RMdDk0Z1ZJcE45VEVuSzFuM2NHbE04R2JudC14ZkNJZTRDaUhMbFd0?oc=5",
+          "title": "Mumbai : रेल्वे प्लॅटफॉर्मवर माशांचे पाणी सांडले तर १ हजारांचा दंड; मध्य रेल्वेच्या इशाऱ्यामुळे मच्छीमार संघटना आक्रमक -"
+        },
+        {
+          "publisher": "ndtvmarathi",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPajVuRXJzWjNBSTQzYmpaclRxbEFyZnpYLWNGSVNOclhfb1N0WDdJMzRLZnhqX0dFaTZOWmtUdHl6TXFqRTZFV2NzQkJqYjJfR20xVHJLU0NzbFlqUi1WYXNqc0JzdXdmRXFnVGdka2g5QkpGWUpGeVJMenZ3MHl0VDdsRHgxYi1zT0wzSkNwRkNvbEpVMGlQZnNuU283VFh3REZWVmtQbDhwanhaRTl4WUJraG9RWkZXd1F4cW1Ob1c4SnhTNmt1R1hCTThDc3BrWGgtR0l0cw?oc=5",
+          "title": "Video | Central Railway। मासळीचं पाणी प्लॅटफॉर्मवर सांडल्यास हजार रुपये दंड, मध्य रेल्वेचा अजब कारभार |Thane - NDTV Mara"
+        },
+        {
+          "publisher": "zee24taas",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVHh1TC1uSnA5b3FNVVFYZlQ0Nlp2NUx1MjFFeVFNNXhrN280dWotZV9aMWVxTTJVaF9kdTZYTkNZb2g5UVluVjYxNlJIRG0zZ1lYSlpMTmMzTUVjbEswRnFuRGZVbjB6dFJ5dmFfal94V3U4VTluVzVZZ3F5LUJ4WDB6NU5HQlVuMEJBUHJ3b2gydHlvOVNhNl90bXk5RlFPRkROOTlueWRmS055bDMwREVKVmthTy1ENENhM18tMEFjWEwwWjZjZGY4Ry14d2PSAdQBQVVfeXFMT2Zib3VyLTRQbVZIcUdHYjdSSmR6LXZhS24taFIweHRxQzdKQjZLaTI5dnlCODcza2lXRThVQkloVm5vV0FXUGNJN3lMQ1pwN2RfWHp1TmRfTFk2SmMwVTJDd1ZnOW0xT3VfZEJ6WEh5WWJ4RjlxUW1tSVRNaGhQMndoeUthV3NDLWlpbjdDRGNEY2lUcnNOd2FES19PSFFfdmJIN0t5ckY4X3hVOFBuY2RfbUN4Q0Zwa01Cc0piakhhTnNITXB5bEkwZ0hrMGpucjgxdFI?oc=5",
+          "title": "प्लॅटफॉर्मवर मासळीचे पाणी सांडले तर एक हजार रुपयांचा दंड; रेल्वेच्या अनाउन्समेंटने कोळी समाजात संतापाची लाट - Zee News 2"
         }
       ]
     },
@@ -5013,7 +4360,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 22.1,
+      "age_hours": 22.7,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5077,7 +4424,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 19.1,
+      "age_hours": 19.7,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5137,7 +4484,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 14.3,
+      "age_hours": 14.9,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5158,6 +4505,56 @@
           "platform": "web",
           "url": "https://saamtv.esakal.com/national-international/major-reshuffle-in-uttar-pradesh-police-8-ips-officers-transferred-after-ias-aparna-gupta-shifted-to-moradabad-check-who-has-been-posted-where-bbj88",
           "title": "IAS नंतर 8 IPS अधिकाऱ्यांच्या तडकाफडकी बदल्या; प्रशासनात मोठा फेरबदल, कोणाची कुठे झाली बदली?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_ea06d8de776e",
+      "title": "दुष्काळग्रस्त शेतकऱ्यांना जानेवारीच्या दुसऱ्या आठवड्यात २ हजारांचा पहिला हप्ता; कृषिमंत्र्यांची माहिती",
+      "region": "कोल्हापूर • महाराष्ट्र",
+      "region_tier": "kolhapur",
+      "category": "civic",
+      "status": "READY",
+      "virality_score": 58.2,
+      "score_breakdown": {
+        "momentum_velocity": 10.9,
+        "convergence_freshness": 11.3,
+        "hyperlocal_proximity": 15.0,
+        "shareability_arousal": 11.0,
+        "visual_production_fit": 10.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High DM-share utility (मदत)",
+        "Shock number/action (हजार)",
+        "Cross-verified by 2 publishers (pudhari, snewskolhapur)",
+        "Multi-platform pickup: web + youtube"
+      ],
+      "risks": [],
+      "unique_publishers": 2,
+      "publishers": [
+        "pudhari",
+        "snewskolhapur"
+      ],
+      "platforms": [
+        "web",
+        "youtube"
+      ],
+      "age_hours": 1.4,
+      "recommended_hook": "word_lock_stack",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "pudhari",
+          "platform": "web",
+          "url": "https://pudhari.news/maharashtra/mumbai/maharashtra-drought-relief-farmers-10000-rupees-five-months-january-may-sb97",
+          "title": "Maharashtra Drought Relief: दुष्काळग्रस्त शेतकऱ्यांना जानेवारीच्या दुसऱ्या आठवड्यात २ हजारांचा पहिला हप्ता; कृषिमंत्र्या"
+        },
+        {
+          "publisher": "snewskolhapur",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=BMNgcRNEx98",
+          "title": "दुष्काळग्रस्त शेतकऱ्यांना दोन हजाराची मदत कधी मिळणार ? कृषीमंत्र्यांनी दिली माहिती."
         }
       ]
     },
@@ -5195,7 +4592,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 17.4,
+      "age_hours": 18.0,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5222,6 +4619,70 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=3RZWD029zvw",
           "title": "MPSC Paper Leak | गट-ब परीक्षेतही पेपरफुटीचा संशय, 100 पैकी 90 गुण; उत्तरपत्रिका व्हायरल |Zee 24Taas"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_59cbbfcf80f1",
+      "title": "Central Railway : CSMT स्थानकावर कोळी महिलांना 1 हजारांचा दंड; फलाटावर माशांचे पाणी सांडल्यास कारवाई",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "protest",
+      "status": "READY",
+      "virality_score": 57.7,
+      "score_breakdown": {
+        "momentum_velocity": 15.9,
+        "convergence_freshness": 10.8,
+        "hyperlocal_proximity": 8.5,
+        "shareability_arousal": 14.5,
+        "visual_production_fit": 8.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High DM-share utility (रेल्वे)",
+        "Shock number/action (हजार, कारवाई)",
+        "Cross-verified by 4 publishers (abpmajha, ndtvmarathi, tv9marathi, zee24taas)",
+        "Multi-platform pickup: web + youtube"
+      ],
+      "risks": [],
+      "unique_publishers": 4,
+      "publishers": [
+        "abpmajha",
+        "ndtvmarathi",
+        "tv9marathi",
+        "zee24taas"
+      ],
+      "platforms": [
+        "web",
+        "youtube"
+      ],
+      "age_hours": 21.5,
+      "recommended_hook": "raw_quote_freeze",
+      "recommended_voice": "male",
+      "sample_urls": [
+        {
+          "publisher": "tv9marathi",
+          "platform": "web",
+          "url": "https://www.tv9marathi.com/videos/central-railway-fines-fisherwomen-1000-for-fish-water-spills-at-csmt-committee-objects-1839044.html",
+          "title": "Central Railway : CSMT स्थानकावर कोळी महिलांना 1 हजारांचा दंड; फलाटावर माशांचे पाणी सांडल्यास कारवाई"
+        },
+        {
+          "publisher": "ndtvmarathi",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNak9FSkUyT1FqR29MNnNXZVFMUzRNRG1INXZlV2JZV0VFZmtaMHE4MW1nMnB2TFdmRTJEVnF0RzFMbEZLOHlBMHMyOFRhaEJtQWlyQXI2dUJpeDJRRjF4eXZGZ1FVMF9qOTRRUW9RSjRzZUUtU2g4aWs0ZDFfSkNSUkZMc25NdEo0OXh5WjdjSzloQVZFTk1jTUtRWGNrMWF6RXJ5YjY3bEpfSkJueGRZd2t6UmkwX1o0VTlhN2w5eUN4bGctaG02bVUzdldFMDJ6R25TOUNmUQ?oc=5",
+          "title": "Video | मासळीचं पाणी सांडल्यास हजार रुपयांचा दंड, रेल्वे स्थानकावरून 'NDTV मराठी'चा आढावा | Central Railway - NDTV Marat"
+        },
+        {
+          "publisher": "zee24taas",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=7chlFnlwQT8",
+          "title": "CSMT Railway News | मासळीचे पाणी सांडल्यास 1000 रुपयांचा दंड, कोळी महिलांचा विरोध | Zee 24 Taas"
+        },
+        {
+          "publisher": "abpmajha",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=c6wZBss7uDc",
+          "title": "Mumbai News : CSMT स्थानकावर मासळीचं पाणी सांडलं तर 1 हजारांचा दंड, मध्य रेल्वेला मोठा निर्णय"
         }
       ]
     },
@@ -5257,7 +4718,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 14.4,
+      "age_hours": 14.9,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5278,6 +4739,519 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=cG_OioiizXQ",
           "title": "Mumbai Pune Expressway | मुंबई-पुणे प्रवास अवघ्या 90 मिनिटांत होणार? नव्या प्रकल्पाची चर्चा"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_2a4700f7a58a",
+      "title": "खुशबू पुर्णेकर यांच्या उपोषणाचा आठवा दिवस; मुख्य आरोपीच्या अटकेच्या मागणीवर ठाम",
+      "region": "भारत / इतर",
+      "region_tier": "india",
+      "category": "protest",
+      "status": "READY",
+      "virality_score": 57.6,
+      "score_breakdown": {
+        "momentum_velocity": 26.0,
+        "convergence_freshness": 19.6,
+        "hyperlocal_proximity": 4.0,
+        "shareability_arousal": 2.0,
+        "visual_production_fit": 6.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High-arousal trigger (आरोप)",
+        "Cross-verified by 4 publishers (news18marathi, sakal, tv9marathi, zee24taas)",
+        "Multi-platform pickup: web + youtube"
+      ],
+      "risks": [],
+      "unique_publishers": 4,
+      "publishers": [
+        "news18marathi",
+        "sakal",
+        "tv9marathi",
+        "zee24taas"
+      ],
+      "platforms": [
+        "web",
+        "youtube"
+      ],
+      "age_hours": 19.4,
+      "recommended_hook": "raw_quote_freeze",
+      "recommended_voice": "male",
+      "sample_urls": [
+        {
+          "publisher": "tv9marathi",
+          "platform": "web",
+          "url": "https://www.tv9marathi.com/videos/khushbu-purnekars-indefinite-fast-enters-day-8-health-worsens-demands-main-accuseds-arrest-1838938.html",
+          "title": "Khushboo Purnekar : खुशबू पुर्णेकर यांच्या उपोषणाचा आठवा दिवस; मुख्य आरोपीच्या अटकेच्या मागणीवर ठाम"
+        },
+        {
+          "publisher": "news18marathi",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQM3VuN2JIeE9Sc3k3V0p4ZlNFQ2ExTGJKaGZpSE0xT0IxTHh0RnlyazZoMk9xejdMdEF1UFUtUGlIRHpyYTlMRDhNcHNjQjE5YWJjV0VEZHVYZVdEZ1lvTGJBYmRlSXp1b2dKMWljZTNNdXVuQXF6N2U2VHFsc2tOZVRBUFdOU2V3ejBUTFBYQWhSTG9TY2hwTFZYRVRoQ2YxcE9IT0RTMXVTdk0wMWZ4SDFEY3l4QWNoN1JSSU1wQjIzekFKS2NCeDVHYXNjYjlIVUxCTE16WVpnbjg0SWFZY0ZjN3BkUTJucTh6WmZqUW5yNHZf?oc=5",
+          "title": "प्रदीप पूर्णेकरांच्या पुतणीची प्रकृती खालावली, आठ दिवसांच्या उपोषणानंतर तीव्र पोटदुखी; उपोषणावर ठाम - News18 Marathi"
+        },
+        {
+          "publisher": "zee24taas",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=bTNgV6I-ixY",
+          "title": "Pradeep Purnekar Case | उपोषणाचा आठवा दिवस, खुशबू पूर्णेकरांची प्रकृती खालावली | Zee 24 Taas"
+        },
+        {
+          "publisher": "sakal",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Kc_DJFcDxnY",
+          "title": "मुलगी ७ दिवसांपासून उपोषणावर पुर्णेकरांच्या वहिनी एकनाथ शिंदेंवर भडकल्या| Pradeep Purnekar case"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_0390c83e6832",
+      "title": "Video | Dinkar Patil Case | दिनकर पाटील आणि अमोल पाटीलच्या अडचणी वाढल्या, आणखी एक गुन्हा दाखल",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "crime",
+      "status": "READY",
+      "virality_score": 57.5,
+      "score_breakdown": {
+        "momentum_velocity": 22.4,
+        "convergence_freshness": 15.1,
+        "hyperlocal_proximity": 8.5,
+        "shareability_arousal": 3.5,
+        "visual_production_fit": 8.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "Shock number/action (गुन्हा)",
+        "Cross-verified by 3 publishers (abpmajha, ndtvmarathi, zee24taas)",
+        "Multi-platform pickup: web + youtube"
+      ],
+      "risks": [],
+      "unique_publishers": 3,
+      "publishers": [
+        "abpmajha",
+        "ndtvmarathi",
+        "zee24taas"
+      ],
+      "platforms": [
+        "web",
+        "youtube"
+      ],
+      "age_hours": 17.8,
+      "recommended_hook": "cctv_night_rec",
+      "recommended_voice": "male",
+      "sample_urls": [
+        {
+          "publisher": "ndtvmarathi",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMnBCZEV0WkdpMDNtNHNQbjlablcxekQtdTdlZXR4MzhJOGJkOTFRRWh4Q0E4ZHVSV2xiSjJPT3kxNlNhcVFOTzNPQzB1TnA3TFhlU3gzU2M0TFZaYTdzeGZicDFsakhJdjVKdkRWVUQ2NTktWFUtQWNlN0s1UlI3cnMtbHY3QTV4bjRYS2Yta1FnU2NmdnJkRU1LSnFnX05oeFQ4RFFOOThiTTJPSHVudHhmWHVNRFUwXzNaYjRnMzE?oc=5",
+          "title": "Video | Dinkar Patil Case | दिनकर पाटील आणि अमोल पाटीलच्या अडचणी वाढल्या, आणखी एक गुन्हा दाखल - NDTV Marathi"
+        },
+        {
+          "publisher": "zee24taas",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=bBcaI754j6k",
+          "title": "Dinkar Patil | दिनकर पाटलांच्या अडचणीत वाढ; आणखी एक गुन्हा दाखल | Zee 24 Taas"
+        },
+        {
+          "publisher": "abpmajha",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=92c_Ewn93f8",
+          "title": "Nashik Dinkar Patil"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_16f8030ddb8d",
+      "title": "Ekanth Shinde | सोनमर्गमध्ये अडकलेल्या पर्यटकांना एकनाथ शिंदेंकडून मदत",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "civic",
+      "status": "READY",
+      "virality_score": 57.2,
+      "score_breakdown": {
+        "momentum_velocity": 22.0,
+        "convergence_freshness": 19.7,
+        "hyperlocal_proximity": 8.5,
+        "shareability_arousal": 8.0,
+        "visual_production_fit": 7.0,
+        "penalty": -8.0
+      },
+      "why_viral": [
+        "High DM-share utility (मदत)",
+        "Shock number/action (दणका)",
+        "Cross-verified by 5 publishers (abpmajha, news18marathi, saamtv, tv9marathi)"
+      ],
+      "risks": [
+        "Category fatigue (civic used in recent reels)"
+      ],
+      "unique_publishers": 5,
+      "publishers": [
+        "abpmajha",
+        "news18marathi",
+        "saamtv",
+        "tv9marathi",
+        "zee24taas"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "age_hours": 21.3,
+      "recommended_hook": "word_lock_stack",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "tv9marathi",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ls5ik1w9j-g",
+          "title": "Ekanth Shinde | सोनमर्गमध्ये अडकलेल्या पर्यटकांना एकनाथ शिंदेंकडून मदत"
+        },
+        {
+          "publisher": "abpmajha",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=_vvyYs5UBn4",
+          "title": "Ekanth Shinde PC"
+        },
+        {
+          "publisher": "saamtv",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/Yj3BwHD7RXM",
+          "title": "सोनमर्गमध्ये अडकलेल्या पर्यटकांसाठी Eknath Shinde यांचा आर्मीशी संपर्क!|Sonamarg Snowfall | Tourist"
+        },
+        {
+          "publisher": "zee24taas",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/c4WQ8vGTuJE",
+          "title": "DCM Eknath Shinde | सोनमर्गमध्ये अडकलेल्या मराठी पर्यटकांना शिंदेंचा मदतीचा हात | Zee 24 Taas"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_398270c5886a",
+      "title": "Video | सीतारामन यांच्याकडून महिला खासदारांसाठी डिनर, पंतप्रधान मोदींसोबत दुष्काळावर चर्चा केली-Supriya Sule",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "protest",
+      "status": "READY",
+      "virality_score": 57.1,
+      "score_breakdown": {
+        "momentum_velocity": 24.2,
+        "convergence_freshness": 18.4,
+        "hyperlocal_proximity": 8.5,
+        "shareability_arousal": 0.0,
+        "visual_production_fit": 6.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "Cross-verified by 4 publishers (abpmajha, ndtvmarathi, pudhari, tv9marathi)",
+        "Multi-platform pickup: web + youtube"
+      ],
+      "risks": [],
+      "unique_publishers": 4,
+      "publishers": [
+        "abpmajha",
+        "ndtvmarathi",
+        "pudhari",
+        "tv9marathi"
+      ],
+      "platforms": [
+        "web",
+        "youtube"
+      ],
+      "age_hours": 15.6,
+      "recommended_hook": "raw_quote_freeze",
+      "recommended_voice": "male",
+      "sample_urls": [
+        {
+          "publisher": "ndtvmarathi",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYkV2VFBPNkFZd3VoQVl4UDNXaVpoTXJlMlpTa3B2cTNYcU1zUHJpWlptTlJZQ3NVMmdMdU5QQWJUckExSGN5bG9fUkVydV9tNzhramdSLWJaYW9HeEg0Q3B6cW9id3htUFpYSnRIeUw4My1LRVhyZnJ0VnZQbnBsTkRFdWNpVF9zSFEydWhIaVVaaDl6NUE3UmpFQ01wb3ZLWjVRN2VSV3J4M2ZqRDBYOG9SeVZ3VlFsdEMxQjhkRUJEUUI2VFlLOV9raw?oc=5",
+          "title": "Video | सीतारामन यांच्याकडून महिला खासदारांसाठी डिनर, पंतप्रधान मोदींसोबत दुष्काळावर चर्चा केली-Supriya Sule - NDTV Mara"
+        },
+        {
+          "publisher": "tv9marathi",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=UEF_BcegCT8",
+          "title": "NDAच्या महिला खासदारांची मोदींसोबत बैठकीत Supriya Sule यांची उपस्थिती, चर्चांना उधाण"
+        },
+        {
+          "publisher": "pudhari",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=3YubGILFnfg",
+          "title": "Raut & Wadettiwar On Supriya Sule | एनडिएच्या बैठकीत सुप्रिया सुळेंची उपस्थिती , विरोधकांचा हल्लाबोल"
+        },
+        {
+          "publisher": "abpmajha",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=RlZ-A3uCVSQ",
+          "title": "Supriya Sule यांची PM मोदींसोबत बैठक, काँग्रेसचा पवारांची राष्ट्रवादीशी युती तोडण्याचा सूर!"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_00f1326b123a",
+      "title": "Mumbai Cold Wave | मुंबईत दुसऱ्या दिवशीही थंडीचा कडाका कायम",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "weather",
+      "status": "READY",
+      "virality_score": 57.0,
+      "score_breakdown": {
+        "momentum_velocity": 27.5,
+        "convergence_freshness": 11.5,
+        "hyperlocal_proximity": 8.5,
+        "shareability_arousal": 4.5,
+        "visual_production_fit": 5.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High DM-share utility (थंडी)",
+        "Cross-verified by 2 publishers (pudhari, saamtv)",
+        "Matches live Google Trends IN query"
+      ],
+      "risks": [],
+      "unique_publishers": 2,
+      "publishers": [
+        "pudhari",
+        "saamtv"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "age_hours": 0.9,
+      "recommended_hook": "map_to_place",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "pudhari",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=FhFhacGUr-c",
+          "title": "Mumbai Cold Wave | मुंबईत दुसऱ्या दिवशीही थंडीचा कडाका कायम"
+        },
+        {
+          "publisher": "saamtv",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/YB2vI_3Eexk",
+          "title": "मुंबईत महाबळेश्वरपेक्षा अधिक गारठा | Mumbai Cold Wave"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_08433c6341e8",
+      "title": "उत्तर भारतात थंडीचा ऑरेंज अलर्ट, महाराष्ट्रातही तापमान घसरणार?",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "weather",
+      "status": "READY",
+      "virality_score": 56.9,
+      "score_breakdown": {
+        "momentum_velocity": 18.0,
+        "convergence_freshness": 11.9,
+        "hyperlocal_proximity": 8.5,
+        "shareability_arousal": 13.5,
+        "visual_production_fit": 5.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High DM-share utility (हवामान, थंडी, अलर्ट)",
+        "Cross-verified by 2 publishers (bbcmarathi, tv9marathi)"
+      ],
+      "risks": [],
+      "unique_publishers": 2,
+      "publishers": [
+        "bbcmarathi",
+        "tv9marathi"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "age_hours": 13.6,
+      "recommended_hook": "map_to_place",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "bbcmarathi",
+          "platform": "web",
+          "url": "https://www.bbc.com/marathi/articles/c6jeevd9pk8go?at_medium=RSS&at_campaign=rss",
+          "title": "उत्तर भारतात थंडीचा ऑरेंज अलर्ट, महाराष्ट्रातही तापमान घसरणार?"
+        },
+        {
+          "publisher": "tv9marathi",
+          "platform": "web",
+          "url": "https://www.tv9marathi.com/photo-gallery/imd-weather-forecast-cold-wave-in-north-india-temperatures-to-drop-in-maharashtra-1839407.html",
+          "title": "Weather Forecast : उत्तर भारतात थंडीची लाट, महाराष्ट्रातही गारठा वाढणार, हवामान विभागाचा अलर्ट"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_b70e4ef64a06",
+      "title": "राष्ट्रवादी काँग्रेस मणिपूर विधानसभेची निवडणूक लढवणार! 26 जागांवर खलबतं, दिल्लीत मोठी बैठक",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "policy",
+      "status": "READY",
+      "virality_score": 56.8,
+      "score_breakdown": {
+        "momentum_velocity": 21.0,
+        "convergence_freshness": 19.3,
+        "hyperlocal_proximity": 8.5,
+        "shareability_arousal": 0.0,
+        "visual_production_fit": 8.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "Cross-verified by 5 publishers (abpmajha, ndtvmarathi, news18marathi, saamtv)",
+        "Multi-platform pickup: web + youtube"
+      ],
+      "risks": [],
+      "unique_publishers": 5,
+      "publishers": [
+        "abpmajha",
+        "ndtvmarathi",
+        "news18marathi",
+        "saamtv",
+        "tv9marathi"
+      ],
+      "platforms": [
+        "web",
+        "youtube"
+      ],
+      "age_hours": 0.9,
+      "recommended_hook": "raw_quote_freeze",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "abpmajha",
+          "platform": "web",
+          "url": "https://marathi.abplive.com/news/politics/ncp-manipur-assembly-election-26-seats-parth-pawar-delhi-meeting-sunetra-pawar-avinash-adik-marathi-news-1449511",
+          "title": "NCP Manipur Election : राष्ट्रवादी काँग्रेस मणिपूर विधानसभेची निवडणूक लढवणार! 26 जागांवर खलबतं, दिल्लीत मोठी बैठक"
+        },
+        {
+          "publisher": "saamtv",
+          "platform": "web",
+          "url": "https://saamtv.esakal.com/video/ajit-pawars-ncp-prepares-to-contest-manipur-assembly-elections-parth-pawar-leads-key-delhi-meeting-bbj88",
+          "title": "मणिपूर विधानसभा निवडणुकीच्या मैदानात उतरणार राष्ट्रवादी; पार्थ पवारांच्या नेतृत्वात दिल्लीत बैठका सुरू"
+        },
+        {
+          "publisher": "news18marathi",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/sS1brcTjwtM",
+          "title": "NCP मणिपूर विधानसभा निवडणूक लढवणार, दिल्लीत महत्त्वाची बैठक | Parth Pawar"
+        },
+        {
+          "publisher": "ndtvmarathi",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=bJ2Md4_jB9Y",
+          "title": "मणिपूर निवडणुकीत अजित पवारांची राष्ट्रवादी मैदानात, निवडणुकीसाठी NCP ची दिल्लीत महत्त्वाची बैठक"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_56e98b9baece",
+      "title": "SRAमधील भ्रष्टाचाराचे पैसे कुणाच्या खात्यात जातात? Mumbai BJP चा Sandeep Deshpande यांच्यावर निशाणा",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "scam",
+      "status": "READY",
+      "virality_score": 56.7,
+      "score_breakdown": {
+        "momentum_velocity": 22.0,
+        "convergence_freshness": 19.2,
+        "hyperlocal_proximity": 8.5,
+        "shareability_arousal": 2.0,
+        "visual_production_fit": 5.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High-arousal trigger (भ्रष्टाचार)",
+        "Cross-verified by 4 publishers (abpmajha, ndtvmarathi, saamtv, tv9marathi)"
+      ],
+      "risks": [],
+      "unique_publishers": 4,
+      "publishers": [
+        "abpmajha",
+        "ndtvmarathi",
+        "saamtv",
+        "tv9marathi"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "age_hours": 14.9,
+      "recommended_hook": "evidence_stamp",
+      "recommended_voice": "male",
+      "sample_urls": [
+        {
+          "publisher": "ndtvmarathi",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/SjvitK_5Qp8",
+          "title": "SRAमधील भ्रष्टाचाराचे पैसे कुणाच्या खात्यात जातात? Mumbai BJP चा Sandeep Deshpande यांच्यावर निशाणा"
+        },
+        {
+          "publisher": "tv9marathi",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=FuNtJiQwjZU",
+          "title": "BJP on Sandeep Deshpande | 'SRAच्या तिसऱ्या मजल्यावरच्या भ्रष्टाचाराचा पैसा कुठे चाललाय?'"
+        },
+        {
+          "publisher": "saamtv",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/nHUwoMQo2hQ",
+          "title": "SRAमधील भ्रष्टाचाराचा पैसा कुठे चाललाय? भाजपच्या निशाण्यावर Sandeep Deshpande"
+        },
+        {
+          "publisher": "abpmajha",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=sfsPKs_S5ZM",
+          "title": "BJP Vs MNS : भाजपने मनसेला पुन्हा एकदा डिवचलं, SRAमधील भ्रष्टाचाराचे पैसे कुणाच्या खात्यावर जातात ?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_d88fe7a7d687",
+      "title": "पुण्यात पाण्याची पाइपलाइन फुटली! लाखो लिटर पाणी वाया | Pune Water Pipeline Burst",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "civic",
+      "status": "READY",
+      "virality_score": 56.7,
+      "score_breakdown": {
+        "momentum_velocity": 21.5,
+        "convergence_freshness": 11.7,
+        "hyperlocal_proximity": 8.5,
+        "shareability_arousal": 8.0,
+        "visual_production_fit": 7.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High DM-share utility (पाणीकपात)",
+        "Shock number/action (लाख)",
+        "Cross-verified by 2 publishers (news18marathi, saamtv)"
+      ],
+      "risks": [],
+      "unique_publishers": 2,
+      "publishers": [
+        "news18marathi",
+        "saamtv"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "age_hours": 14.7,
+      "recommended_hook": "word_lock_stack",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "saamtv",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/BDIDz2mmqEw",
+          "title": "पुण्यात पाण्याची पाइपलाइन फुटली! लाखो लिटर पाणी वाया | Pune Water Pipeline Burst"
+        },
+        {
+          "publisher": "news18marathi",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/qv288MccS08",
+          "title": "Pune Water Crisis | पुण्यात एकीकडे पाणीकपात, दुसरीकडे लाखो लिटर पाणी रस्त्यावर!"
         }
       ]
     }
@@ -5315,7 +5289,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 15.7,
+      "age_hours": 16.3,
       "recommended_hook": "tweet_quote_frame",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5359,7 +5333,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 20.6,
+      "age_hours": 21.1,
       "recommended_hook": "whatsapp_rumor_card",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5401,7 +5375,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 11.1,
+      "age_hours": 11.6,
       "recommended_hook": "doc_keyline",
       "recommended_voice": "male",
       "sample_urls": [
@@ -5442,7 +5416,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 26.8,
+      "age_hours": 27.4,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5485,7 +5459,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 21.7,
+      "age_hours": 22.3,
       "recommended_hook": "tweet_quote_frame",
       "recommended_voice": "male",
       "sample_urls": [
@@ -5527,7 +5501,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 25.1,
+      "age_hours": 25.7,
       "recommended_hook": "callout_odometer",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5571,7 +5545,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 19.0,
+      "age_hours": 19.6,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "male",
       "sample_urls": [
@@ -5580,49 +5554,6 @@
           "platform": "web",
           "url": "https://marathi.abplive.com/news/politics/supriya-sule-opposes-1000-fine-on-mumbai-fisherwomen-for-spilling-fish-water-in-local-trains-says-she-will-speak-to-railway-minister-marathi-news-1449451",
           "title": "Supriya Sule on Fish seller fine: मुंबईतील मच्छिमारांना ट्रेनमध्ये मासळीचं पाणी सांडवल्यास 1000 रुपयांचा दंड, निर्णयाला "
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_4d16197124d7",
-      "title": "अनिल कदम-गोकुळ गितेंची खेळी? दिलीप बनकरांची 27 वर्षांची सत्ता संपली!",
-      "region": "कोल्हापूर • महाराष्ट्र",
-      "region_tier": "kolhapur",
-      "category": "rural",
-      "status": "WATCHING",
-      "virality_score": 41.2,
-      "score_breakdown": {
-        "momentum_velocity": 16.2,
-        "convergence_freshness": 0.0,
-        "hyperlocal_proximity": 15.0,
-        "shareability_arousal": 0.0,
-        "visual_production_fit": 10.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "Multi-platform pickup: web + youtube",
-        "Hyperlocal Kolhapur audience match"
-      ],
-      "risks": [
-        "Single source only — blocked until >=2 outlets verify"
-      ],
-      "unique_publishers": 1,
-      "publishers": [
-        "sakal"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 12.9,
-      "recommended_hook": "raw_quote_freeze",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "sakal",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUFl6bjg5SVd0dUM5V0hHWTRscGxzaHVDajIydGZlZTRydEZ6a0ZqbDBzbjVuWlBGbUl0TS1MQ3NUR0dDcW1PSjcxSEJCLVlXZFNBdmtWZmcwQkxtY1RsSTViQl9yVEdJaW9oNVlERXZnNzdjcE42X0RJMFBsSGowRHB5RmNFWjN5UElFNkVFdkhrYXVKcnN4SDltMGdNcjhaWTM0UXdQbC1SZG9QU2luSEhacG51TE11Zm43eFplYUpRYmVjemRIRVoxUHdnd0p0WWRqWl91NEJuWnJGYUJna0pkX0htWm5HeGJ4dXJoclYybEpzbGc4S3VLRjZUc0E?oc=5",
-          "title": "Pimpalgaon Bazar Samiti : अनिल कदम-गोकुळ गितेंची खेळी? दिलीप बनकरांची 27 वर्षांची सत्ता संपली! - Esakal"
         }
       ]
     },
@@ -5655,7 +5586,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 19.5,
+      "age_hours": 20.1,
       "recommended_hook": "price_slash_slam",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5698,7 +5629,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 19.1,
+      "age_hours": 19.6,
       "recommended_hook": "whatsapp_rumor_card",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5739,7 +5670,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 21.5,
+      "age_hours": 22.1,
       "recommended_hook": "cctv_night_rec",
       "recommended_voice": "male",
       "sample_urls": [
@@ -5780,7 +5711,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 11.9,
+      "age_hours": 12.5,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5823,7 +5754,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 16.8,
+      "age_hours": 17.4,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5864,7 +5795,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 17.5,
+      "age_hours": 18.0,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "male",
       "sample_urls": [
@@ -5907,7 +5838,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 22.4,
+      "age_hours": 23.0,
       "recommended_hook": "map_to_place",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5950,7 +5881,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 22.4,
+      "age_hours": 23.0,
       "recommended_hook": "map_to_place",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5994,7 +5925,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 19.0,
+      "age_hours": 19.5,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "male",
       "sample_urls": [
@@ -6036,7 +5967,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 19.5,
+      "age_hours": 20.1,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "female",
       "sample_urls": [
@@ -6077,7 +6008,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 0.9,
+      "age_hours": 1.5,
       "recommended_hook": "doc_keyline",
       "recommended_voice": "male",
       "sample_urls": [
@@ -6119,7 +6050,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 23.3,
+      "age_hours": 23.9,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -6161,7 +6092,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 18.0,
+      "age_hours": 18.6,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "male",
       "sample_urls": [
@@ -6203,7 +6134,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 19.9,
+      "age_hours": 20.5,
       "recommended_hook": "evidence_stamp",
       "recommended_voice": "male",
       "sample_urls": [
@@ -6245,7 +6176,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 15.3,
+      "age_hours": 15.9,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -6289,7 +6220,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 13.6,
+      "age_hours": 14.2,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -6330,7 +6261,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 11.6,
+      "age_hours": 12.2,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -6372,7 +6303,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 22.6,
+      "age_hours": 23.2,
       "recommended_hook": "tweet_quote_frame",
       "recommended_voice": "male",
       "sample_urls": [
@@ -6414,7 +6345,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 14.1,
+      "age_hours": 14.6,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -6455,7 +6386,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 2.0,
+      "age_hours": 2.5,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -6498,7 +6429,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 17.6,
+      "age_hours": 18.1,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -6540,7 +6471,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 23.5,
+      "age_hours": 24.1,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -6549,6 +6480,48 @@
           "platform": "web",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBHOFRZLWxZM1dBR25pT0dxb2NocnlXNW1zSjVjTE0xYk1peWtJUVo5TU1tbDFhYjQ3bEd2QWVDVVNBNVZuMGw2S0xOc2tUUnlDT213d2E1cm5ScWJwWjVPYnBSa0txa0ZVeWozRUhPbTV3S0RDS3p1c2VjVXk?oc=5",
           "title": "Lokmat Ahilyanagar Main Newspaper | Ahilyanagar Main: Marathi Epaper - Lokmat ePaper"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_1ab6c2c9c700",
+      "title": "Lokmat Solapur Main Newspaper | Solapur Main: Marathi Epaper",
+      "region": "कोल्हापूर • महाराष्ट्र",
+      "region_tier": "kolhapur",
+      "category": "civic",
+      "status": "WATCHING",
+      "virality_score": 34.6,
+      "score_breakdown": {
+        "momentum_velocity": 20.6,
+        "convergence_freshness": 0.0,
+        "hyperlocal_proximity": 15.0,
+        "shareability_arousal": 0.0,
+        "visual_production_fit": 7.0,
+        "penalty": -8.0
+      },
+      "why_viral": [
+        "Hyperlocal Kolhapur audience match"
+      ],
+      "risks": [
+        "Category fatigue (civic used in recent reels)",
+        "Single source only — blocked until >=2 outlets verify"
+      ],
+      "unique_publishers": 1,
+      "publishers": [
+        "lokmat"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "age_hours": 23.6,
+      "recommended_hook": "word_lock_stack",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "lokmat",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Sa25SYzQ5ZGpkZ2NqdTZGQnJrR1BOb3hmOWtCN0swa21MVmljcmMzU2hVTlV3RmpWNEFESTl6NEtWLWVReUl6VTlXQzBmMXJVUVFsRDhmR2ZxbWZpaDlqMEJ3ZEJsN29tUkh6RWZybkd3WXRjRFE?oc=5",
+          "title": "Lokmat Solapur Main Newspaper | Solapur Main: Marathi Epaper - Lokmat ePaper"
         }
       ]
     }
