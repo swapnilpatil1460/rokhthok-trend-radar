@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-30T14:38:15+00:00",
-  "generated_at_ist": "2026-12-30T20:08:15+05:30",
-  "generated_at_ist_label": "30 Dec 2026, 08:08 PM IST",
+  "generated_at": "2026-12-30T15:17:35+00:00",
+  "generated_at_ist": "2026-12-30T20:47:35+05:30",
+  "generated_at_ist_label": "30 Dec 2026, 08:47 PM IST",
   "counts": {
-    "window_raw_items": 8112,
-    "new_inserted_this_cycle": 40,
-    "clusters_total": 3769,
-    "ready": 589,
-    "watching": 2750,
-    "covered": 256
+    "window_raw_items": 8204,
+    "new_inserted_this_cycle": 30,
+    "clusters_total": 3793,
+    "ready": 605,
+    "watching": 2785,
+    "covered": 259
   },
   "health": {
     "status": "online",
-    "feeds_ok": 41,
-    "feeds_not_modified": 4,
+    "feeds_ok": 43,
+    "feeds_not_modified": 2,
     "feeds_failed": 0,
     "web_feeds_configured": 31,
     "yt_channels_configured": 14,
-    "elapsed_sec": 216.52,
-    "new_items": 40,
+    "elapsed_sec": 178.42,
+    "new_items": 30,
     "instagram_discovery": {
       "status": "awaiting_meta_token",
       "handles_configured": 13
@@ -105,13 +105,19 @@
       {
         "category": "alert",
         "ready_stories": 8,
+        "avg_score": 68.3,
+        "max_score": 80.4
+      },
+      {
+        "category": "crime",
+        "ready_stories": 10,
         "avg_score": 67.5,
-        "max_score": 75.4
+        "max_score": 75.9
       },
       {
         "category": "protest",
         "ready_stories": 16,
-        "avg_score": 65.8,
+        "avg_score": 65.6,
         "max_score": 74.5
       },
       {
@@ -122,21 +128,15 @@
       },
       {
         "category": "civic",
-        "ready_stories": 23,
-        "avg_score": 64.3,
+        "ready_stories": 24,
+        "avg_score": 64.5,
         "max_score": 72.8
       },
       {
-        "category": "crime",
-        "ready_stories": 10,
-        "avg_score": 66.7,
-        "max_score": 70.7
-      },
-      {
         "category": "policy",
-        "ready_stories": 10,
-        "avg_score": 64.7,
-        "max_score": 69.2
+        "ready_stories": 9,
+        "avg_score": 66.0,
+        "max_score": 69.3
       },
       {
         "category": "court",
@@ -159,103 +159,169 @@
       {
         "category": "culture",
         "ready_stories": 1,
-        "avg_score": 66.1,
-        "max_score": 66.1
+        "avg_score": 61.1,
+        "max_score": 61.1
       }
     ]
   },
   "top5_scheduler_picks": [
     {
-      "cluster_id": "cl_c65f132551ac",
-      "title": "थर्टी फर्स्टच्या जल्लोषावर पुणे पोलिसांची नजर; ३० ठिकाणी नाकाबंदी, दोन हजार पोलिसांचा बंदोबस्त!",
-      "region": "महाराष्ट्र",
-      "region_tier": "maharashtra",
+      "cluster_id": "cl_ecf8b003afeb",
+      "title": "नानासाहेब पेशवे आणि स्वातंत्र्य युद्ध पुस्तकावरून वाद, इंद्रजित सावंत यांचा थेट मोठा दावा..",
+      "region": "कोल्हापूर • महाराष्ट्र",
+      "region_tier": "kolhapur",
       "category": "alert",
       "status": "READY",
-      "virality_score": 75.4,
+      "virality_score": 80.4,
       "score_breakdown": {
-        "momentum_velocity": 23.5,
-        "convergence_freshness": 19.4,
-        "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 16.0,
+        "momentum_velocity": 26.5,
+        "convergence_freshness": 19.9,
+        "hyperlocal_proximity": 15.0,
+        "shareability_arousal": 11.0,
         "visual_production_fit": 8.0,
         "penalty": 0.0
       },
       "why_viral": [
         "High DM-share utility (बंदी, बंद)",
-        "Shock number/action (हजार, कारवाई)",
-        "Cross-verified by 4 publishers (abpmajha, loksatta, news18marathi, pudhari)",
+        "High-arousal trigger (वाद)",
+        "Cross-verified by 5 publishers (abpmajha, ndtvmarathi, news18marathi, saamtv)",
         "Multi-platform pickup: web + youtube"
       ],
       "risks": [],
-      "unique_publishers": 4,
+      "unique_publishers": 5,
       "publishers": [
         "abpmajha",
-        "loksatta",
+        "ndtvmarathi",
         "news18marathi",
-        "pudhari"
+        "saamtv",
+        "tv9marathi"
       ],
       "platforms": [
         "web",
         "youtube"
       ],
-      "age_hours": 3.1,
+      "age_hours": 0.5,
       "recommended_hook": "whatsapp_rumor_card",
       "recommended_voice": "female",
       "sample_urls": [
         {
-          "publisher": "pudhari",
-          "platform": "web",
-          "url": "https://pudhari.news/maharashtra/pune/pune-police-security-new-year-celebration-30-nakabandi-sk04",
-          "title": "Pune New Year Police Security: थर्टी फर्स्टच्या जल्लोषावर पुणे पोलिसांची नजर; ३० ठिकाणी नाकाबंदी, दोन हजार पोलिसांचा बंद"
-        },
-        {
-          "publisher": "loksatta",
-          "platform": "web",
-          "url": "https://www.loksatta.com/nagpur/nagpur-mahavitaran-crackdown-power-theft-new-year-hotels-dhabas-sap-05-6351584/",
-          "title": "थर्टी फर्स्टच्या रात्री हॉटेल्स, धाब्यांवर महावितरणची नजर; वीजचोरी पकडण्यासाठी ही क्लृप्ती…"
-        },
-        {
-          "publisher": "news18marathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/lHFRCkGLJ38",
-          "title": "Thane News | थर्टी फर्स्टच्या पार्ट्यांवर पोलिसांची करडी नजर"
-        },
-        {
           "publisher": "abpmajha",
+          "platform": "web",
+          "url": "https://marathi.abplive.com/news/politics/sadanand-more-demanded-ban-on-nanasaheb-peshva-and-freedom-war-book-letter-wrote-to-government-1449593",
+          "title": "Sadanand More : 'नानासाहेब पेशवे आणि स्वातंत्रयुद्ध' पुस्तकाबाबत सदानंद मोरेंचे शासनाला पत्र, विक्री आणि पुनर्मुद्रणावर "
+        },
+        {
+          "publisher": "tv9marathi",
+          "platform": "web",
+          "url": "https://www.tv9marathi.com/maharashtra/indrajit-sawant-has-made-major-claim-regarding-the-controversy-over-the-book-1839913.html",
+          "title": "नानासाहेब पेशवे आणि स्वातंत्र्य युद्ध पुस्तकावरून वाद, इंद्रजित सावंत यांचा थेट मोठा दावा.."
+        },
+        {
+          "publisher": "ndtvmarathi",
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=9FEA5CWvI5Q",
-          "title": "Pune News : थर्टी फर्स्टच्या पार्ट्यांवर वन विभागाची नजर! सिंहगडावर 5 नंतर प्रवेश बंद"
+          "url": "https://www.youtube.com/watch?v=0x66GZ15aQc",
+          "title": "नानासाहेब पेशवे आणि स्वातंत्र्य युद्ध या पुस्तकाचे मुद्रण आणि वितरण बंद, Sadanand More यांची माहिती"
+        },
+        {
+          "publisher": "saamtv",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/De_8g0ZVZJ4",
+          "title": "‘नानासाहेब पेशवे आणि स्वातंत्र्ययुद्ध’ पुस्तकाच्या विक्रीवर बंदी घाला : Sadanand More यांची मागणी"
         }
       ]
     },
     {
-      "cluster_id": "cl_7668164a501e",
-      "title": "भाजपाच्या दोन महापालिकांना शिंदेंचा दणका; ठाकरेंनी राऊतांची हकालपट्टी करावी, उदयनराजेंची मागणी; वाचा आजच्या ५ घडामोडी…",
-      "region": "महाराष्ट्र",
-      "region_tier": "maharashtra",
-      "category": "protest",
+      "cluster_id": "cl_802e10e5ccaf",
+      "title": "सोलापुरात ३१ डिसेंबरला ७०० पोलिसांचा बंदोबस्त",
+      "region": "कोल्हापूर • महाराष्ट्र",
+      "region_tier": "kolhapur",
+      "category": "crime",
       "status": "READY",
-      "virality_score": 74.5,
+      "virality_score": 75.9,
       "score_breakdown": {
         "momentum_velocity": 26.5,
-        "convergence_freshness": 19.5,
+        "convergence_freshness": 19.9,
+        "hyperlocal_proximity": 15.0,
+        "shareability_arousal": 4.5,
+        "visual_production_fit": 10.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High DM-share utility (बंदी)",
+        "Cross-verified by 5 publishers (maharashtratimes, news18marathi, pudhari, sakal)",
+        "Multi-platform pickup: web + youtube",
+        "Hyperlocal Kolhapur audience match"
+      ],
+      "risks": [],
+      "unique_publishers": 5,
+      "publishers": [
+        "maharashtratimes",
+        "news18marathi",
+        "pudhari",
+        "sakal",
+        "tv9marathi"
+      ],
+      "platforms": [
+        "web",
+        "youtube"
+      ],
+      "age_hours": 0.1,
+      "recommended_hook": "cctv_night_rec",
+      "recommended_voice": "male",
+      "sample_urls": [
+        {
+          "publisher": "sakal",
+          "platform": "web",
+          "url": "https://www.esakal.com/pune/new-year-security-solapur-2023",
+          "title": "सोलापुरात ३१ डिसेंबरला ७०० पोलिसांचा बंदोबस्त"
+        },
+        {
+          "publisher": "tv9marathi",
+          "platform": "web",
+          "url": "https://www.tv9marathi.com/videos/sanjay-raut-mumbai-residence-security-tightened-amid-bjp-protest-calls-over-remarks-1839090.html",
+          "title": "Sanjay Raut : संजय राऊतांच्या भांडुप येथील निवासस्थानी पोलिसांचा कडेकोट बंदोबस्त; भाजप कार्यकर्त्यांच्या आंदोलनाच्या पार"
+        },
+        {
+          "publisher": "maharashtratimes",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLWp2VF95XzV2dU5fV2VxeVA0Zll6N1k2b2tScXd1REFPekxId3JtX0VqMHdmV3p2b0MwMVRBQms3QjFzcGZOUkcxbV9CMjJyazVfbmxHLWxaY1NZZ1FMeGFuSFFEZVRiaE5SQ2pZVEQ3aDdaR1lOZkctOXNwYWdWbGdzZ1pGWld1V0R0Y3ZYelpDWno5WVhmX25YUUZidkFqTFpoT0QxdXduTGJGeU5YazduanMwQUJVV0VJYkVfaGg5MFd4d1pMOHRaQ2Z0S2FvMTVzeTY2T3fSAd4BQVVfeXFMTTF2Q1otWDhvU0JLSERKczZtWVN4V0JnNUo4MTNJZWNLS3UxY1ZkUEVmeEtGNEZYa1k3V3dwQUJ0aWc5NlIzQ3NDRjQ3bWIyQUU0VzYwdFp5RFY1WkVwcXBiSmV4VW9xak8zeXdGeUhYVnlLdktVOEZlVEtjYWx2akhQVzN4eWRrbUNrUjJkN3NCdW40LXNPb2taTWVpY1RTT0xfeVVPU1BWSVZJTnYtZHBMYzloeVBORWVJeDVYT1NOcU5hbUVYVXd5dzJNSjFVRDdQNU00RFRtSUlhQ1V3?oc=5",
+          "title": "Kolhapur News: 'थर्टी फस्ट' डिसेंबरच्या पार्श्वभूमीवर कोल्हापूर पोलीस सज्ज: जिल्ह्यात 62 ठिकाणी कडक नाकाबंदी, 30 नवीन 'ब"
+        },
+        {
+          "publisher": "pudhari",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=a_HfuA55H5A",
+          "title": "Girgaon चौपाटीवर ठिकठिकाणी बॅरिकेडिंग, 31 डिसेंबरच्या पार्श्वभूमीवर पोलिसांचा बंदोबस्त"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_21cfc233bb7a",
+      "title": "Video | आताची मोठी बातमी, Bank Of Maharashtraला बॉम्बने उडवून देण्याची धमकी",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "scam",
+      "status": "READY",
+      "virality_score": 73.4,
+      "score_breakdown": {
+        "momentum_velocity": 30.0,
+        "convergence_freshness": 18.9,
         "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 12.0,
+        "shareability_arousal": 8.0,
         "visual_production_fit": 8.0,
         "penalty": 0.0
       },
       "why_viral": [
-        "High DM-share utility (इशारा)",
-        "Shock number/action (दणका)",
-        "High-arousal trigger (संताप, इशारा)",
-        "Cross-verified by 7 publishers (lokmat, loksatta, ndtvmarathi, news18marathi)"
+        "High DM-share utility (सायबर)",
+        "Shock number/action (अटक)",
+        "Cross-verified by 6 publishers (abpmajha, lokmat, ndtvmarathi, news18marathi)",
+        "Multi-platform pickup: web + youtube"
       ],
       "risks": [],
-      "unique_publishers": 7,
+      "unique_publishers": 6,
       "publishers": [
+        "abpmajha",
         "lokmat",
-        "loksatta",
         "ndtvmarathi",
         "news18marathi",
         "pudhari"
@@ -264,33 +330,33 @@
         "web",
         "youtube"
       ],
-      "age_hours": 25.4,
-      "recommended_hook": "raw_quote_freeze",
+      "age_hours": 4.1,
+      "recommended_hook": "doc_keyline",
       "recommended_voice": "male",
       "sample_urls": [
         {
-          "publisher": "pudhari",
+          "publisher": "ndtvmarathi",
           "platform": "web",
-          "url": "https://pudhari.news/maharashtra/mumbai/udayanraje-bhosale-slams-sanjay-raut-uddhav-thackeray-over-remarks-on-chhatrapati-sambhaji-maharaj-rs98",
-          "title": "Udayanraje Bhosale: 'संज्या कुत्र्या... समोर आला तर थेट...' उदयनराजे भोसले संजय राऊतांवर संतापले; उद्धव ठाकरेंना दिला थे"
-        },
-        {
-          "publisher": "loksatta",
-          "platform": "web",
-          "url": "https://www.loksatta.com/maharashtra/udayanraje-bhosale-sanjay-raut-expulsion-legal-action-sambhaji-maharaj-row-gkt-96-6352987/",
-          "title": "“संजय राऊतांना पक्षातून बेदखल करा, अन्यथा उद्धव ठाकरेच…”; खासदार उदयनराजे भोसले आक्रमक"
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQXzNLem1QZ0RLVk9RVTMyM1kzX004eFVHVXNZZkZkODV2Z1RXRnJCbllfb1FXcVVHeGRaTFRaWFVKbkNKR3NZMHZHb0NCQnp6MlZzbnlZVlE4WlpNV2hXWFNQMFdmbFpoUmRlTjJkVUFWV1lsMFVDUlpiNGptOEZIT0puWC1FNDZBLWIxTjcyaXFSQXBKVDN6RWIwSk5pR3R6Y0JIUGE0VndVYkF0bkFyOHplb085OVk?oc=5",
+          "title": "Video | आताची मोठी बातमी, Bank Of Maharashtraला बॉम्बने उडवून देण्याची धमकी - NDTV Marathi"
         },
         {
           "publisher": "lokmat",
           "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMW1mNElpVlZCUzJtSnotQWMxSDRabExqZW1KWlFFZ2FFUzZjUXlOMFJ6NFEwNW84eFNjU0ZNZ0dDMVhNNUNIVHJhN0s5ZkQ5aGRZdXEzRlFZQmlRYlZ5NEh1Wng4RDVUX0RLZzNjX3l6MF9OemlBakdRakI2d0hSWm9aR0o2Q0FzS1hIVW9ueU5QTm9GZVUxT19nUVFwN21mSVdiUXdHcU1HaU00T2xsNDBudV9hVzIwSmxXeVpTR3BsOFZp0gHKAUFVX3lxTE1CRTBEb1lnc01YaFJick1URFRfY2JxUDRqOGpnYlhITVJVeGZhemR1RVpjaUloVU91MTZFeDhIUmdkbVBQVGZLdkJMdEFFWm1JUE5jQjRXb2hULWg3bXBPaVEtYUZFdE83UG1ueDd1bkFFdHM1WnZ6TkYtUW9UTnBTU0xJcGI2QXRpM19ZQVNEX21xOWo5ekFFVFdWeDdxWDRuVFZHLWZ3bG5Wc0Z4eXhzaGlVWEZYQkExdVFTbVVUYmtPblh1RWV5UFE?oc=5",
-          "title": "LIVE: Udayanraje Bhosale यांची उद्धव ठाकरेंकडे मोठी मागणी, संजय राऊतांवर कारवाई करण्याचा सल्ला - Lokmat.com"
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Pc09rRG9iMWprQTl3eUNNa2tnVTB5ZWZ2U01DcXd5bms0NjBKRjM2SHZmV24tYUE4WnZZVnN4c25pcU40a0tYM2lLZGVrMFNjRGNvSTBPRVRkdEZJbWh6X0tETQ?oc=5",
+          "title": "Hello Maharashtra Videos in Marathi | Watch Latest Hello Maharashtra Videos | Lokmat TV - Lokmat.com"
         },
         {
-          "publisher": "ndtvmarathi",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPYVRHV0Zlbm5ZWFZnMzJOTFpTSF9fLXNMaER5OGlLUE1oVE82RUNSWjdHUVpIZGt0emxJaGZzVVYtOHBqTGJlMGlIMmJBbl8zMlB4VXNJdXJ0OElkbDdkQTBXSzRRRUZCcFlzanMxMDBwYjZIMHFEMktnOVZid2ZzNzl0TTh3X0l5ZkxRSzgyZUR3YzZmT3c2YkZmQnBfdElERGtxZ01ybWRnN053SHdPWUU1cXpTclVCUzNsaWJLNDZiSFFxNjhiMlc5c04?oc=5",
-          "title": "Video | Udayanraje Bhosale | संजय राऊतांची लायकी काय? ठाकरेंनी राऊतांना पक्षातून काढावं - उदयनराजे भोसले - NDTV Marathi"
+          "publisher": "abpmajha",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=0vGyvRgyEkk",
+          "title": "Pune Bank Of Maharashtra"
+        },
+        {
+          "publisher": "saamtv",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/kmcSKRpVY8c",
+          "title": "BOMवर आधी सायबर हल्ला आता बॉम्बनं उडवण्याचा मेल! | Pune | Bank Of Maharashtra Bomb Threat Email"
         }
       ]
     },
@@ -327,7 +393,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 8.7,
+      "age_hours": 9.4,
       "recommended_hook": "whatsapp_rumor_card",
       "recommended_voice": "female",
       "sample_urls": [
@@ -358,128 +424,200 @@
       ]
     },
     {
-      "cluster_id": "cl_7f83d38840da",
-      "title": "मनसेचे पुणे शहराध्यक्ष साईनाथ बाबर यांना अटक, पोलिसांनी घरातून उचललं,",
+      "cluster_id": "cl_94188ae9da45",
+      "title": "मी Mohit Kamboj यांचं कधी तोंडही पाहिलं नाही.. Ambadas Danve यांनी आरोप कसे फेटाळले?",
       "region": "महाराष्ट्र",
       "region_tier": "maharashtra",
-      "category": "crime",
+      "category": "policy",
       "status": "READY",
-      "virality_score": 70.4,
+      "virality_score": 69.3,
       "score_breakdown": {
-        "momentum_velocity": 26.3,
-        "convergence_freshness": 19.1,
+        "momentum_velocity": 22.0,
+        "convergence_freshness": 19.8,
         "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 8.5,
-        "visual_production_fit": 8.0,
+        "shareability_arousal": 12.0,
+        "visual_production_fit": 7.0,
         "penalty": 0.0
       },
       "why_viral": [
-        "Shock number/action (अटक)",
-        "High-arousal trigger (आंदोलन)",
-        "Cross-verified by 4 publishers (abpmajha, ndtvmarathi, news18marathi, tv9marathi)",
-        "Multi-platform pickup: web + youtube"
+        "High DM-share utility (मदत)",
+        "Shock number/action (फेटाळले)",
+        "High-arousal trigger (आरोप, खळबळ)",
+        "Cross-verified by 4 publishers (lokmat, ndtvmarathi, news18marathi, zee24taas)"
       ],
       "risks": [],
       "unique_publishers": 4,
       "publishers": [
+        "lokmat",
+        "ndtvmarathi",
+        "news18marathi",
+        "zee24taas"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "age_hours": 0.3,
+      "recommended_hook": "doc_keyline",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "lokmat",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=rQhXKYugmOw",
+          "title": "मी Mohit Kamboj यांचं कधी तोंडही पाहिलं नाही.. Ambadas Danve यांनी आरोप कसे फेटाळले?"
+        },
+        {
+          "publisher": "ndtvmarathi",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/pSemFhPkhA4",
+          "title": "Ambadas Danve Vs Mohit Kamboj | मोहित कंबोज यांचा आरोप, दानवेंचे हसत हसत उत्तर #ndtvmarathi"
+        },
+        {
+          "publisher": "news18marathi",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/F4kgO5x-4WA",
+          "title": "Mohit Kamboj on Ambadas Danve News | 2024 मध्ये विधानसभा निवडणूकीसाठी आर्थिक मदत मागितली"
+        },
+        {
+          "publisher": "zee24taas",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/qPoBjL2hh5Y",
+          "title": "Mohit Kamboj On Ambadas Danve | 'आर्थिक मदत मागितली होती की नाही?' अंबादास दानवेंना सवाल"
+        }
+      ]
+    }
+  ],
+  "ready_stories": [
+    {
+      "cluster_id": "cl_ecf8b003afeb",
+      "title": "नानासाहेब पेशवे आणि स्वातंत्र्य युद्ध पुस्तकावरून वाद, इंद्रजित सावंत यांचा थेट मोठा दावा..",
+      "region": "कोल्हापूर • महाराष्ट्र",
+      "region_tier": "kolhapur",
+      "category": "alert",
+      "status": "READY",
+      "virality_score": 80.4,
+      "score_breakdown": {
+        "momentum_velocity": 26.5,
+        "convergence_freshness": 19.9,
+        "hyperlocal_proximity": 15.0,
+        "shareability_arousal": 11.0,
+        "visual_production_fit": 8.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High DM-share utility (बंदी, बंद)",
+        "High-arousal trigger (वाद)",
+        "Cross-verified by 5 publishers (abpmajha, ndtvmarathi, news18marathi, saamtv)",
+        "Multi-platform pickup: web + youtube"
+      ],
+      "risks": [],
+      "unique_publishers": 5,
+      "publishers": [
         "abpmajha",
         "ndtvmarathi",
         "news18marathi",
+        "saamtv",
         "tv9marathi"
       ],
       "platforms": [
         "web",
         "youtube"
       ],
-      "age_hours": 24.1,
-      "recommended_hook": "cctv_night_rec",
-      "recommended_voice": "male",
+      "age_hours": 0.5,
+      "recommended_hook": "whatsapp_rumor_card",
+      "recommended_voice": "female",
       "sample_urls": [
         {
           "publisher": "abpmajha",
           "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOV29IcWFlM2U3YlFoTDVJUm5qOE5KSFR2dUlxMHhWb1JvWVhYWDJUdFl4UWRpNy1ZdnBpVnV1NUMzYmVGS2RHell6cXJTQnpLYmF0ZkR0RjFlX2R0a216LTN2VlRqOEJHNjZFVUc0M0FNeklaX05IV181MDh5Z080NXRoUGpFR0JEWXBLLTA2eWpJWlZMZi01cVliaHhrdHVCOEFwY3JSaHZhdVJPWW5OQmh3azV3R0Zsal9vaXBfd3RKb3hBOXdqc1dsTlpEU2RtR05QWENLcm9TYVBkZEhLcU45WWJxWXY5Q1lkbXFEWkxwb01NZXRVZjVFUnhmVjU2NFdJWGQ3OVFKcGJ3RU9UOXVLTGxPZHNFR3ExTWFKdWQ0V19udEdBTlFjT0jSAbICQVVfeXFMT1JQQmNiU2FZdzlyZW5BY0wtcUVqUFdpV0NNWHo3Y2NSb3NuM2pCQjgzY0Y1bWt1MktSN0U3dElWdHV1TlZCSm5pU1I3ZVcxckZyc3pHUE9LMTNIbl94VnlHaFY1Mi03UUNVQndXUkJTbWVUUEpMbTFRcnREQmV6WEt0TWxNQXBaT1prbFN2ZjNfYlAwNFZkMGFmMW9iRXZxME45OTc2NDdLbFhCNnJieDl1SDdHWUxqRTFleW82MGthczJQOVdadkx3ODA1OVFYTFFpLTZQaXBpU1ItMVFXNmZPUDU1bjVvTmdfV21PWjFxcWxYLVprQUVOeDZaOTZWV1BSeG5WWUxTbkFFRG44bEhIUmctbDRsX1dTeHlQQzBjOTBsT2c4NHNTQWhfbEFaN3FR?oc=5",
-          "title": "Pune Crime MNS Sainath Babar: मनसेचे पुणे शहराध्यक्ष साईनाथ बाबर यांना अटक, पोलिसांनी घरातून उचललं, - ABP Majha"
+          "url": "https://marathi.abplive.com/news/politics/sadanand-more-demanded-ban-on-nanasaheb-peshva-and-freedom-war-book-letter-wrote-to-government-1449593",
+          "title": "Sadanand More : 'नानासाहेब पेशवे आणि स्वातंत्रयुद्ध' पुस्तकाबाबत सदानंद मोरेंचे शासनाला पत्र, विक्री आणि पुनर्मुद्रणावर "
         },
         {
           "publisher": "tv9marathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=FV8ZtPBqBQY",
-          "title": "Pune | मनसेच्या साईनाथ बाबर यांना 3 जानेवारीपर्यत पोलीस कोठडी"
+          "platform": "web",
+          "url": "https://www.tv9marathi.com/maharashtra/indrajit-sawant-has-made-major-claim-regarding-the-controversy-over-the-book-1839913.html",
+          "title": "नानासाहेब पेशवे आणि स्वातंत्र्य युद्ध पुस्तकावरून वाद, इंद्रजित सावंत यांचा थेट मोठा दावा.."
         },
         {
           "publisher": "ndtvmarathi",
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=YIRjmIjHZ5Y",
-          "title": "हवेली तहसीलदार आंदोलन प्रकरण, मनसेच्या साईनाथ बाबर यांना 5 दिवसांची पोलीस कोठडी | Sainath Babar"
+          "url": "https://www.youtube.com/watch?v=0x66GZ15aQc",
+          "title": "नानासाहेब पेशवे आणि स्वातंत्र्य युद्ध या पुस्तकाचे मुद्रण आणि वितरण बंद, Sadanand More यांची माहिती"
         },
         {
-          "publisher": "news18marathi",
+          "publisher": "saamtv",
           "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/SQJqWHjcZ9Y",
-          "title": "Sainath Babar Arrest | मनसे शहराध्यक्ष साईनाथ बाबर यांना जानेवारीपर्यंत पोलीस कोठडी!"
+          "url": "https://www.youtube.com/shorts/De_8g0ZVZJ4",
+          "title": "‘नानासाहेब पेशवे आणि स्वातंत्र्ययुद्ध’ पुस्तकाच्या विक्रीवर बंदी घाला : Sadanand More यांची मागणी"
         }
       ]
     },
     {
-      "cluster_id": "cl_139b862ee639",
-      "title": "कोणाचाही मुलाहिजा ठेवू नका! पंचगंगा प्रदूषित करणाऱ्यांवर थेट गुन्हे दाखल करा; पालकमंत्री प्रकाश आबिटकरांचे कठोर आदेश",
+      "cluster_id": "cl_802e10e5ccaf",
+      "title": "सोलापुरात ३१ डिसेंबरला ७०० पोलिसांचा बंदोबस्त",
       "region": "कोल्हापूर • महाराष्ट्र",
       "region_tier": "kolhapur",
-      "category": "court",
+      "category": "crime",
       "status": "READY",
-      "virality_score": 68.9,
+      "virality_score": 75.9,
       "score_breakdown": {
-        "momentum_velocity": 22.4,
-        "convergence_freshness": 16.0,
+        "momentum_velocity": 26.5,
+        "convergence_freshness": 19.9,
         "hyperlocal_proximity": 15.0,
-        "shareability_arousal": 5.5,
+        "shareability_arousal": 4.5,
         "visual_production_fit": 10.0,
         "penalty": 0.0
       },
       "why_viral": [
-        "Shock number/action (कारवाई)",
-        "High-arousal trigger (प्रदूषण)",
-        "Cross-verified by 3 publishers (abpmajha, pudhari, sakal)",
-        "Multi-platform pickup: web + youtube"
+        "High DM-share utility (बंदी)",
+        "Cross-verified by 5 publishers (maharashtratimes, news18marathi, pudhari, sakal)",
+        "Multi-platform pickup: web + youtube",
+        "Hyperlocal Kolhapur audience match"
       ],
       "risks": [],
-      "unique_publishers": 3,
+      "unique_publishers": 5,
       "publishers": [
-        "abpmajha",
+        "maharashtratimes",
+        "news18marathi",
         "pudhari",
-        "sakal"
+        "sakal",
+        "tv9marathi"
       ],
       "platforms": [
         "web",
         "youtube"
       ],
-      "age_hours": 33.5,
-      "recommended_hook": "doc_keyline",
+      "age_hours": 0.1,
+      "recommended_hook": "cctv_night_rec",
       "recommended_voice": "male",
       "sample_urls": [
         {
           "publisher": "sakal",
           "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNcDVuMDE5SDY2X3h1dHJBX3JqVV9CbEllekpVeVlBZEVBN2w5T2U2TGtLa3BZSExfX2J4d2VYT08zMkxrbzY0cGEtaVdCYXZWaXp4cFRaVzIzdi03bXJpLWVQZ0xZbVdZMnNLY05RX2VFLWIyNlVnTERMaUJVOWtIZHlxU0hSRDFQZnFqUzVIU0xnTEV3QS10Qi1zVnBTQXNNZ0p2VmR0R3pDaXIxUm96bE00aG5Cbmd3b0JRTm0zYVplbF96c0JxYUk5aURfdVE3Y0dGejdReHU3R2t6eHpqUXlxNlpvWTB2MVh1d0gxNTVETmZsLWNFZWRsbDFGdUlhODlhbQ?oc=5",
-          "title": "Panchganga River Pollution : कोणाचाही मुलाहिजा ठेवू नका! पंचगंगा प्रदूषित करणाऱ्यांवर थेट गुन्हे दाखल करा; पालकमंत्री प्"
+          "url": "https://www.esakal.com/pune/new-year-security-solapur-2023",
+          "title": "सोलापुरात ३१ डिसेंबरला ७०० पोलिसांचा बंदोबस्त"
+        },
+        {
+          "publisher": "tv9marathi",
+          "platform": "web",
+          "url": "https://www.tv9marathi.com/videos/sanjay-raut-mumbai-residence-security-tightened-amid-bjp-protest-calls-over-remarks-1839090.html",
+          "title": "Sanjay Raut : संजय राऊतांच्या भांडुप येथील निवासस्थानी पोलिसांचा कडेकोट बंदोबस्त; भाजप कार्यकर्त्यांच्या आंदोलनाच्या पार"
+        },
+        {
+          "publisher": "maharashtratimes",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLWp2VF95XzV2dU5fV2VxeVA0Zll6N1k2b2tScXd1REFPekxId3JtX0VqMHdmV3p2b0MwMVRBQms3QjFzcGZOUkcxbV9CMjJyazVfbmxHLWxaY1NZZ1FMeGFuSFFEZVRiaE5SQ2pZVEQ3aDdaR1lOZkctOXNwYWdWbGdzZ1pGWld1V0R0Y3ZYelpDWno5WVhmX25YUUZidkFqTFpoT0QxdXduTGJGeU5YazduanMwQUJVV0VJYkVfaGg5MFd4d1pMOHRaQ2Z0S2FvMTVzeTY2T3fSAd4BQVVfeXFMTTF2Q1otWDhvU0JLSERKczZtWVN4V0JnNUo4MTNJZWNLS3UxY1ZkUEVmeEtGNEZYa1k3V3dwQUJ0aWc5NlIzQ3NDRjQ3bWIyQUU0VzYwdFp5RFY1WkVwcXBiSmV4VW9xak8zeXdGeUhYVnlLdktVOEZlVEtjYWx2akhQVzN4eWRrbUNrUjJkN3NCdW40LXNPb2taTWVpY1RTT0xfeVVPU1BWSVZJTnYtZHBMYzloeVBORWVJeDVYT1NOcU5hbUVYVXd5dzJNSjFVRDdQNU00RFRtSUlhQ1V3?oc=5",
+          "title": "Kolhapur News: 'थर्टी फस्ट' डिसेंबरच्या पार्श्वभूमीवर कोल्हापूर पोलीस सज्ज: जिल्ह्यात 62 ठिकाणी कडक नाकाबंदी, 30 नवीन 'ब"
         },
         {
           "publisher": "pudhari",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNLThLNm1tS2NNQV9SNnFzR0NjZzlhbWtackJHd3oyN3RDVUtHY1Z6Y2NxcWx4bk1UZm0yZFVuTDQxRDI2Yml0ZDNYZzhIa2d5YXFMMHFTUjYyZEhxZV9wRmpScXZuLW1KY3dCZy11RHBFOUlYQVk4cDBYTG5GWjFmX2l0eDlZN2ZhMDR1ak83WDI2Z1NsbHFsdFJPbVVQS1JWMk5fZWNRaFFxMjRCeG5DeG02Q2J2NndHY1RpMFdWZHJDVWNaOUVnVi03d0NLMUdWSEQ1NF9JRkswek95Rmc?oc=5",
-          "title": "Prakash Abitkar | कोणाचाही मुलाहिजा नको; पंचगंगा प्रदूषित करणाऱ्यांवर गुन्हे दाखल करा - Pudhari News"
-        },
-        {
-          "publisher": "abpmajha",
           "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/2QsOmXIeM3Q",
-          "title": "Prakash Abitkar on Panchganga River : पंचगंगा नदी प्रदूषित करणाऱ्यांवर कारवाई करा"
+          "url": "https://www.youtube.com/watch?v=a_HfuA55H5A",
+          "title": "Girgaon चौपाटीवर ठिकठिकाणी बॅरिकेडिंग, 31 डिसेंबरच्या पार्श्वभूमीवर पोलिसांचा बंदोबस्त"
         }
       ]
-    }
-  ],
-  "ready_stories": [
+    },
     {
       "cluster_id": "cl_c65f132551ac",
       "title": "थर्टी फर्स्टच्या जल्लोषावर पुणे पोलिसांची नजर; ३० ठिकाणी नाकाबंदी, दोन हजार पोलिसांचा बंदोबस्त!",
@@ -514,7 +652,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 3.1,
+      "age_hours": 3.7,
       "recommended_hook": "whatsapp_rumor_card",
       "recommended_voice": "female",
       "sample_urls": [
@@ -579,7 +717,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 25.4,
+      "age_hours": 26.1,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "male",
       "sample_urls": [
@@ -644,7 +782,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 2.3,
+      "age_hours": 2.9,
       "recommended_hook": "tweet_quote_frame",
       "recommended_voice": "male",
       "sample_urls": [
@@ -709,7 +847,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 3.4,
+      "age_hours": 4.1,
       "recommended_hook": "doc_keyline",
       "recommended_voice": "male",
       "sample_urls": [
@@ -772,7 +910,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 8.7,
+      "age_hours": 9.4,
       "recommended_hook": "whatsapp_rumor_card",
       "recommended_voice": "female",
       "sample_urls": [
@@ -837,7 +975,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 4.0,
+      "age_hours": 4.6,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -864,71 +1002,6 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=xFhvC57vpN8",
           "title": "Nanasaheb Peshwa Book Controversy | नानासाहेब पेशवे आणि स्वातंत्र्ययुद्ध या पुस्तकावरुन वाद"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_4129e48b5bd5",
-      "title": "संभाजी महाराजांवरील आक्षेपार्ह उल्लेख, नानासाहेब पेशवे पुस्तकावरून महाराष्ट्रात नवा वाद",
-      "region": "महाराष्ट्र",
-      "region_tier": "maharashtra",
-      "category": "protest",
-      "status": "READY",
-      "virality_score": 72.2,
-      "score_breakdown": {
-        "momentum_velocity": 29.0,
-        "convergence_freshness": 18.2,
-        "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 10.5,
-        "visual_production_fit": 6.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High DM-share utility (इशारा)",
-        "High-arousal trigger (संताप, आक्रमक, वाद)",
-        "Cross-verified by 5 publishers (abpmajha, ndtvmarathi, news18marathi, pudhari)",
-        "Multi-platform pickup: web + youtube"
-      ],
-      "risks": [],
-      "unique_publishers": 5,
-      "publishers": [
-        "abpmajha",
-        "ndtvmarathi",
-        "news18marathi",
-        "pudhari",
-        "tv9marathi"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 2.3,
-      "recommended_hook": "tweet_quote_frame",
-      "recommended_voice": "male",
-      "sample_urls": [
-        {
-          "publisher": "tv9marathi",
-          "platform": "web",
-          "url": "https://www.tv9marathi.com/videos/nana-saheb-peshwa-book-controversy-over-remarks-on-sambhaji-maharaj-1840141.html",
-          "title": "संभाजी महाराजांवरील आक्षेपार्ह उल्लेख, नानासाहेब पेशवे पुस्तकावरून महाराष्ट्रात नवा वाद"
-        },
-        {
-          "publisher": "pudhari",
-          "platform": "web",
-          "url": "https://pudhari.news/maharashtra/vidarbha/vashim/sanjay-raut-controversial-statement-chhatrapati-sambhaji-maharaj-statewide-protests-as80",
-          "title": "Sanjay Raut Controversy | छत्रपती संभाजी महाराज यांच्याबद्दल आक्षेपार्ह विधान; संजय राऊत यांचा निषेध"
-        },
-        {
-          "publisher": "news18marathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/kzWj0oMD2CA",
-          "title": "Sanjay Raut News | संभाजी महाराजांबद्दल आक्षेपार्ह लिखाण; सरकारी पुस्तकावरून संजय राऊत आक्रमक"
-        },
-        {
-          "publisher": "abpmajha",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/dLldhSCBfxc",
-          "title": "Sanjay Raut Delhi : 2023 ला सरकारच्या पुस्तकात संभाजीराजांची बदनामी- संजय राऊत"
         }
       ]
     },
@@ -967,7 +1040,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 5.5,
+      "age_hours": 6.2,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -1002,50 +1075,50 @@
       "title": "कोल्हापुरात नववर्ष स्वागतासाठी यंत्रणा सज्ज; १६०० हुन अधिक पोलिसांचा बंदोबस्त",
       "region": "कोल्हापूर • महाराष्ट्र",
       "region_tier": "kolhapur",
-      "category": "crime",
+      "category": "civic",
       "status": "READY",
-      "virality_score": 70.7,
+      "virality_score": 71.1,
       "score_breakdown": {
-        "momentum_velocity": 26.0,
-        "convergence_freshness": 19.7,
+        "momentum_velocity": 26.5,
+        "convergence_freshness": 19.6,
         "hyperlocal_proximity": 15.0,
         "shareability_arousal": 0.0,
         "visual_production_fit": 10.0,
         "penalty": 0.0
       },
       "why_viral": [
-        "Cross-verified by 6 publishers (lokmat, loksatta, news18marathi, pudhari)",
+        "Cross-verified by 5 publishers (loksatta, news18marathi, pudhari, sakal)",
         "Multi-platform pickup: web + youtube",
         "Hyperlocal Kolhapur audience match"
       ],
       "risks": [],
-      "unique_publishers": 6,
+      "unique_publishers": 5,
       "publishers": [
-        "lokmat",
         "loksatta",
         "news18marathi",
         "pudhari",
-        "sakal"
+        "sakal",
+        "tv9marathi"
       ],
       "platforms": [
         "web",
         "youtube"
       ],
-      "age_hours": 2.1,
-      "recommended_hook": "cctv_night_rec",
-      "recommended_voice": "male",
+      "age_hours": 0.5,
+      "recommended_hook": "word_lock_stack",
+      "recommended_voice": "female",
       "sample_urls": [
         {
           "publisher": "sakal",
           "platform": "web",
-          "url": "https://www.esakal.com/pune/new-year-security-solapur-2023",
-          "title": "सोलापुरात ३१ डिसेंबरला ७०० पोलिसांचा बंदोबस्त"
+          "url": "https://www.esakal.com/pune/lonavala-new-year-celebrations",
+          "title": "नववर्षाच्या स्वागतासाठी लोणावळा सज्ज"
         },
         {
           "publisher": "loksatta",
           "platform": "web",
-          "url": "https://www.loksatta.com/vasaivirar/vasai-virar-mira-bhayandar-new-year-police-bandobast-nakabandi-ssb-93-6354025/",
-          "title": "वसई : ३१ डिसेंबर व नववर्षासाठी पोलीस प्रशासन सज्ज; दीड हजारांहून अधिक पोलिसांचा बंदोबस्त"
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZ1VsOXhycUpFZEhhZ2lFdW1KQi1la3VfSG9FNGkwT1FLS3J0V3dtMzMwY1VXSFVzYm01MlQzZ0dpeVdWQkdGWEFrS0hSbXdZYklkeGNXZE5TM1FoaGRJZ184SlhlLVYwWFhSNEt1M2lldFNOeFRaem5fWUdmeVRueklXN0UxejduNGxSU3J2WEMwZE1jdVpaOGctUk9RclRUeTVZOXJIZTM3anMtZWdoTDNFcnNpb0R6WXhhc2YyT1TSAccBQVVfeXFMUGtySDBIMEYzS1czQ1Zic3dzejJvN1VqeWt1U2NSY3BYZkVaRXI1MGpEUDNtOGVsU1VyV3dqMHVWeXFEXzVnRUtGMk5IeVYwbnktMi1pd3FuQlpmOUxEUVdLMWQzbGVmNFB6NmQxYkdNcEY0Q0Q5SmVIU2NGX0p4eDI4ZTd2NFdrN0hxeVZVeTZkN2VWaTZxeFFHNG5TU3lCZTB4YjlFQ3JmNkcyUGlYaU41UXhkdkxrSGtzb2FweTZ2YkY4OVVybw?oc=5",
+          "title": "कोल्हापुरात नववर्ष स्वागतासाठी यंत्रणा सज्ज; १६०० हुन अधिक पोलिसांचा बंदोबस्त - Loksatta"
         },
         {
           "publisher": "pudhari",
@@ -1054,10 +1127,10 @@
           "title": "Raigad New Year Security: नववर्षाच्या स्वागतासाठी रायगडमध्ये पोलिसांचा कडक बंदोबस्त; हॉटेल, रिसॉर्टवर नजर - Pudhari News"
         },
         {
-          "publisher": "lokmat",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZjZkWkJPZjRCLVlkay1nYkNtcm1pLTZnT1Y0WjZJOXVIUzhoZjRiaE1NVmRQZmZoRHZfSjZiTURqbVRITXhENS0xa2h4ZmtMcWZaOFBnMVBLWnd4LVowVEtsdFEycGc1c01GdE93a1JqbEpzcFcxNVBsM1F6dmdGamdBU0k4MmsxMDhYMUd2ZF9BRFBuZS1jbXJBbDRjeVRJaXRpSVlhWEw5c3pkeENVQVVFRFo1TzU4UmdQRFJnMmZfVjNmS01UNUZnRG9VOW92ajg2a0pjONIB3AFBVV95cUxOcHZsSElOZGFWSFV6WktzYmx2VjR5cFVqdVJ5VXNuR1NPRGVnTTFzSS1kVHVwMnRQaXVQdHN6QkpEZXJMSnlzVDU5REZ4TzNZT2RFVVJmZDczc2NTc1duLVRvVERjaFQ2dDl6NGpjSWpfYTR5Rm40a0tKOGZDdEwtRGYxWmloOEc1S3JqUUFCa19BSy1JTWsxNVRhVG9CN0sxNEV0LUUwOHV6OTdvdmg0ZnBBcWR0b19aVHAxdktYR3VQQVFCV0JlSTRnSUthSkdBMjFnMEx0NGxZSWpH?oc=5",
-          "title": "अनेकांचा यंदाचा थर्टी फस्ट उद्याच, तरुणाई सज्ज; कोल्हापुरात पोलिसांचा चोख बंदोबस्त - Lokmat.com"
+          "publisher": "news18marathi",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=XYr04x9kCpM",
+          "title": "Lonavala News | नववर्षाच्या स्वागतासाठी लोणावळ्यात पोलिसांचा कडेकोट बंदोबस्त! | N18V"
         }
       ]
     },
@@ -1095,7 +1168,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 24.1,
+      "age_hours": 24.8,
       "recommended_hook": "cctv_night_rec",
       "recommended_voice": "male",
       "sample_urls": [
@@ -1122,69 +1195,6 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/shorts/SQJqWHjcZ9Y",
           "title": "Sainath Babar Arrest | मनसे शहराध्यक्ष साईनाथ बाबर यांना जानेवारीपर्यंत पोलीस कोठडी!"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_61f6ab03a34d",
-      "title": "Ratnagiri News| कुंभार्ली घाटातून अवजड वाहतूक पुढील तीन महिने राहणार बंद",
-      "region": "पश्चिम महाराष्ट्र",
-      "region_tier": "western_mh",
-      "category": "alert",
-      "status": "READY",
-      "virality_score": 70.0,
-      "score_breakdown": {
-        "momentum_velocity": 26.0,
-        "convergence_freshness": 19.5,
-        "hyperlocal_proximity": 12.0,
-        "shareability_arousal": 4.5,
-        "visual_production_fit": 8.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High DM-share utility (बंद)",
-        "Cross-verified by 4 publishers (abpmajha, ndtvmarathi, news18marathi, pudhari)",
-        "Multi-platform pickup: web + youtube"
-      ],
-      "risks": [],
-      "unique_publishers": 4,
-      "publishers": [
-        "abpmajha",
-        "ndtvmarathi",
-        "news18marathi",
-        "pudhari"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 0.6,
-      "recommended_hook": "whatsapp_rumor_card",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "pudhari",
-          "platform": "web",
-          "url": "https://pudhari.news/maharashtra/kokan/ratnagiri/kumbharli-ghat-heavy-vehicle-traffic-closed-for-three-months-dc95",
-          "title": "Ratnagiri News| कुंभार्ली घाटातून अवजड वाहतूक पुढील तीन महिने राहणार बंद"
-        },
-        {
-          "publisher": "abpmajha",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=XKD0M5DthPo",
-          "title": "Ratnagiri News"
-        },
-        {
-          "publisher": "news18marathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/3BPh1akoNTU",
-          "title": "Khed Ratnagiri News | भोस्ते घाटात भीषण अपघात! पिकअप १०० फूट खोल दरीत कोसळली"
-        },
-        {
-          "publisher": "ndtvmarathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/2GK3uAUAYlI",
-          "title": "Ratnagiri News | रत्नागिरीत ऐन सिजनमध्ये वॉटर् स्पोर्ट्स का बंद करण्यात आले? #ndtvmarathi"
         }
       ]
     },
@@ -1221,7 +1231,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 29.9,
+      "age_hours": 30.5,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "male",
       "sample_urls": [
@@ -1252,10 +1262,10 @@
       "region_tier": "kolhapur",
       "category": "crime",
       "status": "READY",
-      "virality_score": 69.8,
+      "virality_score": 69.7,
       "score_breakdown": {
         "momentum_velocity": 26.5,
-        "convergence_freshness": 18.3,
+        "convergence_freshness": 18.2,
         "hyperlocal_proximity": 15.0,
         "shareability_arousal": 0.0,
         "visual_production_fit": 10.0,
@@ -1279,7 +1289,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 2.1,
+      "age_hours": 2.7,
       "recommended_hook": "cctv_night_rec",
       "recommended_voice": "male",
       "sample_urls": [
@@ -1342,7 +1352,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 5.4,
+      "age_hours": 6.1,
       "recommended_hook": "cctv_night_rec",
       "recommended_voice": "male",
       "sample_urls": [
@@ -1363,6 +1373,133 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/shorts/XNp0ZkQ2egE",
           "title": "GADCHIROLI | चक्क ॲम्बुलन्समधून दारूची तस्करी! 14.81 लाखांचा मुद्देमाल जप्त, दोघांना अटक"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_dea739984731",
+      "title": "सोलापुरात ३१ डिसेंबरला ७०० पोलिसांचा बंदोबस्त",
+      "region": "कोल्हापूर • महाराष्ट्र",
+      "region_tier": "kolhapur",
+      "category": "crime",
+      "status": "READY",
+      "virality_score": 69.3,
+      "score_breakdown": {
+        "momentum_velocity": 19.1,
+        "convergence_freshness": 17.2,
+        "hyperlocal_proximity": 15.0,
+        "shareability_arousal": 8.0,
+        "visual_production_fit": 10.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High DM-share utility (बंदी)",
+        "Shock number/action (हजार)",
+        "Cross-verified by 4 publishers (lokmat, loksatta, sakal, snewskolhapur)",
+        "Multi-platform pickup: web + youtube"
+      ],
+      "risks": [],
+      "unique_publishers": 4,
+      "publishers": [
+        "lokmat",
+        "loksatta",
+        "sakal",
+        "snewskolhapur"
+      ],
+      "platforms": [
+        "web",
+        "youtube"
+      ],
+      "age_hours": 3.8,
+      "recommended_hook": "cctv_night_rec",
+      "recommended_voice": "male",
+      "sample_urls": [
+        {
+          "publisher": "sakal",
+          "platform": "web",
+          "url": "https://www.esakal.com/pune/new-year-security-solapur-2023",
+          "title": "सोलापुरात ३१ डिसेंबरला ७०० पोलिसांचा बंदोबस्त"
+        },
+        {
+          "publisher": "loksatta",
+          "platform": "web",
+          "url": "https://www.loksatta.com/thane/kalyan-dombivli-31-december-police-bandobast-900-personnel-ssb-93-6354257/",
+          "title": "३१ डिसेंबरसाठी कल्याण, डोंबिवलीत ९०० पोलिसांचा बंदोबस्त"
+        },
+        {
+          "publisher": "lokmat",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZjZkWkJPZjRCLVlkay1nYkNtcm1pLTZnT1Y0WjZJOXVIUzhoZjRiaE1NVmRQZmZoRHZfSjZiTURqbVRITXhENS0xa2h4ZmtMcWZaOFBnMVBLWnd4LVowVEtsdFEycGc1c01GdE93a1JqbEpzcFcxNVBsM1F6dmdGamdBU0k4MmsxMDhYMUd2ZF9BRFBuZS1jbXJBbDRjeVRJaXRpSVlhWEw5c3pkeENVQVVFRFo1TzU4UmdQRFJnMmZfVjNmS01UNUZnRG9VOW92ajg2a0pjONIB3AFBVV95cUxOcHZsSElOZGFWSFV6WktzYmx2VjR5cFVqdVJ5VXNuR1NPRGVnTTFzSS1kVHVwMnRQaXVQdHN6QkpEZXJMSnlzVDU5REZ4TzNZT2RFVVJmZDczc2NTc1duLVRvVERjaFQ2dDl6NGpjSWpfYTR5Rm40a0tKOGZDdEwtRGYxWmloOEc1S3JqUUFCa19BSy1JTWsxNVRhVG9CN0sxNEV0LUUwOHV6OTdvdmg0ZnBBcWR0b19aVHAxdktYR3VQQVFCV0JlSTRnSUthSkdBMjFnMEx0NGxZSWpH?oc=5",
+          "title": "अनेकांचा यंदाचा थर्टी फस्ट उद्याच, तरुणाई सज्ज; कोल्हापुरात पोलिसांचा चोख बंदोबस्त - Lokmat.com"
+        },
+        {
+          "publisher": "snewskolhapur",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=mKN0Gua-C_E",
+          "title": "थर्टी फर्स्टला मद्यपी वाहनचालकांवर पोलिसांचा वॉच, ३१ डिसेंबरला कोल्हापुरात कडक नाकाबंदी"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_94188ae9da45",
+      "title": "मी Mohit Kamboj यांचं कधी तोंडही पाहिलं नाही.. Ambadas Danve यांनी आरोप कसे फेटाळले?",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "policy",
+      "status": "READY",
+      "virality_score": 69.3,
+      "score_breakdown": {
+        "momentum_velocity": 22.0,
+        "convergence_freshness": 19.8,
+        "hyperlocal_proximity": 8.5,
+        "shareability_arousal": 12.0,
+        "visual_production_fit": 7.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High DM-share utility (मदत)",
+        "Shock number/action (फेटाळले)",
+        "High-arousal trigger (आरोप, खळबळ)",
+        "Cross-verified by 4 publishers (lokmat, ndtvmarathi, news18marathi, zee24taas)"
+      ],
+      "risks": [],
+      "unique_publishers": 4,
+      "publishers": [
+        "lokmat",
+        "ndtvmarathi",
+        "news18marathi",
+        "zee24taas"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "age_hours": 0.3,
+      "recommended_hook": "doc_keyline",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "lokmat",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=rQhXKYugmOw",
+          "title": "मी Mohit Kamboj यांचं कधी तोंडही पाहिलं नाही.. Ambadas Danve यांनी आरोप कसे फेटाळले?"
+        },
+        {
+          "publisher": "ndtvmarathi",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/pSemFhPkhA4",
+          "title": "Ambadas Danve Vs Mohit Kamboj | मोहित कंबोज यांचा आरोप, दानवेंचे हसत हसत उत्तर #ndtvmarathi"
+        },
+        {
+          "publisher": "news18marathi",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/F4kgO5x-4WA",
+          "title": "Mohit Kamboj on Ambadas Danve News | 2024 मध्ये विधानसभा निवडणूकीसाठी आर्थिक मदत मागितली"
+        },
+        {
+          "publisher": "zee24taas",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/qPoBjL2hh5Y",
+          "title": "Mohit Kamboj On Ambadas Danve | 'आर्थिक मदत मागितली होती की नाही?' अंबादास दानवेंना सवाल"
         }
       ]
     },
@@ -1399,7 +1536,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 27.3,
+      "age_hours": 28.0,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "female",
       "sample_urls": [
@@ -1462,7 +1599,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 33.5,
+      "age_hours": 34.2,
       "recommended_hook": "doc_keyline",
       "recommended_voice": "male",
       "sample_urls": [
@@ -1518,7 +1655,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 27.4,
+      "age_hours": 28.1,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "female",
       "sample_urls": [
@@ -1539,6 +1676,71 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=0tsiff3DpQ8",
           "title": "Kolhapur | कोल्हापुरात पंचगंगा प्रदूषणावरून नागरिक आक्रमक"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_4129e48b5bd5",
+      "title": "संभाजी महाराजांवरील आक्षेपार्ह उल्लेख, नानासाहेब पेशवे पुस्तकावरून महाराष्ट्रात नवा वाद",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "protest",
+      "status": "READY",
+      "virality_score": 68.8,
+      "score_breakdown": {
+        "momentum_velocity": 26.0,
+        "convergence_freshness": 17.8,
+        "hyperlocal_proximity": 8.5,
+        "shareability_arousal": 10.5,
+        "visual_production_fit": 6.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High DM-share utility (इशारा)",
+        "High-arousal trigger (संताप, आक्रमक, वाद)",
+        "Cross-verified by 5 publishers (abpmajha, ndtvmarathi, news18marathi, pudhari)",
+        "Multi-platform pickup: web + youtube"
+      ],
+      "risks": [],
+      "unique_publishers": 5,
+      "publishers": [
+        "abpmajha",
+        "ndtvmarathi",
+        "news18marathi",
+        "pudhari",
+        "tv9marathi"
+      ],
+      "platforms": [
+        "web",
+        "youtube"
+      ],
+      "age_hours": 2.9,
+      "recommended_hook": "tweet_quote_frame",
+      "recommended_voice": "male",
+      "sample_urls": [
+        {
+          "publisher": "tv9marathi",
+          "platform": "web",
+          "url": "https://www.tv9marathi.com/videos/nana-saheb-peshwa-book-controversy-over-remarks-on-sambhaji-maharaj-1840141.html",
+          "title": "संभाजी महाराजांवरील आक्षेपार्ह उल्लेख, नानासाहेब पेशवे पुस्तकावरून महाराष्ट्रात नवा वाद"
+        },
+        {
+          "publisher": "pudhari",
+          "platform": "web",
+          "url": "https://pudhari.news/maharashtra/vidarbha/vashim/sanjay-raut-controversial-statement-chhatrapati-sambhaji-maharaj-statewide-protests-as80",
+          "title": "Sanjay Raut Controversy | छत्रपती संभाजी महाराज यांच्याबद्दल आक्षेपार्ह विधान; संजय राऊत यांचा निषेध"
+        },
+        {
+          "publisher": "news18marathi",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/kzWj0oMD2CA",
+          "title": "Sanjay Raut News | संभाजी महाराजांबद्दल आक्षेपार्ह लिखाण; सरकारी पुस्तकावरून संजय राऊत आक्रमक"
+        },
+        {
+          "publisher": "abpmajha",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/dLldhSCBfxc",
+          "title": "Sanjay Raut Delhi : 2023 ला सरकारच्या पुस्तकात संभाजीराजांची बदनामी- संजय राऊत"
         }
       ]
     },
@@ -1577,7 +1779,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 14.1,
+      "age_hours": 14.7,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "female",
       "sample_urls": [
@@ -1604,70 +1806,6 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/shorts/-WnwrZzk-FI",
           "title": "Kolhapur | कोल्हापुरात स्वाभिमानीचे कार्यकर्ते आक्रमक, मृत मास घेऊन जिल्हाधिकारी कार्यालयावर धडकले"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_dea739984731",
-      "title": "सोलापुरात ३१ डिसेंबरला ७०० पोलिसांचा बंदोबस्त",
-      "region": "कोल्हापूर • महाराष्ट्र",
-      "region_tier": "kolhapur",
-      "category": "crime",
-      "status": "READY",
-      "virality_score": 68.7,
-      "score_breakdown": {
-        "momentum_velocity": 16.6,
-        "convergence_freshness": 19.1,
-        "hyperlocal_proximity": 15.0,
-        "shareability_arousal": 8.0,
-        "visual_production_fit": 10.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High DM-share utility (बंदी)",
-        "Shock number/action (हजार)",
-        "Cross-verified by 4 publishers (lokmat, loksatta, sakal, snewskolhapur)",
-        "Multi-platform pickup: web + youtube"
-      ],
-      "risks": [],
-      "unique_publishers": 4,
-      "publishers": [
-        "lokmat",
-        "loksatta",
-        "sakal",
-        "snewskolhapur"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 3.1,
-      "recommended_hook": "cctv_night_rec",
-      "recommended_voice": "male",
-      "sample_urls": [
-        {
-          "publisher": "sakal",
-          "platform": "web",
-          "url": "https://www.esakal.com/pune/new-year-security-solapur-2023",
-          "title": "सोलापुरात ३१ डिसेंबरला ७०० पोलिसांचा बंदोबस्त"
-        },
-        {
-          "publisher": "loksatta",
-          "platform": "web",
-          "url": "https://www.loksatta.com/thane/kalyan-dombivli-31-december-police-bandobast-900-personnel-ssb-93-6354257/",
-          "title": "३१ डिसेंबरसाठी कल्याण, डोंबिवलीत ९०० पोलिसांचा बंदोबस्त"
-        },
-        {
-          "publisher": "lokmat",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZjZkWkJPZjRCLVlkay1nYkNtcm1pLTZnT1Y0WjZJOXVIUzhoZjRiaE1NVmRQZmZoRHZfSjZiTURqbVRITXhENS0xa2h4ZmtMcWZaOFBnMVBLWnd4LVowVEtsdFEycGc1c01GdE93a1JqbEpzcFcxNVBsM1F6dmdGamdBU0k4MmsxMDhYMUd2ZF9BRFBuZS1jbXJBbDRjeVRJaXRpSVlhWEw5c3pkeENVQVVFRFo1TzU4UmdQRFJnMmZfVjNmS01UNUZnRG9VOW92ajg2a0pjONIB3AFBVV95cUxOcHZsSElOZGFWSFV6WktzYmx2VjR5cFVqdVJ5VXNuR1NPRGVnTTFzSS1kVHVwMnRQaXVQdHN6QkpEZXJMSnlzVDU5REZ4TzNZT2RFVVJmZDczc2NTc1duLVRvVERjaFQ2dDl6NGpjSWpfYTR5Rm40a0tKOGZDdEwtRGYxWmloOEc1S3JqUUFCa19BSy1JTWsxNVRhVG9CN0sxNEV0LUUwOHV6OTdvdmg0ZnBBcWR0b19aVHAxdktYR3VQQVFCV0JlSTRnSUthSkdBMjFnMEx0NGxZSWpH?oc=5",
-          "title": "अनेकांचा यंदाचा थर्टी फस्ट उद्याच, तरुणाई सज्ज; कोल्हापुरात पोलिसांचा चोख बंदोबस्त - Lokmat.com"
-        },
-        {
-          "publisher": "snewskolhapur",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=mKN0Gua-C_E",
-          "title": "थर्टी फर्स्टला मद्यपी वाहनचालकांवर पोलिसांचा वॉच, ३१ डिसेंबरला कोल्हापुरात कडक नाकाबंदी"
         }
       ]
     },
@@ -1705,7 +1843,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 2.0,
+      "age_hours": 2.6,
       "recommended_hook": "doc_keyline",
       "recommended_voice": "female",
       "sample_urls": [
@@ -1767,7 +1905,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 25.3,
+      "age_hours": 26.0,
       "recommended_hook": "map_to_place",
       "recommended_voice": "female",
       "sample_urls": [
@@ -1826,7 +1964,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 9.3,
+      "age_hours": 10.0,
       "recommended_hook": "doc_keyline",
       "recommended_voice": "female",
       "sample_urls": [
@@ -1888,7 +2026,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 26.0,
+      "age_hours": 26.6,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "female",
       "sample_urls": [
@@ -1950,7 +2088,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 1.2,
+      "age_hours": 1.8,
       "recommended_hook": "tweet_quote_frame",
       "recommended_voice": "male",
       "sample_urls": [
@@ -1971,6 +2109,71 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=Ojuqh0Wvo20",
           "title": "Sangli | मध्यवर्ती सांगली जिल्हा बँक निवडणूक प्रकरण;भाजपच्या जिल्हापरिषद सदस्याची हकालपट्टी | Kwala"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_e8c66021cab1",
+      "title": "Dombivli Crime | पत्नीचे अश्लील व्हिडिओ वेबसाईटवर, सासूचे अपहरण करून हत्या, इंजिनिअर जावयाला ६ जानेवारीपर्यंत पोलिस कोठडी",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "crime",
+      "status": "READY",
+      "virality_score": 67.5,
+      "score_breakdown": {
+        "momentum_velocity": 26.0,
+        "convergence_freshness": 19.5,
+        "hyperlocal_proximity": 8.5,
+        "shareability_arousal": 5.5,
+        "visual_production_fit": 8.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "Shock number/action (अटक)",
+        "High-arousal trigger (धक्कादायक)",
+        "Cross-verified by 6 publishers (abpmajha, ndtvmarathi, pudhari, saamtv)",
+        "Multi-platform pickup: web + youtube"
+      ],
+      "risks": [],
+      "unique_publishers": 6,
+      "publishers": [
+        "abpmajha",
+        "ndtvmarathi",
+        "pudhari",
+        "saamtv",
+        "sakal"
+      ],
+      "platforms": [
+        "web",
+        "youtube"
+      ],
+      "age_hours": 0.6,
+      "recommended_hook": "cctv_night_rec",
+      "recommended_voice": "male",
+      "sample_urls": [
+        {
+          "publisher": "pudhari",
+          "platform": "web",
+          "url": "https://pudhari.news/maharashtra/thane/dombivli-engineer-sells-wife-obscene-videos-kidnaps-murders-mother-in-law-as80",
+          "title": "Dombivli Crime | पत्नीचे अश्लील व्हिडिओ वेबसाईटवर, सासूचे अपहरण करून हत्या, इंजिनिअर जावयाला ६ जानेवारीपर्यंत पोलिस कोठड"
+        },
+        {
+          "publisher": "tv9marathi",
+          "platform": "web",
+          "url": "https://www.tv9marathi.com/maharashtra/engineer-son-in-law-arrested-in-dombivli-in-case-involving-the-kidnapping-and-murder-of-his-mother-in-law-1840263.html",
+          "title": "पत्नीचे अश्लील व्हिडिओ परदेशी वेबसाईटवर टाकले, सासुने विरोध करताच काढला काटा,इंजिनियर जावयाला अटक"
+        },
+        {
+          "publisher": "saamtv",
+          "platform": "web",
+          "url": "https://saamtv.esakal.com/crime-news/dombivli-crime-son-in-law-arrested-for-allegedly-kidnapping-and-killing-mother-in-law-pvm91",
+          "title": "Dombivli Crime: सासूचे अपहरण करून हत्या, इंजिनिअर जावयासह तिघांना अटक; धक्कादायक कारण समोर"
+        },
+        {
+          "publisher": "sakal",
+          "platform": "web",
+          "url": "https://www.esakal.com/mumbai/engineer-son-in-law-arrested-mother-in-law-kidnapping-killed-case-wife-obscene-videos-dispute-thane-crime-mvk02",
+          "title": "Thane Crime: पैशांसाठी पत्नीचे अश्लील व्हिडीओ विकायचा, विरोध करताच सासूची हत्या; इंजिनिअर जावयासह तिघांना अटक"
         }
       ]
     },
@@ -2008,7 +2211,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 5.0,
+      "age_hours": 5.7,
       "recommended_hook": "doc_keyline",
       "recommended_voice": "male",
       "sample_urls": [
@@ -2071,7 +2274,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 5.5,
+      "age_hours": 6.1,
       "recommended_hook": "whatsapp_rumor_card",
       "recommended_voice": "female",
       "sample_urls": [
@@ -2130,7 +2333,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 29.4,
+      "age_hours": 30.0,
       "recommended_hook": "evidence_stamp",
       "recommended_voice": "male",
       "sample_urls": [
@@ -2192,7 +2395,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 24.1,
+      "age_hours": 24.8,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -2223,78 +2426,16 @@
       ]
     },
     {
-      "cluster_id": "cl_cc50336a3ab5",
-      "title": "भाजपच्या जिल्हापरिषद सदस्याची पक्षातून हकालपट्टी, मोठं कारण समोर…",
-      "region": "पश्चिम महाराष्ट्र",
-      "region_tier": "western_mh",
-      "category": "protest",
-      "status": "READY",
-      "virality_score": 66.3,
-      "score_breakdown": {
-        "momentum_velocity": 26.5,
-        "convergence_freshness": 19.8,
-        "hyperlocal_proximity": 12.0,
-        "shareability_arousal": 0.0,
-        "visual_production_fit": 8.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "Cross-verified by 4 publishers (divyamarathi.bhaskar.com, sakal, tv9marathi, zee24taas)",
-        "Multi-platform pickup: web + youtube"
-      ],
-      "risks": [],
-      "unique_publishers": 4,
-      "publishers": [
-        "divyamarathi.bhaskar.com",
-        "sakal",
-        "tv9marathi",
-        "zee24taas"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 0.3,
-      "recommended_hook": "tweet_quote_frame",
-      "recommended_voice": "male",
-      "sample_urls": [
-        {
-          "publisher": "tv9marathi",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcjh2em8xaVl0QjhkS2E1NHowcDFBRExLR2RhVGljT2gyT0ZRVW1mUUtrMVRlRGpNRHJHalpXLVdrR3M2amtPWjAtTGhhbzhaUEV2dGVHMTUteFlncG1VZ3J3dC1uMHNpOEozcVNINFJPOWRoUkpUeklJSDVUNllVZHBFVURZRG9JWUU3Y2xrX0VEQmtTaUNCMFR6bHNLSzYtaEFwX2s4THY5eGI2dWhRRTI5ZUxUUURT0gG-AUFVX3lxTE41VmZOTjFnenFqR3F2M3VvNGE5QjhRSlNETndxcEt0UlFRc2ZvZkVodGk4YXI4b3pMRHlBNk8xWnVLQW91R3VINXhJMTJVZDdFVkxUakFhZXJvY1hsOXZMd1BOa0FtTjlsTUVkRVZ5OUQxbnlnbVVKeVVfXzBvTUNBTlNVM3JEelhYU2s5MWxoRmxFbWxpQi11THRKZlo4VEZsWXNONDdCOVo4eW84amxDTWNuQlNHZkpiWG1fckE?oc=5",
-          "title": "BJP : भाजपच्या जिल्हापरिषद सदस्याची पक्षातून हकालपट्टी, मोठं कारण समोर… - TV9 Marathi"
-        },
-        {
-          "publisher": "divyamarathi.bhaskar.com",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ0ZUOVdUVlpiNzBNVXphckV4ci1UMlN3RDYyRDRVZUNNTHBUWmlGWlIyMGw2UzdqVlFzN0dVOXpQUVhGOHFXNE11TlJ0M3owa2h4NTdvNlBRQllrX3dtTC1pNmtzcWVYaWFEeG9Hd1lLekQtOFIteGlRYlpwT1VzNEJieEdfYWJhYWZkMTZGQXpsSHN6cVhXVmVzbkhmNU9WcHZqMkowODNGTXRVV3Vqek9PbUx1bHRwTElIcENBRThJWU1GemMyTnRRY0NiUdIB0wFBVV95cUxPZUE4SWVDYjZVclNHVjNjaFFyVGYwQUtlUk5uRUpoUHZlLXFnelJ4WFBYaV9TUE9DeGN5X2VnZWR3eTVGdDAxVjcxNFlzQk9GbjlKNFZhWVp3WF9WZnlGcGRWdk9UYUNHRXBvemthNTgzSGplbTR6RnhQZ3JCRFFDc1dSXzFibGpkd2FCNFdFUHZ5dGpaREpwREdoRTFSZHVQV1N4TkEtSVdiVW9FUW5XbDhJamdJWGlpQjZYbE5XNDhENTBQTnZEUzRxS2d1eGtyNHpz?oc=5",
-          "title": "गोपीचंद पडळकरांच्या विरोधात प्रचार करणे भाजपच्या जिल्हा परिषद सदस्याला भोवले: सुनील पवार यांची पक्षातून 6 व... - Divya M"
-        },
-        {
-          "publisher": "sakal",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeU15U2VPd01uX2RyWkpsRm8tUXQwc05JS0lyZW9oTmI5NlJzU2tXV3ozYXNYRGpEYy1SbEx0RzAxS2VKUU5BeERpcFdYNTIwOGVRZmlLTWFwM3hMcmNOdVZ2OGpvOFNEaTVBYzNYcmkzcjlIR05UOGRNWEtOaDRtamxTVWdLS3lhZnMteDJDVVcyVEdETnN3Z3dRSTFDd09JRi13WFhMTXNPUTUwc3VrV203V1RlN0V5Rkoya1owaFlvdUdBOTVuXzdpZDN3aDFja3FEbkFmUk9tZmZtaWFmcVdlOGQ5d9IB8wFBVV95cUxOcEZQZ2JBUEdDcTFCemQ2MGNLZEE3Wk5tc1ZHTTI3MHVuNXpraGRfT2M3NkpBTlNqNzNjWS0ybDJYb0dfaHdtWTRnRjlWUHR2ZGVvSHFrNE5wUm56bzk1aVVYaHpIZkt6Zng5dFpTUmppejVwVlB4bUtySm94dDJjd1R5M3dCTWczR2M5Ujh5RlJsZ0tKbVQ0NTE1RnhwTkVGNFVLOHJZTXJHaV9oSzF0TC1la3R6S01xQldvaHlaWkNtLUNQc3pPQVIyZUVhdG9HeHF4WnVRaHFqQ041QlNoMHpjUVNmX0o2OTBlaWVwZnIwUXc?oc=5",
-          "title": "Sangli Bank Election : गोपीचंद पडळकरांविरोधात भावाला निवडणुकीच्या रिंगणात उतरवले; भाजपच्या जिल्हा परिषद सदस्याची पक्षातू"
-        },
-        {
-          "publisher": "zee24taas",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Ojuqh0Wvo20",
-          "title": "Sangli | मध्यवर्ती सांगली जिल्हा बँक निवडणूक प्रकरण;भाजपच्या जिल्हापरिषद सदस्याची हकालपट्टी | Kwala"
-        }
-      ]
-    },
-    {
       "cluster_id": "cl_507c9d51aa23",
       "title": "जोतिबा देवाच्या सेवेतील मानाचा उंट पुष्करचे निधन",
       "region": "कोल्हापूर • महाराष्ट्र",
       "region_tier": "kolhapur",
       "category": "civic",
       "status": "READY",
-      "virality_score": 66.2,
+      "virality_score": 65.8,
       "score_breakdown": {
         "momentum_velocity": 26.5,
-        "convergence_freshness": 16.7,
+        "convergence_freshness": 16.3,
         "hyperlocal_proximity": 15.0,
         "shareability_arousal": 0.0,
         "visual_production_fit": 8.0,
@@ -2316,7 +2457,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 0.4,
+      "age_hours": 1.0,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -2337,63 +2478,6 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=wz_liRz1KGM",
           "title": "जोतिबा देवाच्या सेवेत असणाऱ्या पुष्कर नावाच्या उंटाचं वृद्धापकाळानं निधन. #snewskolhapur"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_3f76864210f9",
-      "title": "नववर्षातच जोतिबा मंदिराचा उत्तर दरवाजा २१ दिवस बंद राहणार",
-      "region": "कोल्हापूर • महाराष्ट्र",
-      "region_tier": "kolhapur",
-      "category": "culture",
-      "status": "READY",
-      "virality_score": 66.1,
-      "score_breakdown": {
-        "momentum_velocity": 17.2,
-        "convergence_freshness": 16.4,
-        "hyperlocal_proximity": 15.0,
-        "shareability_arousal": 7.5,
-        "visual_production_fit": 10.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High DM-share utility (बंद)",
-        "Cross-verified by 3 publishers (lokmat, loksatta, snewskolhapur)",
-        "Multi-platform pickup: web + youtube",
-        "Hyperlocal Kolhapur audience match"
-      ],
-      "risks": [],
-      "unique_publishers": 3,
-      "publishers": [
-        "lokmat",
-        "loksatta",
-        "snewskolhapur"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 0.8,
-      "recommended_hook": "tweet_quote_frame",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "snewskolhapur",
-          "platform": "web",
-          "url": "https://snewskolhapur.com/news/3986",
-          "title": "जोतिबा मंदिराचा ‘हा’ दरवाजा ४ जानेवारीपासून २१ दिवस राहणार बंद…"
-        },
-        {
-          "publisher": "lokmat",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSmNHZFY4RENkTk9iQUY5bVVSRnN1ejljakVGM0NGWlM3cm9ESF9WeUJ1Vl9kLVl0ZnJOSFBxTC1TcG1pR2s1N3VBYXc1YzZVanBGNUxpYmhQckhnUUpmZDlYbHN2eEFKSjFBV2IxdU1pdVgxWG41NGRCcHY2SnlmVWFZU0dzbmNpVXR3SHB5YmRteDFmUEt3djMzRG03WkQ2MmVVY21oT3ZPckRyTXVScENldmNsRnJ0NjRHZmhyNHNqZjhRTGhlcGVzTldPRjlDNm1UV2JDT2Vkc29LcThTcVV3Sl9zZ0otelRMNG5R0gHzAUFVX3lxTE8wYU1EZzF5RmpabmR1MDh3RW1qVnFCMGlXZVdndGJQakVSaGE4QmVyWTdBOW9aanp6d3RLbHJUbEdHTS1lWkJRV1lacl9xYklSZzNJSG5lZEpFTWhWUk9Mem8yRkJtR0FlUUdyeEdSSEZoM29KZHFqZVhuems3UnVuLUlxYVhRczFleXpBUUpabV9yaVdUdDgyT3FEQTlsWmcxZ1ZZQmppYmpRY2pQbDUzcGJ6T1o4ZjhjZ1BiSFZFeHB2OEVBYlAydGZRU1Z1UGw4TVIzQkNmLXJHT1d6NnVEQktndlR0RFFUN3V0dFliX1hrVQ?oc=5",
-          "title": "Kolhapur News: नववर्षातच जोतिबा मंदिराचा उत्तर दरवाजा २१ दिवस बंद राहणार - Lokmat.com"
-        },
-        {
-          "publisher": "loksatta",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRkh1TTJxT2RzUUlacVUyMVBZQk1McGlZbmpWRnQyeUJrOEwxRWgzU2x1czR4bFM5ZnYwaDBVWDI2SXRVWVEyT0JxQnp6VUN1MEdKem93ZERhUVliSExqcUl0dHBQeU5xRmJuZFVhNU1LRk5SX1lHdU1HM3hzTldRZDZ3QlBNakxld3B4YlRtSVFkQk1zQVF1T2lScjBRU1hCdjlhTWRDdk5pRDlaNnFucTgtNURvOUVNMzNwU3pXalR6MzFlU0HSAcwBQVVfeXFMTTA1M0ZyMTBUTzNmaHRJTlFCYXRRdUZNZ2l2ek9GeEVBSXJBTlRIY3h2TU9LeHUyeE9WcjFlTGpJeFhGeXpPaUR6U0duSEFrMlFvcDZoMnhxOFlxTWM3c3ZUUHJsSXFTUEFKUVhGMC1VdlRMaW54QU1hS3ktYU1yYk5jZ2tmckpjc3RvNC1rZ2R6SXhhdkJlNEdSaFM5amZYV3BCVzZSUDFZVTlfaEtRTlRTeDQ4eC11akNNT3RKUjg4dG9fVUpZT0U4WFRQ?oc=5",
-          "title": "जोतिबा मंदिराचा उत्तर दरवाजा ४ जानेवारीपासून २१ दिवस बंद - Loksatta"
         }
       ]
     },
@@ -2429,7 +2513,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 3.2,
+      "age_hours": 3.8,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -2450,6 +2534,68 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/shorts/NT663sa7vCE",
           "title": "Pune News | डिंभे धरणातील पाणीसाठ्यात मोठी घट!"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_cc50336a3ab5",
+      "title": "भाजपच्या जिल्हापरिषद सदस्याची पक्षातून हकालपट्टी, मोठं कारण समोर…",
+      "region": "पश्चिम महाराष्ट्र",
+      "region_tier": "western_mh",
+      "category": "protest",
+      "status": "READY",
+      "virality_score": 65.7,
+      "score_breakdown": {
+        "momentum_velocity": 26.5,
+        "convergence_freshness": 19.2,
+        "hyperlocal_proximity": 12.0,
+        "shareability_arousal": 0.0,
+        "visual_production_fit": 8.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "Cross-verified by 4 publishers (divyamarathi.bhaskar.com, sakal, tv9marathi, zee24taas)",
+        "Multi-platform pickup: web + youtube"
+      ],
+      "risks": [],
+      "unique_publishers": 4,
+      "publishers": [
+        "divyamarathi.bhaskar.com",
+        "sakal",
+        "tv9marathi",
+        "zee24taas"
+      ],
+      "platforms": [
+        "web",
+        "youtube"
+      ],
+      "age_hours": 0.9,
+      "recommended_hook": "tweet_quote_frame",
+      "recommended_voice": "male",
+      "sample_urls": [
+        {
+          "publisher": "tv9marathi",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcjh2em8xaVl0QjhkS2E1NHowcDFBRExLR2RhVGljT2gyT0ZRVW1mUUtrMVRlRGpNRHJHalpXLVdrR3M2amtPWjAtTGhhbzhaUEV2dGVHMTUteFlncG1VZ3J3dC1uMHNpOEozcVNINFJPOWRoUkpUeklJSDVUNllVZHBFVURZRG9JWUU3Y2xrX0VEQmtTaUNCMFR6bHNLSzYtaEFwX2s4THY5eGI2dWhRRTI5ZUxUUURT0gG-AUFVX3lxTE41VmZOTjFnenFqR3F2M3VvNGE5QjhRSlNETndxcEt0UlFRc2ZvZkVodGk4YXI4b3pMRHlBNk8xWnVLQW91R3VINXhJMTJVZDdFVkxUakFhZXJvY1hsOXZMd1BOa0FtTjlsTUVkRVZ5OUQxbnlnbVVKeVVfXzBvTUNBTlNVM3JEelhYU2s5MWxoRmxFbWxpQi11THRKZlo4VEZsWXNONDdCOVo4eW84amxDTWNuQlNHZkpiWG1fckE?oc=5",
+          "title": "BJP : भाजपच्या जिल्हापरिषद सदस्याची पक्षातून हकालपट्टी, मोठं कारण समोर… - TV9 Marathi"
+        },
+        {
+          "publisher": "divyamarathi.bhaskar.com",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ0ZUOVdUVlpiNzBNVXphckV4ci1UMlN3RDYyRDRVZUNNTHBUWmlGWlIyMGw2UzdqVlFzN0dVOXpQUVhGOHFXNE11TlJ0M3owa2h4NTdvNlBRQllrX3dtTC1pNmtzcWVYaWFEeG9Hd1lLekQtOFIteGlRYlpwT1VzNEJieEdfYWJhYWZkMTZGQXpsSHN6cVhXVmVzbkhmNU9WcHZqMkowODNGTXRVV3Vqek9PbUx1bHRwTElIcENBRThJWU1GemMyTnRRY0NiUdIB0wFBVV95cUxPZUE4SWVDYjZVclNHVjNjaFFyVGYwQUtlUk5uRUpoUHZlLXFnelJ4WFBYaV9TUE9DeGN5X2VnZWR3eTVGdDAxVjcxNFlzQk9GbjlKNFZhWVp3WF9WZnlGcGRWdk9UYUNHRXBvemthNTgzSGplbTR6RnhQZ3JCRFFDc1dSXzFibGpkd2FCNFdFUHZ5dGpaREpwREdoRTFSZHVQV1N4TkEtSVdiVW9FUW5XbDhJamdJWGlpQjZYbE5XNDhENTBQTnZEUzRxS2d1eGtyNHpz?oc=5",
+          "title": "गोपीचंद पडळकरांच्या विरोधात प्रचार करणे भाजपच्या जिल्हा परिषद सदस्याला भोवले: सुनील पवार यांची पक्षातून 6 व... - Divya M"
+        },
+        {
+          "publisher": "sakal",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeU15U2VPd01uX2RyWkpsRm8tUXQwc05JS0lyZW9oTmI5NlJzU2tXV3ozYXNYRGpEYy1SbEx0RzAxS2VKUU5BeERpcFdYNTIwOGVRZmlLTWFwM3hMcmNOdVZ2OGpvOFNEaTVBYzNYcmkzcjlIR05UOGRNWEtOaDRtamxTVWdLS3lhZnMteDJDVVcyVEdETnN3Z3dRSTFDd09JRi13WFhMTXNPUTUwc3VrV203V1RlN0V5Rkoya1owaFlvdUdBOTVuXzdpZDN3aDFja3FEbkFmUk9tZmZtaWFmcVdlOGQ5d9IB8wFBVV95cUxOcEZQZ2JBUEdDcTFCemQ2MGNLZEE3Wk5tc1ZHTTI3MHVuNXpraGRfT2M3NkpBTlNqNzNjWS0ybDJYb0dfaHdtWTRnRjlWUHR2ZGVvSHFrNE5wUm56bzk1aVVYaHpIZkt6Zng5dFpTUmppejVwVlB4bUtySm94dDJjd1R5M3dCTWczR2M5Ujh5RlJsZ0tKbVQ0NTE1RnhwTkVGNFVLOHJZTXJHaV9oSzF0TC1la3R6S01xQldvaHlaWkNtLUNQc3pPQVIyZUVhdG9HeHF4WnVRaHFqQ041QlNoMHpjUVNmX0o2OTBlaWVwZnIwUXc?oc=5",
+          "title": "Sangli Bank Election : गोपीचंद पडळकरांविरोधात भावाला निवडणुकीच्या रिंगणात उतरवले; भाजपच्या जिल्हा परिषद सदस्याची पक्षातू"
+        },
+        {
+          "publisher": "zee24taas",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Ojuqh0Wvo20",
+          "title": "Sangli | मध्यवर्ती सांगली जिल्हा बँक निवडणूक प्रकरण;भाजपच्या जिल्हापरिषद सदस्याची हकालपट्टी | Kwala"
         }
       ]
     },
@@ -2484,7 +2630,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 25.3,
+      "age_hours": 26.0,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -2505,71 +2651,6 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/shorts/FZvHmwM_Lu0",
           "title": "Jalna Water Pipe Line Burst | सिल्लोडमध्ये मुख्य जलवाहिनी फुटली; हजारो लिटर पाण्याची नासाडी!"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_e6ba876a1ecc",
-      "title": "दांडा धरताना झेंड्याकडेही लक्ष ठेवावं...आमदार अभिजित पाटलांवर विवेकानंद पाटलांचं जोरदार वार..",
-      "region": "महाराष्ट्र",
-      "region_tier": "maharashtra",
-      "category": "alert",
-      "status": "READY",
-      "virality_score": 65.4,
-      "score_breakdown": {
-        "momentum_velocity": 26.5,
-        "convergence_freshness": 17.9,
-        "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 6.5,
-        "visual_production_fit": 6.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High DM-share utility (इशारा)",
-        "High-arousal trigger (इशारा)",
-        "Cross-verified by 5 publishers (lokmat, maharashtratimes, ndtvmarathi, news18marathi)",
-        "Multi-platform pickup: web + youtube"
-      ],
-      "risks": [],
-      "unique_publishers": 5,
-      "publishers": [
-        "lokmat",
-        "maharashtratimes",
-        "ndtvmarathi",
-        "news18marathi",
-        "sakal"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 2.6,
-      "recommended_hook": "whatsapp_rumor_card",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "lokmat",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQOFBOZVB0ZV9NdlhxY1RoWTNyZTZLeERrSk0yY2U1a3psQ21mb1I1VVJ1MVZlMGZ2YWVxVVowa2U3elh4czRhMjNvSlgteDJnTVVPTWhLU2dWd21OcExWMXBJb3ZKNjc1cXBJYjZvQzdxbHpwR1dsLXNpSWNVWWJaYjU5aVY2QWM0Q21PV2FMakp0QVczQ3daMFViSnVTeGt5VW8xVjdtUmNJbDJENW5ERlBzU3pHcWt2OW9ETldOaVVSemVJYUhsZ2lKa3RmRnZqYnU0M1gyR1JHb3V6dURLQTRFNmxrdWZHS1FVd2RKdzJEYmhwWkVzX0JNS2VoQdIBgwJBVV95cUxPdG1IcVBPOXJ5anBiN0VnM0ZYOVY3UmNMeEM1Z09vVjdWYXhrQWxUUjRlUjk4MUNUR0lWM2hodTdvZmJPX09pZ2pieVQ2TDlGM0hLTjR2UGNBSTdhQkJENnNMS3NwTzdwY2FQSUl5R1F4S1ZRcy1TYWJoYUVQdEk5c3FWbWtfVm9LX3RHMzVUN3FJZ0RZMmI3cDBrMUEzS3J3WE1MdmI3dGk2VS1ZdWR5aVJTYXJPSUpERXBCOW5GUlprZEtib3NWOTZIRVFQS3J5UEplOXJVZ3FRZ3ZtYm05VGZRa2ZzWm9MUzhlcHlDYllOWm1oZXM1akRfREhpVDE1dS1z?oc=5",
-          "title": "दांडा धरताना झेंड्याकडेही लक्ष ठेवावं...आमदार अभिजित पाटलांवर विवेकानंद पाटलांचं जोरदार वार.. - Lokmat.com"
-        },
-        {
-          "publisher": "news18marathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/1BtvjJ9tqiw",
-          "title": "Vivekanand Patil On Abhijeet Patil | विवेकानंद पाटलांचा माढ्याचे आमदार अभिजीत पाटलांना इशारा | N18S"
-        },
-        {
-          "publisher": "sakal",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=cPPPE4wvsas",
-          "title": "आज तुतारी, उद्या घड्याळ, परवा भाजप?' विवेकानंद पाटलांची आमदार अभिजीत पाटलांवर जोरदार टीका!"
-        },
-        {
-          "publisher": "ndtvmarathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/znyat8HAnnM",
-          "title": "Vivekanand Patil | “आबांना धावपळ मंत्रिपद द्यावं”, विवेकानंद पाटलांचा अभिजीत पाटलांना खोचक टोला"
         }
       ]
     },
@@ -2607,7 +2688,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 31.4,
+      "age_hours": 32.1,
       "recommended_hook": "warning_siren_flash",
       "recommended_voice": "female",
       "sample_urls": [
@@ -2669,7 +2750,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 31.2,
+      "age_hours": 31.8,
       "recommended_hook": "warning_siren_flash",
       "recommended_voice": "male",
       "sample_urls": [
@@ -2726,7 +2807,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 29.5,
+      "age_hours": 30.1,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "male",
       "sample_urls": [
@@ -2747,63 +2828,6 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/shorts/0zSJKm7a1sg",
           "title": "ATS Search Operation | महाराष्ट्रात ATS ची ५ ठिकाणी छापेमारी; मोठ्या कारवाईने खळबळ!"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_08282d0d2827",
-      "title": "थर्टी फर्स्टच्या जल्लोषावर पुणे पोलिसांची नजर; ३० ठिकाणी नाकाबंदी, दोन हजार पोलिसांचा बंदोबस्त!",
-      "region": "महाराष्ट्र",
-      "region_tier": "maharashtra",
-      "category": "alert",
-      "status": "READY",
-      "virality_score": 64.7,
-      "score_breakdown": {
-        "momentum_velocity": 17.3,
-        "convergence_freshness": 14.9,
-        "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 16.0,
-        "visual_production_fit": 8.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High DM-share utility (बंदी, बंद)",
-        "Shock number/action (हजार, कारवाई)",
-        "Cross-verified by 3 publishers (abpmajha, news18marathi, pudhari)",
-        "Multi-platform pickup: web + youtube"
-      ],
-      "risks": [],
-      "unique_publishers": 3,
-      "publishers": [
-        "abpmajha",
-        "news18marathi",
-        "pudhari"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 3.1,
-      "recommended_hook": "whatsapp_rumor_card",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "pudhari",
-          "platform": "web",
-          "url": "https://pudhari.news/maharashtra/pune/pune-police-security-new-year-celebration-30-nakabandi-sk04",
-          "title": "Pune New Year Police Security: थर्टी फर्स्टच्या जल्लोषावर पुणे पोलिसांची नजर; ३० ठिकाणी नाकाबंदी, दोन हजार पोलिसांचा बंद"
-        },
-        {
-          "publisher": "news18marathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/lHFRCkGLJ38",
-          "title": "Thane News | थर्टी फर्स्टच्या पार्ट्यांवर पोलिसांची करडी नजर"
-        },
-        {
-          "publisher": "abpmajha",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=9FEA5CWvI5Q",
-          "title": "Pune News : थर्टी फर्स्टच्या पार्ट्यांवर वन विभागाची नजर! सिंहगडावर 5 नंतर प्रवेश बंद"
         }
       ]
     },
@@ -2840,7 +2864,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 7.3,
+      "age_hours": 7.9,
       "recommended_hook": "tweet_quote_frame",
       "recommended_voice": "male",
       "sample_urls": [
@@ -2871,59 +2895,59 @@
       ]
     },
     {
-      "cluster_id": "cl_6f57468c92b2",
-      "title": "चक्क रुग्णवाहिकेतून दारूची तस्करी; १४.८१ लाखांचा मुद्देमाल जप्त, चंद्रपूरचे दोन आरोपी…",
+      "cluster_id": "cl_08282d0d2827",
+      "title": "थर्टी फर्स्टच्या जल्लोषावर पुणे पोलिसांची नजर; ३० ठिकाणी नाकाबंदी, दोन हजार पोलिसांचा बंदोबस्त!",
       "region": "महाराष्ट्र",
       "region_tier": "maharashtra",
-      "category": "crime",
+      "category": "alert",
       "status": "READY",
       "virality_score": 64.5,
       "score_breakdown": {
-        "momentum_velocity": 22.4,
-        "convergence_freshness": 13.6,
+        "momentum_velocity": 17.3,
+        "convergence_freshness": 14.7,
         "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 12.0,
+        "shareability_arousal": 16.0,
         "visual_production_fit": 8.0,
         "penalty": 0.0
       },
       "why_viral": [
-        "Shock number/action (लाख, अटक)",
-        "High-arousal trigger (आरोप)",
-        "Cross-verified by 3 publishers (loksatta, pudhari, sakal)",
+        "High DM-share utility (बंदी, बंद)",
+        "Shock number/action (हजार, कारवाई)",
+        "Cross-verified by 3 publishers (abpmajha, news18marathi, pudhari)",
         "Multi-platform pickup: web + youtube"
       ],
       "risks": [],
       "unique_publishers": 3,
       "publishers": [
-        "loksatta",
-        "pudhari",
-        "sakal"
+        "abpmajha",
+        "news18marathi",
+        "pudhari"
       ],
       "platforms": [
         "web",
         "youtube"
       ],
-      "age_hours": 5.4,
-      "recommended_hook": "cctv_night_rec",
-      "recommended_voice": "male",
+      "age_hours": 3.7,
+      "recommended_hook": "whatsapp_rumor_card",
+      "recommended_voice": "female",
       "sample_urls": [
-        {
-          "publisher": "loksatta",
-          "platform": "web",
-          "url": "https://www.loksatta.com/nagpur/gadchiroli-ambulance-liquor-smuggling-police-seizure-arrest-update-zws-70-6354959/",
-          "title": "चक्क रुग्णवाहिकेतून दारूची तस्करी; १४.८१ लाखांचा मुद्देमाल जप्त, चंद्रपूरचे दोन आरोपी…"
-        },
         {
           "publisher": "pudhari",
           "platform": "web",
-          "url": "https://pudhari.news/maharashtra/vidarbha/gadchiroli/gadchiroli-ashti-police-bust-illegal-liquor-transport-using-ambulance-despite-ban-as80",
-          "title": "Gadchiroli Illegal Liquor Transport | रुग्णवाहिकेतून अवैध दारूची वाहतूक; १४.८१ लाखांचा मुद्देमाल जप्त"
+          "url": "https://pudhari.news/maharashtra/pune/pune-police-security-new-year-celebration-30-nakabandi-sk04",
+          "title": "Pune New Year Police Security: थर्टी फर्स्टच्या जल्लोषावर पुणे पोलिसांची नजर; ३० ठिकाणी नाकाबंदी, दोन हजार पोलिसांचा बंद"
         },
         {
-          "publisher": "sakal",
+          "publisher": "news18marathi",
           "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/XNp0ZkQ2egE",
-          "title": "GADCHIROLI | चक्क ॲम्बुलन्समधून दारूची तस्करी! 14.81 लाखांचा मुद्देमाल जप्त, दोघांना अटक"
+          "url": "https://www.youtube.com/shorts/lHFRCkGLJ38",
+          "title": "Thane News | थर्टी फर्स्टच्या पार्ट्यांवर पोलिसांची करडी नजर"
+        },
+        {
+          "publisher": "abpmajha",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=9FEA5CWvI5Q",
+          "title": "Pune News : थर्टी फर्स्टच्या पार्ट्यांवर वन विभागाची नजर! सिंहगडावर 5 नंतर प्रवेश बंद"
         }
       ]
     },
@@ -2962,7 +2986,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 3.9,
+      "age_hours": 4.5,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -3025,7 +3049,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 32.4,
+      "age_hours": 33.0,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -3090,7 +3114,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 4.9,
+      "age_hours": 5.6,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -3117,69 +3141,6 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=-uys07MKfHU",
           "title": "Ambadas Danve vs Mohit Kamboj | '2024 मध्ये आर्थिक मदत मागितली होती का?', कंबोजांचं दानवेंना आव्हान!"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_1d0d949716a6",
-      "title": "पुणे-अहिल्यानगर महामार्गावर वाहनांच्या लांबच लांब रांगा; सणसवाडीत भीषण वाहतूक कोंडी",
-      "region": "महाराष्ट्र",
-      "region_tier": "maharashtra",
-      "category": "civic",
-      "status": "READY",
-      "virality_score": 64.2,
-      "score_breakdown": {
-        "momentum_velocity": 26.0,
-        "convergence_freshness": 19.2,
-        "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 4.5,
-        "visual_production_fit": 6.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High DM-share utility (वाहतूक कोंडी)",
-        "Cross-verified by 4 publishers (loksatta, news18marathi, saamtv, tv9marathi)",
-        "Multi-platform pickup: web + youtube"
-      ],
-      "risks": [],
-      "unique_publishers": 4,
-      "publishers": [
-        "loksatta",
-        "news18marathi",
-        "saamtv",
-        "tv9marathi"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 1.0,
-      "recommended_hook": "word_lock_stack",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "tv9marathi",
-          "platform": "web",
-          "url": "https://www.tv9marathi.com/videos/pune-ahilyanagar-highway-traffic-jam-causes-major-trouble-near-sanaswadi-1840257.html",
-          "title": "पुणे-अहिल्यानगर महामार्गावर वाहनांच्या लांबच लांब रांगा; सणसवाडीत भीषण वाहतूक कोंडी"
-        },
-        {
-          "publisher": "loksatta",
-          "platform": "web",
-          "url": "https://www.loksatta.com/thane/thane-eastern-express-highway-tempo-fire-nitin-company-traffic-jam-css-98-6351857/",
-          "title": "ठाणे: पूर्व द्रूतगती महामार्गावर टेम्पोला आग, महामार्गावर वाहतूक कोंडी"
-        },
-        {
-          "publisher": "saamtv",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/ieruu98CgSE",
-          "title": "पुणे-अहिल्यानगर मार्गावर वाहतूक कोंडी; वाहनांच्या लांबच लांब रांगा! | Pune-Ahilyanagar Traffic"
-        },
-        {
-          "publisher": "news18marathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/tIbVGkXAjZ8",
-          "title": "Alibaug News | अलिबाग-वरखळ रस्त्यावर वाहनांच्या लांबच लांब रांगा!"
         }
       ]
     },
@@ -3217,7 +3178,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 23.1,
+      "age_hours": 23.7,
       "recommended_hook": "cctv_night_rec",
       "recommended_voice": "male",
       "sample_urls": [
@@ -3254,10 +3215,10 @@
       "region_tier": "maharashtra",
       "category": "alert",
       "status": "READY",
-      "virality_score": 63.9,
+      "virality_score": 63.5,
       "score_breakdown": {
         "momentum_velocity": 19.8,
-        "convergence_freshness": 15.6,
+        "convergence_freshness": 15.2,
         "hyperlocal_proximity": 8.5,
         "shareability_arousal": 14.0,
         "visual_production_fit": 6.0,
@@ -3280,7 +3241,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 1.9,
+      "age_hours": 2.6,
       "recommended_hook": "whatsapp_rumor_card",
       "recommended_voice": "female",
       "sample_urls": [
@@ -3301,70 +3262,6 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/shorts/Cot9SPM8oPE",
           "title": "मुख्यमंत्र्यांची भेट घेणार; धनंजय देशमुखांची मोठी मागणी | Santosh Deshmukh Case"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_55794acd4e56",
-      "title": "ट्रेंडमध्ये येताच अंबादास दानवेंनी पत्ते खोलले, काय म्हणाले? Ambadas Danve Meme",
-      "region": "महाराष्ट्र",
-      "region_tier": "maharashtra",
-      "category": "civic",
-      "status": "READY",
-      "virality_score": 63.7,
-      "score_breakdown": {
-        "momentum_velocity": 26.0,
-        "convergence_freshness": 19.2,
-        "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 4.0,
-        "visual_production_fit": 6.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High-arousal trigger (आरोप, गंभीर)",
-        "Cross-verified by 6 publishers (lokmat, maharashtratimes, ndtvmarathi, news18marathi)",
-        "Multi-platform pickup: web + youtube"
-      ],
-      "risks": [],
-      "unique_publishers": 6,
-      "publishers": [
-        "lokmat",
-        "maharashtratimes",
-        "ndtvmarathi",
-        "news18marathi",
-        "pudhari"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 1.0,
-      "recommended_hook": "word_lock_stack",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "lokmat",
-          "platform": "web",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWTJTdHlaby13Z0kxYVVlMHo3ZE1Ra2htMUo5ZFQ1RElwb0FDaW9XZVdxMHpDU1FKNnBLaUlPbHNtN09xRHBhcVJGZlJ0a01QNy00X09xVkJYZUtEOGRJb1p5ZG1rbElLaGlBUy1TWUhDRVVkWmppclV6Wl9GbU0xYmFnblRtVDlSM1NYWFNfY1hsbEhiWVU2dTJNOWw4Unk5MFViamFOanBhQk0wRDQ2em1TWDdPU0V5QjVvaEdMUGxvanVxZGZPa0tGbnBPem9tNGg1UE40U04zVGlyYnfSAeMBQVVfeXFMTktjejFfUm53T2R5czR4cVhSZVpOX1Zzb1U5eDhYM09QT1VTVUpjalQ5U3psMWxxajdhb2s0NjF6UmNyRndaQmpXY0xQd3ZmM0g4TU1TTDBvS3FLblJnMDZHTTZod1dIUklUWm9OS1lfU2VNUU1VTFhKTG41X0ozdVo0TFJuTFlmTzNwUE5QTk5fckJjRlJuVEZGUTNzMmtNdWF6Wkt6clZBYnVYMm5PMnR3WmljZEdONmRWcV8wLWR3Tk5sY0RBckIxdVZ6UXB5MWdmUnRKcjgzSncwa1NtSWZMd2M?oc=5",
-          "title": "ट्रेंडमध्ये येताच अंबादास दानवेंनी पत्ते खोलले, काय म्हणाले? Ambadas Danve Meme - Lokmat.com"
-        },
-        {
-          "publisher": "ndtvmarathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/gXLQOxk13bQ",
-          "title": "MNS | Ambadas Danve | मनसे - भाजप वादावर अंबादास दानवे काय म्हणाले? #ndtvmarathi"
-        },
-        {
-          "publisher": "news18marathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/D-VczgCSuBk",
-          "title": "Ambadas Danve | अंबादास दानवेंची लोकप्रियता वाढली, कार्यकर्त्यांचा अनोखा जल्लोष! | N18S"
-        },
-        {
-          "publisher": "pudhari",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=qJYtq0rgqpE",
-          "title": "Ambadas Danve On Instagram Account | मिम्स बनवणं सुरू राहणार का? अंबादास दानवे म्हणाले...."
         }
       ]
     },
@@ -3401,7 +3298,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 26.5,
+      "age_hours": 27.2,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "female",
       "sample_urls": [
@@ -3462,7 +3359,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 24.1,
+      "age_hours": 24.8,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -3520,7 +3417,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 7.2,
+      "age_hours": 7.9,
       "recommended_hook": "tweet_quote_frame",
       "recommended_voice": "male",
       "sample_urls": [
@@ -3583,7 +3480,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 5.0,
+      "age_hours": 5.7,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -3604,63 +3501,6 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/shorts/KnygUqZQffk",
           "title": "Mohit Kamboj | Ambadas Danve | अंबादास दानवेंवर मोहित कंबोज यांचा गंभीर आरोप, सत्य काय?#ndtvmarathi"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_74644bee7356",
-      "title": "Dombivli Shastrinagar Hospital Case | शास्त्रीनगर रूग्णालय हिंसाचार प्रकरण; रमेश म्हात्रेंना न्यायालयाचा दणका, जामीन फेटाळला",
-      "region": "भारत / इतर",
-      "region_tier": "india",
-      "category": "crime",
-      "status": "READY",
-      "virality_score": 63.3,
-      "score_breakdown": {
-        "momentum_velocity": 26.5,
-        "convergence_freshness": 16.8,
-        "hyperlocal_proximity": 4.0,
-        "shareability_arousal": 8.0,
-        "visual_production_fit": 8.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High DM-share utility (अर्ज)",
-        "Shock number/action (दणका)",
-        "Cross-verified by 3 publishers (abpmajha, news18marathi, pudhari)",
-        "Multi-platform pickup: web + youtube"
-      ],
-      "risks": [],
-      "unique_publishers": 3,
-      "publishers": [
-        "abpmajha",
-        "news18marathi",
-        "pudhari"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 0.3,
-      "recommended_hook": "cctv_night_rec",
-      "recommended_voice": "male",
-      "sample_urls": [
-        {
-          "publisher": "pudhari",
-          "platform": "web",
-          "url": "https://pudhari.news/maharashtra/thane/dombivli-shastrinagar-hospital-violence-case-ramesh-mhatre-bail-rejected-as80",
-          "title": "Dombivli Shastrinagar Hospital Case | शास्त्रीनगर रूग्णालय हिंसाचार प्रकरण; रमेश म्हात्रेंना न्यायालयाचा दणका, जामीन फेट"
-        },
-        {
-          "publisher": "news18marathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=uyLixtv28fw",
-          "title": "Kalyan Dombivli News | डॉक्टर मारहाण प्रकरणी नगरसेवक रमेश म्हात्रेंचा जामीन अर्ज फेटाळला"
-        },
-        {
-          "publisher": "abpmajha",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=ADSw5iu5nl4",
-          "title": "Ramesh Mhatre Case Update : कल्याण कोर्टाने रमेश म्हात्रेला जामीन अर्ज फेटाळला | ABP Majha"
         }
       ]
     },
@@ -3696,7 +3536,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 35.9,
+      "age_hours": 36.6,
       "recommended_hook": "evidence_stamp",
       "recommended_voice": "male",
       "sample_urls": [
@@ -3755,7 +3595,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 35.5,
+      "age_hours": 36.2,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -3818,7 +3658,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 5.4,
+      "age_hours": 6.0,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -3878,7 +3718,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 0.4,
+      "age_hours": 1.1,
       "recommended_hook": "tweet_quote_frame",
       "recommended_voice": "male",
       "sample_urls": [
@@ -3899,6 +3739,63 @@
           "platform": "web",
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeU15U2VPd01uX2RyWkpsRm8tUXQwc05JS0lyZW9oTmI5NlJzU2tXV3ozYXNYRGpEYy1SbEx0RzAxS2VKUU5BeERpcFdYNTIwOGVRZmlLTWFwM3hMcmNOdVZ2OGpvOFNEaTVBYzNYcmkzcjlIR05UOGRNWEtOaDRtamxTVWdLS3lhZnMteDJDVVcyVEdETnN3Z3dRSTFDd09JRi13WFhMTXNPUTUwc3VrV203V1RlN0V5Rkoya1owaFlvdUdBOTVuXzdpZDN3aDFja3FEbkFmUk9tZmZtaWFmcVdlOGQ5d9IB8wFBVV95cUxOcEZQZ2JBUEdDcTFCemQ2MGNLZEE3Wk5tc1ZHTTI3MHVuNXpraGRfT2M3NkpBTlNqNzNjWS0ybDJYb0dfaHdtWTRnRjlWUHR2ZGVvSHFrNE5wUm56bzk1aVVYaHpIZkt6Zng5dFpTUmppejVwVlB4bUtySm94dDJjd1R5M3dCTWczR2M5Ujh5RlJsZ0tKbVQ0NTE1RnhwTkVGNFVLOHJZTXJHaV9oSzF0TC1la3R6S01xQldvaHlaWkNtLUNQc3pPQVIyZUVhdG9HeHF4WnVRaHFqQ041QlNoMHpjUVNmX0o2OTBlaWVwZnIwUXc?oc=5",
           "title": "Sangli Bank Election : गोपीचंद पडळकरांविरोधात भावाला निवडणुकीच्या रिंगणात उतरवले; भाजपच्या जिल्हा परिषद सदस्याची पक्षातू"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_74644bee7356",
+      "title": "Dombivli Shastrinagar Hospital Case | शास्त्रीनगर रूग्णालय हिंसाचार प्रकरण; रमेश म्हात्रेंना न्यायालयाचा दणका, जामीन फेटाळला",
+      "region": "भारत / इतर",
+      "region_tier": "india",
+      "category": "crime",
+      "status": "READY",
+      "virality_score": 62.8,
+      "score_breakdown": {
+        "momentum_velocity": 26.5,
+        "convergence_freshness": 16.3,
+        "hyperlocal_proximity": 4.0,
+        "shareability_arousal": 8.0,
+        "visual_production_fit": 8.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High DM-share utility (अर्ज)",
+        "Shock number/action (दणका)",
+        "Cross-verified by 3 publishers (abpmajha, news18marathi, pudhari)",
+        "Multi-platform pickup: web + youtube"
+      ],
+      "risks": [],
+      "unique_publishers": 3,
+      "publishers": [
+        "abpmajha",
+        "news18marathi",
+        "pudhari"
+      ],
+      "platforms": [
+        "web",
+        "youtube"
+      ],
+      "age_hours": 1.0,
+      "recommended_hook": "cctv_night_rec",
+      "recommended_voice": "male",
+      "sample_urls": [
+        {
+          "publisher": "pudhari",
+          "platform": "web",
+          "url": "https://pudhari.news/maharashtra/thane/dombivli-shastrinagar-hospital-violence-case-ramesh-mhatre-bail-rejected-as80",
+          "title": "Dombivli Shastrinagar Hospital Case | शास्त्रीनगर रूग्णालय हिंसाचार प्रकरण; रमेश म्हात्रेंना न्यायालयाचा दणका, जामीन फेट"
+        },
+        {
+          "publisher": "news18marathi",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=uyLixtv28fw",
+          "title": "Kalyan Dombivli News | डॉक्टर मारहाण प्रकरणी नगरसेवक रमेश म्हात्रेंचा जामीन अर्ज फेटाळला"
+        },
+        {
+          "publisher": "abpmajha",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ADSw5iu5nl4",
+          "title": "Ramesh Mhatre Case Update : कल्याण कोर्टाने रमेश म्हात्रेला जामीन अर्ज फेटाळला | ABP Majha"
         }
       ]
     },
@@ -3933,7 +3830,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 9.6,
+      "age_hours": 10.2,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "female",
       "sample_urls": [
@@ -3954,6 +3851,70 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=wD_7US4mazc",
           "title": "Nilesh Nikam On Pune Water | 'पुण्याला एक दिवसाआड पाणी का? प्रशासनाला जाब विचारा!'"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_9348f97e34ca",
+      "title": "आई वडीलांची शपथ घेऊन सांगा माझ्याकडे आर्थिक मदत मागितली होती की नाही?...",
+      "region": "भारत / इतर",
+      "region_tier": "india",
+      "category": "civic",
+      "status": "READY",
+      "virality_score": 62.7,
+      "score_breakdown": {
+        "momentum_velocity": 26.3,
+        "convergence_freshness": 15.9,
+        "hyperlocal_proximity": 4.0,
+        "shareability_arousal": 10.5,
+        "visual_production_fit": 6.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High DM-share utility (मदत)",
+        "High-arousal trigger (आरोप, खळबळ, गंभीर)",
+        "Cross-verified by 4 publishers (abpmajha, ndtvmarathi, news18marathi, tv9marathi)",
+        "Multi-platform pickup: web + youtube"
+      ],
+      "risks": [],
+      "unique_publishers": 4,
+      "publishers": [
+        "abpmajha",
+        "ndtvmarathi",
+        "news18marathi",
+        "tv9marathi"
+      ],
+      "platforms": [
+        "web",
+        "youtube"
+      ],
+      "age_hours": 5.7,
+      "recommended_hook": "word_lock_stack",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "abpmajha",
+          "platform": "web",
+          "url": "https://marathi.abplive.com/news/politics/ambadas-danve-mohit-kamboj-swear-by-your-parents-and-tell-me-did-you-ask-for-my-help-or-not-mohit-kambojs-direct-question-ambadas-danve-replied-i-havent-even-seen-his-face-1449567",
+          "title": "Ambadas Danve Mohit Kamboj : 'आई वडीलांची शपथ घेऊन सांगा माझ्याकडे आर्थिक मदत मागितली होती की नाही?...'; मोहित कंबोज यां"
+        },
+        {
+          "publisher": "tv9marathi",
+          "platform": "web",
+          "url": "https://www.tv9marathi.com/maharashtra/mohit-kamboj-claims-ambadas-danve-ask-for-financial-help-in-2024-election-1840079.html",
+          "title": "मोठी बातमी! दानवेंनी 2024 मध्ये मला आर्थिक मदत मागितली, मोहित कंबोज यांचा खळबळजनक दावा"
+        },
+        {
+          "publisher": "news18marathi",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=-uys07MKfHU",
+          "title": "Ambadas Danve vs Mohit Kamboj | '2024 मध्ये आर्थिक मदत मागितली होती का?', कंबोजांचं दानवेंना आव्हान!"
+        },
+        {
+          "publisher": "ndtvmarathi",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/KnygUqZQffk",
+          "title": "Mohit Kamboj | Ambadas Danve | अंबादास दानवेंवर मोहित कंबोज यांचा गंभीर आरोप, सत्य काय?#ndtvmarathi"
         }
       ]
     },
@@ -3990,7 +3951,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 31.0,
+      "age_hours": 31.6,
       "recommended_hook": "evidence_stamp",
       "recommended_voice": "male",
       "sample_urls": [
@@ -4053,7 +4014,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 24.6,
+      "age_hours": 25.3,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "female",
       "sample_urls": [
@@ -4109,7 +4070,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 6.0,
+      "age_hours": 6.7,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -4171,7 +4132,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 4.5,
+      "age_hours": 5.2,
       "recommended_hook": "tweet_quote_frame",
       "recommended_voice": "male",
       "sample_urls": [
@@ -4198,6 +4159,66 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/shorts/kXFxoa6_L0U",
           "title": "Kopardi Case Ahilyanagar March: कोपर्डी प्रकरणातील दोषींना फाशीच्या मागणीसाठी अहिल्यानगरमध्ये मोर्चा"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_b1149f18ffa3",
+      "title": "Solapur News | पाण्यासाठी 200 विद्यार्थ्यांचा शाळेवर बहिष्कार! | N18V",
+      "region": "पश्चिम महाराष्ट्र",
+      "region_tier": "western_mh",
+      "category": "civic",
+      "status": "READY",
+      "virality_score": 62.4,
+      "score_breakdown": {
+        "momentum_velocity": 22.0,
+        "convergence_freshness": 19.4,
+        "hyperlocal_proximity": 12.0,
+        "shareability_arousal": 0.0,
+        "visual_production_fit": 9.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "Cross-verified by 4 publishers (ndtvmarathi, news18marathi, pudhari, saamtv)"
+      ],
+      "risks": [],
+      "unique_publishers": 4,
+      "publishers": [
+        "ndtvmarathi",
+        "news18marathi",
+        "pudhari",
+        "saamtv"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "age_hours": 0.7,
+      "recommended_hook": "word_lock_stack",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "news18marathi",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=QRob5sBbW94",
+          "title": "Solapur News | पाण्यासाठी 200 विद्यार्थ्यांचा शाळेवर बहिष्कार! | N18V"
+        },
+        {
+          "publisher": "saamtv",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/Jt4Guuut9lw",
+          "title": "धरण उशाला, कोरड घशाला! पाण्यासाठी विद्यार्थ्यांचा शाळेवर बहिष्कार! | Masle Chaudhary Village Solapur"
+        },
+        {
+          "publisher": "ndtvmarathi",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=4cvTVAuven4",
+          "title": "Solapur | पाण्याच्या थेंबासाठी शिक्षण रखडलं, शिक्षक हजर; मसले चौधरीत 200 विद्यार्थ्यांची शाळेकडे पाठ"
+        },
+        {
+          "publisher": "pudhari",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=VPYsab3Ynb8",
+          "title": "Solapur Water Crisis | सोलापुरात पाण्यासाठी विद्यार्थ्यांचा शाळेवर बहिष्कार"
         }
       ]
     },
@@ -4235,7 +4256,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 30.6,
+      "age_hours": 31.2,
       "recommended_hook": "price_slash_slam",
       "recommended_voice": "female",
       "sample_urls": [
@@ -4299,7 +4320,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 6.1,
+      "age_hours": 6.7,
       "recommended_hook": "tweet_quote_frame",
       "recommended_voice": "male",
       "sample_urls": [
@@ -4363,7 +4384,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 6.0,
+      "age_hours": 6.6,
       "recommended_hook": "tweet_quote_frame",
       "recommended_voice": "male",
       "sample_urls": [
@@ -4390,70 +4411,6 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=jO5zydtHPCw",
           "title": "\"राऊतांनी शेपूट घालू नये, औरंग्याची औलाद ठरतील\" Navnath Ban यांचा हल्लाबोल"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_46fb4dfb43ef",
-      "title": "“अंबादास दानवेंनी २०२४ साली आर्थिक मदत मागितली होती”, मोहित कंबोज यांचा खळबळजनक दावा",
-      "region": "भारत / इतर",
-      "region_tier": "india",
-      "category": "civic",
-      "status": "READY",
-      "virality_score": 62.3,
-      "score_breakdown": {
-        "momentum_velocity": 26.3,
-        "convergence_freshness": 17.5,
-        "hyperlocal_proximity": 4.0,
-        "shareability_arousal": 6.5,
-        "visual_production_fit": 8.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High DM-share utility (मदत)",
-        "High-arousal trigger (खळबळ)",
-        "Cross-verified by 4 publishers (abpmajha, loksatta, news18marathi, tv9marathi)",
-        "Multi-platform pickup: web + youtube"
-      ],
-      "risks": [],
-      "unique_publishers": 4,
-      "publishers": [
-        "abpmajha",
-        "loksatta",
-        "news18marathi",
-        "tv9marathi"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 3.2,
-      "recommended_hook": "word_lock_stack",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "loksatta",
-          "platform": "web",
-          "url": "https://www.loksatta.com/maharashtra/ambadas-danve-instagram-reels-mohit-kamboj-financial-aid-controversy-news-sgk-96-6355308/",
-          "title": "“अंबादास दानवेंनी २०२४ साली आर्थिक मदत मागितली होती”, मोहित कंबोज यांचा खळबळजनक दावा"
-        },
-        {
-          "publisher": "tv9marathi",
-          "platform": "web",
-          "url": "https://www.tv9marathi.com/maharashtra/mohit-kamboj-claims-ambadas-danve-ask-for-financial-help-in-2024-election-1840079.html",
-          "title": "मोठी बातमी! दानवेंनी 2024 मध्ये मला आर्थिक मदत मागितली, मोहित कंबोज यांचा खळबळजनक दावा"
-        },
-        {
-          "publisher": "news18marathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=zfbyz0IUjFI",
-          "title": "Ambadas Danve News | अंबादास दानवेंनी आर्थिक मदत मागितली होती? मोहित कंबोज यांचं थेट आव्हान"
-        },
-        {
-          "publisher": "abpmajha",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=BZNVskxNLso",
-          "title": "Mohit Kamboj Ambadas Danve Row: २०२४ निवडणुकीत अंबादास दानवेंनी पैसे मागितले: मोहित कंबोज"
         }
       ]
     },
@@ -4491,7 +4448,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 6.0,
+      "age_hours": 6.6,
       "recommended_hook": "tweet_quote_frame",
       "recommended_voice": "male",
       "sample_urls": [
@@ -4554,7 +4511,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 24.7,
+      "age_hours": 25.4,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -4615,7 +4572,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 10.3,
+      "age_hours": 10.9,
       "recommended_hook": "doc_keyline",
       "recommended_voice": "male",
       "sample_urls": [
@@ -4666,7 +4623,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 2.4,
+      "age_hours": 3.1,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -4693,6 +4650,135 @@
           "platform": "web",
           "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNR1R4Q2ZZWWRUbV85dWV0OVVpeFdKY0lseHZfcEJDMmhZamRGSXRTU05RQnlDeEZNdEZIQjlnalIxdEdJc3BvQVJvTE5RVFRwQ2tHYVRvZ0RwbF93Y3pyNEFFU2pmMUxfeFVPVTBWRkI5VmNSYW5xLU83bmp4aUZuU0RsQi1ua1JPWW1DQ29pRTUtQ3NGdFBENkRIamY0RWpxT3pPRGQtUThxVTNwZ2pyVFNhSmxHN0Uxb3pycDlmNDhKRk11UU5NX2JhN0N4SVZoRzZQNThocjNGOHZZbWFvS0xrQl9wb3VKbXdLVWQtTGZPZ3gwQTNoSEFreEotdURHRjJfdllPNjhMZTlZTFHSAZMCQVVfeXFMTXBFaGY5NDNXZWpPTHhvanExRkJuSWZ1WGlnLXFEWU5Pc2Fhb0V5LURHZzZUMnNXeWVEYTlBVVRoRGNvYm9lbHN5cGI1U2FjekJIaXpEeFV6eUxyZFFXZTNNWEUtSXBtZnVoZk41RXlYMG03aDJnVTlPWU93Y0dFOFpUeUdOM0hmam1aUkZ0cllXMEtveU9ZWUZMVGYxLUxsYy1FZm8zOXdtc3JseGJRaURqVmhlQ3hybnVyYi1acHE3R3lMRGhfc3RLb0g2UHBFb0VaQXZRX2J3ZWNQSWdPOE16ZkhqMFhKOG9xWXF2S29FeVlnTzlOSkRFd1JrLTZGbUNlZkV4UU1vb243VjdJeUJhMG8?oc=5",
           "title": "Me Sharad Pawar First Look: 'सत्ता नहीं, सेवा', शरद पवारांच्या आयुष्यावर बायोपिक, सुप्रिया सुळेंनी शेअर केला फर्स्ट लुक "
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_46fb4dfb43ef",
+      "title": "“अंबादास दानवेंनी २०२४ साली आर्थिक मदत मागितली होती”, मोहित कंबोज यांचा खळबळजनक दावा",
+      "region": "भारत / इतर",
+      "region_tier": "india",
+      "category": "civic",
+      "status": "READY",
+      "virality_score": 61.9,
+      "score_breakdown": {
+        "momentum_velocity": 26.3,
+        "convergence_freshness": 17.1,
+        "hyperlocal_proximity": 4.0,
+        "shareability_arousal": 6.5,
+        "visual_production_fit": 8.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High DM-share utility (मदत)",
+        "High-arousal trigger (खळबळ)",
+        "Cross-verified by 4 publishers (abpmajha, loksatta, news18marathi, tv9marathi)",
+        "Multi-platform pickup: web + youtube"
+      ],
+      "risks": [],
+      "unique_publishers": 4,
+      "publishers": [
+        "abpmajha",
+        "loksatta",
+        "news18marathi",
+        "tv9marathi"
+      ],
+      "platforms": [
+        "web",
+        "youtube"
+      ],
+      "age_hours": 3.8,
+      "recommended_hook": "word_lock_stack",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "loksatta",
+          "platform": "web",
+          "url": "https://www.loksatta.com/maharashtra/ambadas-danve-instagram-reels-mohit-kamboj-financial-aid-controversy-news-sgk-96-6355308/",
+          "title": "“अंबादास दानवेंनी २०२४ साली आर्थिक मदत मागितली होती”, मोहित कंबोज यांचा खळबळजनक दावा"
+        },
+        {
+          "publisher": "tv9marathi",
+          "platform": "web",
+          "url": "https://www.tv9marathi.com/maharashtra/mohit-kamboj-claims-ambadas-danve-ask-for-financial-help-in-2024-election-1840079.html",
+          "title": "मोठी बातमी! दानवेंनी 2024 मध्ये मला आर्थिक मदत मागितली, मोहित कंबोज यांचा खळबळजनक दावा"
+        },
+        {
+          "publisher": "news18marathi",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=zfbyz0IUjFI",
+          "title": "Ambadas Danve News | अंबादास दानवेंनी आर्थिक मदत मागितली होती? मोहित कंबोज यांचं थेट आव्हान"
+        },
+        {
+          "publisher": "abpmajha",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=BZNVskxNLso",
+          "title": "Mohit Kamboj Ambadas Danve Row: २०२४ निवडणुकीत अंबादास दानवेंनी पैसे मागितले: मोहित कंबोज"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_e6ba876a1ecc",
+      "title": "दांडा धरताना झेंड्याकडेही लक्ष ठेवावं...आमदार अभिजित पाटलांवर विवेकानंद पाटलांचं जोरदार वार..",
+      "region": "महाराष्ट्र",
+      "region_tier": "maharashtra",
+      "category": "alert",
+      "status": "READY",
+      "virality_score": 61.9,
+      "score_breakdown": {
+        "momentum_velocity": 23.5,
+        "convergence_freshness": 17.4,
+        "hyperlocal_proximity": 8.5,
+        "shareability_arousal": 6.5,
+        "visual_production_fit": 6.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High DM-share utility (इशारा)",
+        "High-arousal trigger (इशारा)",
+        "Cross-verified by 5 publishers (lokmat, maharashtratimes, ndtvmarathi, news18marathi)",
+        "Multi-platform pickup: web + youtube"
+      ],
+      "risks": [],
+      "unique_publishers": 5,
+      "publishers": [
+        "lokmat",
+        "maharashtratimes",
+        "ndtvmarathi",
+        "news18marathi",
+        "sakal"
+      ],
+      "platforms": [
+        "web",
+        "youtube"
+      ],
+      "age_hours": 3.2,
+      "recommended_hook": "whatsapp_rumor_card",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "lokmat",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQOFBOZVB0ZV9NdlhxY1RoWTNyZTZLeERrSk0yY2U1a3psQ21mb1I1VVJ1MVZlMGZ2YWVxVVowa2U3elh4czRhMjNvSlgteDJnTVVPTWhLU2dWd21OcExWMXBJb3ZKNjc1cXBJYjZvQzdxbHpwR1dsLXNpSWNVWWJaYjU5aVY2QWM0Q21PV2FMakp0QVczQ3daMFViSnVTeGt5VW8xVjdtUmNJbDJENW5ERlBzU3pHcWt2OW9ETldOaVVSemVJYUhsZ2lKa3RmRnZqYnU0M1gyR1JHb3V6dURLQTRFNmxrdWZHS1FVd2RKdzJEYmhwWkVzX0JNS2VoQdIBgwJBVV95cUxPdG1IcVBPOXJ5anBiN0VnM0ZYOVY3UmNMeEM1Z09vVjdWYXhrQWxUUjRlUjk4MUNUR0lWM2hodTdvZmJPX09pZ2pieVQ2TDlGM0hLTjR2UGNBSTdhQkJENnNMS3NwTzdwY2FQSUl5R1F4S1ZRcy1TYWJoYUVQdEk5c3FWbWtfVm9LX3RHMzVUN3FJZ0RZMmI3cDBrMUEzS3J3WE1MdmI3dGk2VS1ZdWR5aVJTYXJPSUpERXBCOW5GUlprZEtib3NWOTZIRVFQS3J5UEplOXJVZ3FRZ3ZtYm05VGZRa2ZzWm9MUzhlcHlDYllOWm1oZXM1akRfREhpVDE1dS1z?oc=5",
+          "title": "दांडा धरताना झेंड्याकडेही लक्ष ठेवावं...आमदार अभिजित पाटलांवर विवेकानंद पाटलांचं जोरदार वार.. - Lokmat.com"
+        },
+        {
+          "publisher": "news18marathi",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/1BtvjJ9tqiw",
+          "title": "Vivekanand Patil On Abhijeet Patil | विवेकानंद पाटलांचा माढ्याचे आमदार अभिजीत पाटलांना इशारा | N18S"
+        },
+        {
+          "publisher": "sakal",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=cPPPE4wvsas",
+          "title": "आज तुतारी, उद्या घड्याळ, परवा भाजप?' विवेकानंद पाटलांची आमदार अभिजीत पाटलांवर जोरदार टीका!"
+        },
+        {
+          "publisher": "ndtvmarathi",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/znyat8HAnnM",
+          "title": "Vivekanand Patil | “आबांना धावपळ मंत्रिपद द्यावं”, विवेकानंद पाटलांचा अभिजीत पाटलांना खोचक टोला"
         }
       ]
     },
@@ -4726,7 +4812,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 0.9,
+      "age_hours": 1.6,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -4747,6 +4833,63 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=093dBYju26M",
           "title": "Water Crisis | पाण्याअभावी परळीची वीज निर्मिती बंद, सोलापुरात 200 विद्यार्थ्यांचा शाळेवर बहिष्कार"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_6d8288218795",
+      "title": "“अंबादास दानवेंनी २०२४ साली आर्थिक मदत मागितली होती”, मोहित कंबोज यांचा खळबळजनक दावा",
+      "region": "भारत / इतर",
+      "region_tier": "india",
+      "category": "civic",
+      "status": "READY",
+      "virality_score": 61.9,
+      "score_breakdown": {
+        "momentum_velocity": 26.5,
+        "convergence_freshness": 16.9,
+        "hyperlocal_proximity": 4.0,
+        "shareability_arousal": 6.5,
+        "visual_production_fit": 8.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High DM-share utility (मदत)",
+        "High-arousal trigger (खळबळ)",
+        "Cross-verified by 3 publishers (loksatta, news18marathi, sakal)",
+        "Multi-platform pickup: web + youtube"
+      ],
+      "risks": [],
+      "unique_publishers": 3,
+      "publishers": [
+        "loksatta",
+        "news18marathi",
+        "sakal"
+      ],
+      "platforms": [
+        "web",
+        "youtube"
+      ],
+      "age_hours": 0.1,
+      "recommended_hook": "word_lock_stack",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "loksatta",
+          "platform": "web",
+          "url": "https://www.loksatta.com/maharashtra/ambadas-danve-instagram-reels-mohit-kamboj-financial-aid-controversy-news-sgk-96-6355308/",
+          "title": "“अंबादास दानवेंनी २०२४ साली आर्थिक मदत मागितली होती”, मोहित कंबोज यांचा खळबळजनक दावा"
+        },
+        {
+          "publisher": "sakal",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/Cq98jwK60V8",
+          "title": "Mohit Kamboj : अंबादास दानवेंच्या टीकेला कंबोज यांचं प्रत्युत्तर; आर्थिक मदतीचा दावा!| Sakal Media"
+        },
+        {
+          "publisher": "news18marathi",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=zfbyz0IUjFI",
+          "title": "Ambadas Danve News | अंबादास दानवेंनी आर्थिक मदत मागितली होती? मोहित कंबोज यांचं थेट आव्हान"
         }
       ]
     },
@@ -4784,7 +4927,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 4.8,
+      "age_hours": 5.4,
       "recommended_hook": "tweet_quote_frame",
       "recommended_voice": "male",
       "sample_urls": [
@@ -4844,7 +4987,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 26.4,
+      "age_hours": 27.1,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -4902,7 +5045,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 26.8,
+      "age_hours": 27.5,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "male",
       "sample_urls": [
@@ -4964,7 +5107,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 11.3,
+      "age_hours": 11.9,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5026,7 +5169,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 2.6,
+      "age_hours": 3.2,
       "recommended_hook": "whatsapp_rumor_card",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5053,54 +5196,6 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=R0LVij2PSQk",
           "title": "Vivekanand Patil: Sharad Pawar यांचे आमदार Abhijeet Patil यांच्यावर विवेकानंद पाटीलची धारदार टीका"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_9d791b0c04d3",
-      "title": "आता चारा छावण्यांवर ‘डिजिटल वॉच’, 3 कोटी खर्च करून सरकार नवी प्रणाली उभारणार; शेतकऱ्यांचा काय फायदा?",
-      "region": "महाराष्ट्र",
-      "region_tier": "maharashtra",
-      "category": "policy",
-      "status": "READY",
-      "virality_score": 61.4,
-      "score_breakdown": {
-        "momentum_velocity": 27.5,
-        "convergence_freshness": 11.9,
-        "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 6.5,
-        "visual_production_fit": 7.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "Shock number/action (कोटी)",
-        "Cross-verified by 2 publishers (pudhari, tv9marathi)",
-        "Matches live Google Trends IN query"
-      ],
-      "risks": [],
-      "unique_publishers": 2,
-      "publishers": [
-        "pudhari",
-        "tv9marathi"
-      ],
-      "platforms": [
-        "web"
-      ],
-      "age_hours": 0.3,
-      "recommended_hook": "doc_keyline",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "tv9marathi",
-          "platform": "web",
-          "url": "https://www.tv9marathi.com/maharashtra/digital-watch-on-fodder-camps-amidst-drought-rs-3-crore-spent-1840276.html",
-          "title": "आता चारा छावण्यांवर ‘डिजिटल वॉच’, 3 कोटी खर्च करून सरकार नवी प्रणाली उभारणार; शेतकऱ्यांचा काय फायदा?"
-        },
-        {
-          "publisher": "pudhari",
-          "platform": "web",
-          "url": "https://pudhari.news/maharashtra/mumbai/devendra-fadnavis-governments-digital-watch-on-fodder-camps-across-316-talukas-rg84",
-          "title": "Fodder Camps Digital Monitoring : चारा छावण्यांवर आता ‘डिजिटल वॉच’! फडणवीस सरकारचा मोठा निर्णय; ३१६ तालुक्यांसाठी ३ कोटी"
         }
       ]
     },
@@ -5137,7 +5232,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 24.6,
+      "age_hours": 25.3,
       "recommended_hook": "cctv_night_rec",
       "recommended_voice": "male",
       "sample_urls": [
@@ -5164,6 +5259,63 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=dok9jLyJOTU",
           "title": "Sainath Babar | पुण्यातील मनसेचे शहराध्यक्ष साईनाथ बाबर पोलिसांच्या ताब्यात | MNS"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_3f76864210f9",
+      "title": "नववर्षातच जोतिबा मंदिराचा उत्तर दरवाजा २१ दिवस बंद राहणार",
+      "region": "कोल्हापूर • महाराष्ट्र",
+      "region_tier": "kolhapur",
+      "category": "culture",
+      "status": "READY",
+      "virality_score": 61.1,
+      "score_breakdown": {
+        "momentum_velocity": 12.7,
+        "convergence_freshness": 15.9,
+        "hyperlocal_proximity": 15.0,
+        "shareability_arousal": 7.5,
+        "visual_production_fit": 10.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High DM-share utility (बंद)",
+        "Cross-verified by 3 publishers (lokmat, loksatta, snewskolhapur)",
+        "Multi-platform pickup: web + youtube",
+        "Hyperlocal Kolhapur audience match"
+      ],
+      "risks": [],
+      "unique_publishers": 3,
+      "publishers": [
+        "lokmat",
+        "loksatta",
+        "snewskolhapur"
+      ],
+      "platforms": [
+        "web",
+        "youtube"
+      ],
+      "age_hours": 1.5,
+      "recommended_hook": "tweet_quote_frame",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "snewskolhapur",
+          "platform": "web",
+          "url": "https://snewskolhapur.com/news/3986",
+          "title": "जोतिबा मंदिराचा ‘हा’ दरवाजा ४ जानेवारीपासून २१ दिवस राहणार बंद…"
+        },
+        {
+          "publisher": "lokmat",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSmNHZFY4RENkTk9iQUY5bVVSRnN1ejljakVGM0NGWlM3cm9ESF9WeUJ1Vl9kLVl0ZnJOSFBxTC1TcG1pR2s1N3VBYXc1YzZVanBGNUxpYmhQckhnUUpmZDlYbHN2eEFKSjFBV2IxdU1pdVgxWG41NGRCcHY2SnlmVWFZU0dzbmNpVXR3SHB5YmRteDFmUEt3djMzRG03WkQ2MmVVY21oT3ZPckRyTXVScENldmNsRnJ0NjRHZmhyNHNqZjhRTGhlcGVzTldPRjlDNm1UV2JDT2Vkc29LcThTcVV3Sl9zZ0otelRMNG5R0gHzAUFVX3lxTE8wYU1EZzF5RmpabmR1MDh3RW1qVnFCMGlXZVdndGJQakVSaGE4QmVyWTdBOW9aanp6d3RLbHJUbEdHTS1lWkJRV1lacl9xYklSZzNJSG5lZEpFTWhWUk9Mem8yRkJtR0FlUUdyeEdSSEZoM29KZHFqZVhuems3UnVuLUlxYVhRczFleXpBUUpabV9yaVdUdDgyT3FEQTlsWmcxZ1ZZQmppYmpRY2pQbDUzcGJ6T1o4ZjhjZ1BiSFZFeHB2OEVBYlAydGZRU1Z1UGw4TVIzQkNmLXJHT1d6NnVEQktndlR0RFFUN3V0dFliX1hrVQ?oc=5",
+          "title": "Kolhapur News: नववर्षातच जोतिबा मंदिराचा उत्तर दरवाजा २१ दिवस बंद राहणार - Lokmat.com"
+        },
+        {
+          "publisher": "loksatta",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRkh1TTJxT2RzUUlacVUyMVBZQk1McGlZbmpWRnQyeUJrOEwxRWgzU2x1czR4bFM5ZnYwaDBVWDI2SXRVWVEyT0JxQnp6VUN1MEdKem93ZERhUVliSExqcUl0dHBQeU5xRmJuZFVhNU1LRk5SX1lHdU1HM3hzTldRZDZ3QlBNakxld3B4YlRtSVFkQk1zQVF1T2lScjBRU1hCdjlhTWRDdk5pRDlaNnFucTgtNURvOUVNMzNwU3pXalR6MzFlU0HSAcwBQVVfeXFMTTA1M0ZyMTBUTzNmaHRJTlFCYXRRdUZNZ2l2ek9GeEVBSXJBTlRIY3h2TU9LeHUyeE9WcjFlTGpJeFhGeXpPaUR6U0duSEFrMlFvcDZoMnhxOFlxTWM3c3ZUUHJsSXFTUEFKUVhGMC1VdlRMaW54QU1hS3ktYU1yYk5jZ2tmckpjc3RvNC1rZ2R6SXhhdkJlNEdSaFM5amZYV3BCVzZSUDFZVTlfaEtRTlRTeDQ4eC11akNNT3RKUjg4dG9fVUpZT0U4WFRQ?oc=5",
+          "title": "जोतिबा मंदिराचा उत्तर दरवाजा ४ जानेवारीपासून २१ दिवस बंद - Loksatta"
         }
       ]
     },
@@ -5197,7 +5349,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 36.3,
+      "age_hours": 37.0,
       "recommended_hook": "callout_odometer",
       "recommended_voice": "male",
       "sample_urls": [
@@ -5212,124 +5364,6 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=KOuejJABjSM",
           "title": "Bank Of Maharashtra Cyber Attack | 92 कोटींच्या सायबर दरोड्याप्रकरणी पुणे पोलिसांची कारवाई"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_4f8338534f0d",
-      "title": "Mohit Kamboj यांचे Ambadas Danve यांच्यावर खळबळजनक आरोप, आरोपांवर दानवेंचं बेधडक उत्तर",
-      "region": "भारत / इतर",
-      "region_tier": "india",
-      "category": "civic",
-      "status": "READY",
-      "virality_score": 60.9,
-      "score_breakdown": {
-        "momentum_velocity": 22.0,
-        "convergence_freshness": 19.4,
-        "hyperlocal_proximity": 4.0,
-        "shareability_arousal": 10.5,
-        "visual_production_fit": 5.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High DM-share utility (मदत)",
-        "High-arousal trigger (आरोप, खळबळ, गंभीर)",
-        "Cross-verified by 4 publishers (abpmajha, ndtvmarathi, news18marathi, zee24taas)"
-      ],
-      "risks": [],
-      "unique_publishers": 4,
-      "publishers": [
-        "abpmajha",
-        "ndtvmarathi",
-        "news18marathi",
-        "zee24taas"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "age_hours": 3.3,
-      "recommended_hook": "word_lock_stack",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "ndtvmarathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=mJtDHr8f0Sg",
-          "title": "Mohit Kamboj यांचे Ambadas Danve यांच्यावर खळबळजनक आरोप, आरोपांवर दानवेंचं बेधडक उत्तर"
-        },
-        {
-          "publisher": "zee24taas",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/qPoBjL2hh5Y",
-          "title": "Mohit Kamboj On Ambadas Danve | 'आर्थिक मदत मागितली होती की नाही?' अंबादास दानवेंना सवाल"
-        },
-        {
-          "publisher": "news18marathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=-uys07MKfHU",
-          "title": "Ambadas Danve vs Mohit Kamboj | '2024 मध्ये आर्थिक मदत मागितली होती का?', कंबोजांचं दानवेंना आव्हान!"
-        },
-        {
-          "publisher": "abpmajha",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/Xxe7GH-TuVM",
-          "title": "Ambadas Danve On Mohit Kamboj मोहित कंबोज दलाल, तो काय नेता आहे का"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_41bf54ebdce7",
-      "title": "Mohit Kamboj on Ambadas Danve News | 2024 मध्ये विधानसभा निवडणूकीसाठी आर्थिक मदत मागितली",
-      "region": "महाराष्ट्र",
-      "region_tier": "maharashtra",
-      "category": "policy",
-      "status": "READY",
-      "virality_score": 60.6,
-      "score_breakdown": {
-        "momentum_velocity": 24.5,
-        "convergence_freshness": 15.1,
-        "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 4.5,
-        "visual_production_fit": 8.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High DM-share utility (मदत)",
-        "Cross-verified by 3 publishers (abpmajha, news18marathi, zee24taas)",
-        "Multi-platform pickup: web + youtube"
-      ],
-      "risks": [],
-      "unique_publishers": 3,
-      "publishers": [
-        "abpmajha",
-        "news18marathi",
-        "zee24taas"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 2.7,
-      "recommended_hook": "doc_keyline",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "abpmajha",
-          "platform": "web",
-          "url": "https://marathi.abplive.com/news/politics/ambadas-danve-mohit-kamboj-swear-by-your-parents-and-tell-me-did-you-ask-for-my-help-or-not-mohit-kambojs-direct-question-ambadas-danve-replied-i-havent-even-seen-his-face-1449567",
-          "title": "Ambadas Danve Mohit Kamboj : 'आई वडीलांची शपथ घेऊन सांगा माझ्याकडे आर्थिक मदत मागितली होती की नाही?...'; मोहित कंबोज यां"
-        },
-        {
-          "publisher": "news18marathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/F4kgO5x-4WA",
-          "title": "Mohit Kamboj on Ambadas Danve News | 2024 मध्ये विधानसभा निवडणूकीसाठी आर्थिक मदत मागितली"
-        },
-        {
-          "publisher": "zee24taas",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/qPoBjL2hh5Y",
-          "title": "Mohit Kamboj On Ambadas Danve | 'आर्थिक मदत मागितली होती की नाही?' अंबादास दानवेंना सवाल"
         }
       ]
     }
@@ -5367,7 +5401,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 26.9,
+      "age_hours": 27.6,
       "recommended_hook": "tweet_quote_frame",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5376,6 +5410,48 @@
           "platform": "web",
           "url": "https://snewskolhapur.com/news/3986",
           "title": "जोतिबा मंदिराचा ‘हा’ दरवाजा ४ जानेवारीपासून २१ दिवस राहणार बंद…"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_09e5eadd9544",
+      "title": "सांगली : कृष्णा नदीतून दर गुरुवारी शेतीसाठी पाणी उपसा बंदी",
+      "region": "पश्चिम महाराष्ट्र",
+      "region_tier": "western_mh",
+      "category": "civic",
+      "status": "WATCHING",
+      "virality_score": 49.7,
+      "score_breakdown": {
+        "momentum_velocity": 16.2,
+        "convergence_freshness": 0.0,
+        "hyperlocal_proximity": 12.0,
+        "shareability_arousal": 12.5,
+        "visual_production_fit": 9.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High DM-share utility (बंदी, दर)",
+        "Shock number/action (हजार)"
+      ],
+      "risks": [
+        "Single source only — blocked until >=2 outlets verify"
+      ],
+      "unique_publishers": 1,
+      "publishers": [
+        "loksatta"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "age_hours": 0.2,
+      "recommended_hook": "word_lock_stack",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "loksatta",
+          "platform": "web",
+          "url": "https://www.loksatta.com/kolhapur/krishna-river-water-lifting-ban-thursday-sangli-kolhapur-sap-05-6355716/",
+          "title": "सांगली : कृष्णा नदीतून दर गुरुवारी शेतीसाठी पाणी उपसा बंदी"
         }
       ]
     },
@@ -5409,7 +5485,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 0.3,
+      "age_hours": 1.0,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5451,7 +5527,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 1.8,
+      "age_hours": 2.4,
       "recommended_hook": "doc_keyline",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5470,9 +5546,9 @@
       "region_tier": "maharashtra",
       "category": "policy",
       "status": "WATCHING",
-      "virality_score": 48.5,
+      "virality_score": 46.4,
       "score_breakdown": {
-        "momentum_velocity": 18.5,
+        "momentum_velocity": 16.4,
         "convergence_freshness": 0.0,
         "hyperlocal_proximity": 8.5,
         "shareability_arousal": 14.5,
@@ -5493,7 +5569,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 1.1,
+      "age_hours": 1.8,
       "recommended_hook": "doc_keyline",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5502,50 +5578,6 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=00KfSU8EzYU",
           "title": "Startup Maharashtra | 50% अनुदान मिळूनही शेळीपालनात नुकसान का होतं? शेतकऱ्यांनी काय टाळावं? | N18V"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_a1a8a54b741c",
-      "title": "Chandrapur Cyber Fraud | लेक लाडकी, लाडकी बहीण योजनेच्या नावाखाली सायबर फसवणूक!",
-      "region": "भारत / इतर",
-      "region_tier": "india",
-      "category": "scam",
-      "status": "WATCHING",
-      "virality_score": 47.7,
-      "score_breakdown": {
-        "momentum_velocity": 17.7,
-        "convergence_freshness": 0.0,
-        "hyperlocal_proximity": 4.0,
-        "shareability_arousal": 19.0,
-        "visual_production_fit": 7.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High DM-share utility (लाडकी बहीण, फसवणूक, सायबर)",
-        "Shock number/action (अटक)",
-        "High-arousal trigger (आरोप)",
-        "Matches live Google Trends IN query"
-      ],
-      "risks": [
-        "Single source only — blocked until >=2 outlets verify"
-      ],
-      "unique_publishers": 1,
-      "publishers": [
-        "news18marathi"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "age_hours": 2.8,
-      "recommended_hook": "doc_keyline",
-      "recommended_voice": "male",
-      "sample_urls": [
-        {
-          "publisher": "news18marathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/flBZUSJJu9g",
-          "title": "Chandrapur Cyber Fraud | लेक लाडकी, लाडकी बहीण योजनेच्या नावाखाली सायबर फसवणूक!"
         }
       ]
     },
@@ -5580,7 +5612,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 2.6,
+      "age_hours": 3.3,
       "recommended_hook": "doc_keyline",
       "recommended_voice": "male",
       "sample_urls": [
@@ -5624,7 +5656,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 31.8,
+      "age_hours": 32.5,
       "recommended_hook": "whatsapp_rumor_card",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5665,7 +5697,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 38.1,
+      "age_hours": 38.7,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5706,7 +5738,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 2.3,
+      "age_hours": 3.0,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5747,7 +5779,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 1.6,
+      "age_hours": 2.3,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5790,7 +5822,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 33.0,
+      "age_hours": 33.6,
       "recommended_hook": "tweet_quote_frame",
       "recommended_voice": "male",
       "sample_urls": [
@@ -5831,7 +5863,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 2.4,
+      "age_hours": 3.1,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5873,7 +5905,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 1.8,
+      "age_hours": 2.4,
       "recommended_hook": "doc_keyline",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5915,7 +5947,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 36.4,
+      "age_hours": 37.0,
       "recommended_hook": "callout_odometer",
       "recommended_voice": "female",
       "sample_urls": [
@@ -5959,7 +5991,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 30.3,
+      "age_hours": 31.0,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "male",
       "sample_urls": [
@@ -6001,7 +6033,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 0.1,
+      "age_hours": 0.8,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -6042,7 +6074,7 @@
       "platforms": [
         "web"
       ],
-      "age_hours": 7.6,
+      "age_hours": 8.2,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -6083,7 +6115,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 30.8,
+      "age_hours": 31.5,
       "recommended_hook": "price_slash_slam",
       "recommended_voice": "female",
       "sample_urls": [
@@ -6092,6 +6124,50 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/shorts/8scD_9ZGb2w",
           "title": "Nandurbar | चेतक महोत्सवात 10 लाखांची घोडी चोरीला"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_a1a8a54b741c",
+      "title": "Chandrapur Cyber Fraud | लेक लाडकी, लाडकी बहीण योजनेच्या नावाखाली सायबर फसवणूक!",
+      "region": "भारत / इतर",
+      "region_tier": "india",
+      "category": "scam",
+      "status": "WATCHING",
+      "virality_score": 40.6,
+      "score_breakdown": {
+        "momentum_velocity": 10.6,
+        "convergence_freshness": 0.0,
+        "hyperlocal_proximity": 4.0,
+        "shareability_arousal": 19.0,
+        "visual_production_fit": 7.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "High DM-share utility (लाडकी बहीण, फसवणूक, सायबर)",
+        "Shock number/action (अटक)",
+        "High-arousal trigger (आरोप)",
+        "Matches live Google Trends IN query"
+      ],
+      "risks": [
+        "Single source only — blocked until >=2 outlets verify"
+      ],
+      "unique_publishers": 1,
+      "publishers": [
+        "news18marathi"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "age_hours": 3.4,
+      "recommended_hook": "doc_keyline",
+      "recommended_voice": "male",
+      "sample_urls": [
+        {
+          "publisher": "news18marathi",
+          "platform": "youtube",
+          "url": "https://www.youtube.com/shorts/flBZUSJJu9g",
+          "title": "Chandrapur Cyber Fraud | लेक लाडकी, लाडकी बहीण योजनेच्या नावाखाली सायबर फसवणूक!"
         }
       ]
     },
@@ -6126,7 +6202,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 2.4,
+      "age_hours": 3.1,
       "recommended_hook": "doc_keyline",
       "recommended_voice": "male",
       "sample_urls": [
@@ -6168,7 +6244,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 5.6,
+      "age_hours": 6.2,
       "recommended_hook": "whatsapp_rumor_card",
       "recommended_voice": "female",
       "sample_urls": [
@@ -6209,7 +6285,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 32.8,
+      "age_hours": 33.5,
       "recommended_hook": "cctv_night_rec",
       "recommended_voice": "male",
       "sample_urls": [
@@ -6218,6 +6294,47 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/shorts/DHtJ4FzAEyU",
           "title": "जळगावमध्येही ATSची छापेमारी! | Jalgaon ATS Raid | Maharashtra ATS"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_bd81a2397265",
+      "title": "रामनाथ कोविंद यांच्या उपस्थितीनेतिसऱ्या बंधुता परिषदेला राष्ट्रीय स्वरूप; कराडच्या पंतांचा कोट परिसरातील भवानी मैदानावर शनिवारी भव्य आयोजन",
+      "region": "पश्चिम महाराष्ट्र",
+      "region_tier": "western_mh",
+      "category": "civic",
+      "status": "WATCHING",
+      "virality_score": 39.7,
+      "score_breakdown": {
+        "momentum_velocity": 20.7,
+        "convergence_freshness": 0.0,
+        "hyperlocal_proximity": 12.0,
+        "shareability_arousal": 0.0,
+        "visual_production_fit": 7.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "General Maharashtra news coverage"
+      ],
+      "risks": [
+        "Single source only — blocked until >=2 outlets verify"
+      ],
+      "unique_publishers": 1,
+      "publishers": [
+        "loksatta"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "age_hours": 0.3,
+      "recommended_hook": "word_lock_stack",
+      "recommended_voice": "female",
+      "sample_urls": [
+        {
+          "publisher": "loksatta",
+          "platform": "web",
+          "url": "https://www.loksatta.com/maharashtra/ram-nath-kovind-karad-bandhuta-parishad-ambedkar-rss-visit-sap-05-6355688/",
+          "title": "रामनाथ कोविंद यांच्या उपस्थितीने तिसऱ्या बंधुता परिषदेला राष्ट्रीय स्वरूप; कराडच्या पंतांचा कोट परिसरातील भवानी मैदानावर"
         }
       ]
     },
@@ -6250,7 +6367,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 23.1,
+      "age_hours": 23.8,
       "recommended_hook": "word_lock_stack",
       "recommended_voice": "female",
       "sample_urls": [
@@ -6294,7 +6411,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 7.1,
+      "age_hours": 7.7,
       "recommended_hook": "cctv_night_rec",
       "recommended_voice": "male",
       "sample_urls": [
@@ -6303,6 +6420,49 @@
           "platform": "web",
           "url": "https://www.esakal.com/mumbai/palghar-crime-news-young-man-murdered-in-khan-pada-area-three-suspects-taken-into-police-custody-within-half-an-hour-sdj87",
           "title": "Palghar Crime News: पालघरमध्ये मध्यरात्री तरुणाची दगडाने ठेचून हत्या; तिघे संशयित अर्ध्या तासात पोलिसांच्या ताब्यात"
+        }
+      ]
+    },
+    {
+      "cluster_id": "cl_5b62c610ae87",
+      "title": "Video | अडचणीत असलेल्या शेतकऱ्यांसाठी 57 हजार कोटींचं पॅकेज, कृषीमंत्री Dattatray Bharane यांची माहिती",
+      "region": "भारत / इतर",
+      "region_tier": "india",
+      "category": "scam",
+      "status": "WATCHING",
+      "virality_score": 38.2,
+      "score_breakdown": {
+        "momentum_velocity": 16.2,
+        "convergence_freshness": 0.0,
+        "hyperlocal_proximity": 4.0,
+        "shareability_arousal": 10.0,
+        "visual_production_fit": 8.0,
+        "penalty": 0.0
+      },
+      "why_viral": [
+        "Shock number/action (कोटी, हजार)",
+        "Multi-platform pickup: web + youtube"
+      ],
+      "risks": [
+        "Single source only — blocked until >=2 outlets verify"
+      ],
+      "unique_publishers": 1,
+      "publishers": [
+        "ndtvmarathi"
+      ],
+      "platforms": [
+        "web",
+        "youtube"
+      ],
+      "age_hours": 5.1,
+      "recommended_hook": "doc_keyline",
+      "recommended_voice": "male",
+      "sample_urls": [
+        {
+          "publisher": "ndtvmarathi",
+          "platform": "web",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPLWJYVXFCTmVVdTNVZDl2d3prZnBMbXBUVnFTb0ktTVNBbFVDT1hBOWZwUzltRGVjWFpaZ19qN0hQcFc1VzdPSFhVOW5YTENxQk5MenBKRXdXZ0xGYWxvWEVzVkNWNk5GWndoU0lRcWlQNXplTWM2enRyS0J6NGdleU9fa3g4ZlVBVkdQNzFuODFMZTBNMFB2N0tTTUpaTG8tdmMxYWt0NWVNSWpjaHQyTkhxYVZfZ3lzcHE4NXJkTzVCTlM3LUE5OHgtM3VidjZu?oc=5",
+          "title": "Video | अडचणीत असलेल्या शेतकऱ्यांसाठी 57 हजार कोटींचं पॅकेज, कृषीमंत्री Dattatray Bharane यांची माहिती - NDTV Marathi"
         }
       ]
     },
@@ -6337,7 +6497,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 28.1,
+      "age_hours": 28.7,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "female",
       "sample_urls": [
@@ -6378,7 +6538,7 @@
       "platforms": [
         "youtube"
       ],
-      "age_hours": 28.7,
+      "age_hours": 29.4,
       "recommended_hook": "raw_quote_freeze",
       "recommended_voice": "male",
       "sample_urls": [
@@ -6421,7 +6581,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 33.7,
+      "age_hours": 34.3,
       "recommended_hook": "map_to_place",
       "recommended_voice": "female",
       "sample_urls": [
@@ -6464,7 +6624,7 @@
         "web",
         "youtube"
       ],
-      "age_hours": 33.7,
+      "age_hours": 34.3,
       "recommended_hook": "map_to_place",
       "recommended_voice": "female",
       "sample_urls": [
@@ -6473,133 +6633,6 @@
           "platform": "web",
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWGhNNUxKVm1UZUhYM0Y1TzJZVHhldlZ5VTliejczUzNCRF9DakRwODhYSXdfY3ZITDBLWmhoSjk2T2pCRnhNY1A3VlB0blB4YjRpX3JBMzVPR1h3bnhGX2xqMThSdWhEQXBSaVR6WThFRFotTE1KU2NJSXRES2hfWHQ2ZWUyVkF1d0x1WE5mVGphYmtjcGpPLXZJZkpOQjhQTGxpUkRFRkdvMGpwXzEwd3VpRHBHUktxMGdGZGtkc0xKR1BSbGIxb0laYk5IN3U3?oc=5",
           "title": "Video | Mumbai Winter| मुंबईत थंडीचा कडाका वाढला, सांताक्रूझमध्ये किमान तापमान 16.5 अंशावर - NDTV Marathi"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_8f3eacc57105",
-      "title": "संतापजनक! गोरेगाव रेल्वे स्थानकात तरुणींची छेड काढणाऱ्या तरुणाला जाब विचारताच, थेट कैचीने हल्ला!",
-      "region": "महाराष्ट्र",
-      "region_tier": "maharashtra",
-      "category": "protest",
-      "status": "WATCHING",
-      "virality_score": 37.2,
-      "score_breakdown": {
-        "momentum_velocity": 16.2,
-        "convergence_freshness": 0.0,
-        "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 6.5,
-        "visual_production_fit": 6.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High DM-share utility (रेल्वे)",
-        "High-arousal trigger (संताप)",
-        "Multi-platform pickup: web + youtube"
-      ],
-      "risks": [
-        "Single source only — blocked until >=2 outlets verify"
-      ],
-      "unique_publishers": 1,
-      "publishers": [
-        "tv9marathi"
-      ],
-      "platforms": [
-        "web",
-        "youtube"
-      ],
-      "age_hours": 30.2,
-      "recommended_hook": "raw_quote_freeze",
-      "recommended_voice": "male",
-      "sample_urls": [
-        {
-          "publisher": "tv9marathi",
-          "platform": "web",
-          "url": "https://www.tv9marathi.com/videos/goregaon-railway-station-harassment-case-senior-citizen-attacked-with-scissors-1838499.html",
-          "title": "संतापजनक! गोरेगाव रेल्वे स्थानकात तरुणींची छेड काढणाऱ्या तरुणाला जाब विचारताच, थेट कैचीने हल्ला!"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_2c452643d89b",
-      "title": "Vivekanand Patil | \"कुंकू एकाच्या नावाचा अन् पलंग...\"विवेकानंद पाटलांनी कुणाला केलं लक्ष्य?",
-      "region": "पश्चिम महाराष्ट्र",
-      "region_tier": "western_mh",
-      "category": "alert",
-      "status": "WATCHING",
-      "virality_score": 37.2,
-      "score_breakdown": {
-        "momentum_velocity": 11.7,
-        "convergence_freshness": 0.0,
-        "hyperlocal_proximity": 12.0,
-        "shareability_arousal": 6.5,
-        "visual_production_fit": 7.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "High DM-share utility (इशारा)",
-        "High-arousal trigger (इशारा)"
-      ],
-      "risks": [
-        "Single source only — blocked until >=2 outlets verify"
-      ],
-      "unique_publishers": 1,
-      "publishers": [
-        "ndtvmarathi"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "age_hours": 6.4,
-      "recommended_hook": "whatsapp_rumor_card",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "ndtvmarathi",
-          "platform": "youtube",
-          "url": "https://www.youtube.com/shorts/LLbS5PaRMFE",
-          "title": "Vivekanand Patil | \"कुंकू एकाच्या नावाचा अन् पलंग...\"विवेकानंद पाटलांनी कुणाला केलं लक्ष्य?"
-        }
-      ]
-    },
-    {
-      "cluster_id": "cl_1fae838e074a",
-      "title": "Beed Crime News : 2 लाखांचं 4 महिन्यांत 90 हजार व्याज तरीही पैशांसाठी त्रास सुरूच बीडमध्ये",
-      "region": "महाराष्ट्र",
-      "region_tier": "maharashtra",
-      "category": "civic",
-      "status": "WATCHING",
-      "virality_score": 37.2,
-      "score_breakdown": {
-        "momentum_velocity": 11.7,
-        "convergence_freshness": 0.0,
-        "hyperlocal_proximity": 8.5,
-        "shareability_arousal": 10.0,
-        "visual_production_fit": 7.0,
-        "penalty": 0.0
-      },
-      "why_viral": [
-        "Shock number/action (लाख, हजार)"
-      ],
-      "risks": [
-        "Single source only — blocked until >=2 outlets verify"
-      ],
-      "unique_publishers": 1,
-      "publishers": [
-        "abpmajha"
-      ],
-      "platforms": [
-        "web"
-      ],
-      "age_hours": 5.7,
-      "recommended_hook": "word_lock_stack",
-      "recommended_voice": "female",
-      "sample_urls": [
-        {
-          "publisher": "abpmajha",
-          "platform": "web",
-          "url": "https://marathi.abplive.com/news/beed/beed-crime-news-rs-90000-in-interest-on-a-loan-of-rs-2-lakh-over-just-4-months-yet-harassment-for-money-continued-young-man-in-beed-took-an-extreme-step-staying-in-a-video-he-shared-1449561",
-          "title": "Beed Crime News : 2 लाखांचं 4 महिन्यांत 90 हजार व्याज; तरीही पैशांसाठी त्रास सुरूच; बीडमध्ये तरुणानं उचललं टोकाचं पाऊल, "
         }
       ]
     }
