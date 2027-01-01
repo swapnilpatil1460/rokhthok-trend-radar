@@ -9,6 +9,7 @@
     search: "",
     sort: "score",
     empMetric: "median_views",
+    igTab: "buzz",
     catChart: null,
     empChart: null,
     theme: localStorage.getItem("rtr_theme") || "light",
@@ -495,10 +496,99 @@
     `;
   }
 
+  function renderInstagramRadar() {
+    const ig = state.data.instagram_radar || {};
+    const isActive = ig.status === "active";
+    const handles = ig.handles || [];
+    const reels = ig.trending_reels || [];
+    const buzz = ig.viral_reels_news || [];
+
+    const chip = el("igStatusChip");
+    const statusTxt = el("igStatusText");
+    if (chip && statusTxt) {
+      chip.classList.toggle("waiting", !isActive);
+      chip.classList.toggle("offline", !isActive);
+      statusTxt.textContent = isActive ? "LIVE IG API" : "RSS BUZZ LIVE · API STANDBY";
+    }
+    const sub = el("igRadarSub");
+    if (sub) {
+      sub.textContent = `${buzz.length} viral Reels/video news stories · ${reels.length} live IG outlier posts · ${handles.length} tracked public pages`;
+    }
+    const body = el("igRadarBody");
+    if (!body) return;
+
+    if (state.igTab === "buzz") {
+      if (!buzz.length) {
+        body.innerHTML = `<div class="empty-state">No fresh Reels or viral Instagram news stories in the last 48h.</div>`;
+        return;
+      }
+      body.innerHTML = `<div class="ig-grid">` + buzz.map(s => `
+        <article class="ig-card" data-igcid="${esc(s.cluster_id)}" role="button" tabindex="0">
+          <div class="ig-card-top">
+            <span class="badge ${s.status === "READY" ? "badge-ready" : "badge-watch"}">${s.status === "READY" ? "READY" : "WATCHING"}</span>
+            <span class="score-pill ${scoreClass(s.virality_score)}">${Number(s.virality_score).toFixed(1)}</span>
+          </div>
+          <div class="ig-card-title">${esc(s.title)}</div>
+          <div class="story-badges">
+            <span class="badge badge-mr">${esc(s.region)}</span>
+            <span class="badge">${s.unique_publishers || 1} src</span>
+            <span class="badge">${fmtAge(s.age_hours)}</span>
+          </div>
+        </article>
+      `).join("") + `</div>`;
+      body.querySelectorAll(".ig-card").forEach(card => {
+        const open = () => openDrawerById(card.dataset.igcid);
+        card.addEventListener("click", open);
+        card.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } });
+      });
+      return;
+    }
+
+    if (state.igTab === "reels") {
+      if (!isActive || !reels.length) {
+        const notice = isActive
+          ? `<div class="ig-notice"><strong>Meta IG Business Discovery is active</strong>, awaiting the next 10-minute poll cycle for outlier Reels from your ${handles.length} tracked pages.</div>`
+          : `<div class="ig-notice"><strong>Live Instagram Reels velocity is ready to switch on (zero scraping).</strong> Add <code>META_IG_ACCESS_TOKEN</code> and <code>META_IG_BUSINESS_ID</code> to <code>rokhthok_news_reel/.env</code> and the next 10-minute radar run will automatically populate outlier Reels (likes, comments, velocity/hr, and handle multiplier) here. Meanwhile, the <strong>Reels News</strong> tab tracks viral Reels covered by Marathi news outlets live.</div>`;
+        body.innerHTML = notice;
+        return;
+      }
+      body.innerHTML = `<div class="ig-grid">` + reels.map(r => `
+        <a class="ig-card" href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener noreferrer">
+          <div class="ig-card-top">
+            <span class="ig-handle-name">@${esc(r.username)}</span>
+            <span class="score-pill ${r.outlier_ratio >= 2 ? "score-hot" : "score-strong"}">${Number(r.outlier_ratio).toFixed(1)}x</span>
+          </div>
+          <div class="ig-card-title">${esc(r.title)}</div>
+          <div class="story-badges">
+            <span class="badge badge-cat">${esc(r.media_type)}</span>
+            <span class="badge badge-mr">${esc(r.region)}</span>
+            <span class="badge">${fmtAge(r.age_hours)}</span>
+          </div>
+          <div class="ig-stats-row">
+            <span>♥ ${fmtNum(r.likes)}</span>
+            <span>💬 ${fmtNum(r.comments)}</span>
+            <span>⚡ ${Number(r.velocity_per_hr).toFixed(1)}/hr</span>
+          </div>
+        </a>
+      `).join("") + `</div>`;
+      return;
+    }
+
+    // Tracked IG pages directory
+    body.innerHTML = `<div class="ig-handle-grid">` + handles.map(h => `
+      <a class="ig-handle-card" href="${esc(safeUrl(h.url))}" target="_blank" rel="noopener noreferrer">
+        <span class="ig-handle-name">@${esc(h.username)} ↗</span>
+        <span class="ig-handle-meta">${esc(h.region)} · ${esc(h.publisher)}</span>
+        <span class="ig-handle-meta">${h.posts_tracked ? `${fmtNum(h.posts_tracked)} posts · ${h.followers ? fmtNum(h.followers) + " followers" : "tracked"}` : (isActive ? "Active — awaiting poll" : "Ready (awaiting Meta token)")}</span>
+      </a>
+    `).join("") + `</div>`;
+  }
+
   function findStory(cid) {
     return (state.data.ready_stories || []).find(s => s.cluster_id === cid) ||
       (state.data.watching_stories || []).find(s => s.cluster_id === cid) ||
-      (state.data.top5_scheduler_picks || []).find(s => s.cluster_id === cid);
+      (state.data.top5_scheduler_picks || []).find(s => s.cluster_id === cid) ||
+      ((state.data.instagram_radar || {}).viral_reels_news || []).find(s => s.cluster_id === cid);
   }
 
   function openDrawerById(cid) {
@@ -606,6 +696,7 @@
       renderEmpiricalChart();
       renderRegionBars();
       renderTop5();
+      renderInstagramRadar();
       renderStoryList();
       renderSourceFooter();
     } catch (err) {
@@ -637,6 +728,18 @@
         renderEmpiricalChart();
       });
     });
+
+    const igToggle = el("igTabToggle");
+    if (igToggle) {
+      igToggle.querySelectorAll("button").forEach(btn => {
+        btn.addEventListener("click", () => {
+          igToggle.querySelectorAll("button").forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+          state.igTab = btn.dataset.igtab;
+          renderInstagramRadar();
+        });
+      });
+    }
 
     el("regionSelect").addEventListener("change", e => { state.region = e.target.value; updateAllFilters(); });
     el("categorySelect").addEventListener("change", e => { state.category = e.target.value; updateAllFilters(); });

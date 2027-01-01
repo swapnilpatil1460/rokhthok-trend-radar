@@ -8,9 +8,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=2" />
+  <link rel="stylesheet" href="./styles.css?v=3" />
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
-  <script src="./app.js" defer></script>
+  <script src="./app.js?v=3" defer></script>
 </head>
 <body>
   <div class="page">
@@ -131,6 +131,23 @@
         <span class="meta-mono" id="top5Meta">—</span>
       </div>
       <div class="top5-grid" id="top5Grid"></div>
+    </section>
+
+    <!-- INSTAGRAM PAGES & TRENDING REELS RADAR -->
+    <section class="card ig-radar-card" id="igRadarSection">
+      <div class="card-head wrap">
+        <div>
+          <p class="eyebrow">Instagram &amp; Reels Monitor</p>
+          <h2>Tracked IG Pages &amp; Trending Reels News <span class="live-chip ig-chip" id="igStatusChip"><span class="pulse-dot"></span><span id="igStatusText">CHECKING</span></span></h2>
+          <p class="card-sub" id="igRadarSub">Monitoring viral Reels stories &amp; public Kolhapur/MH news Instagram handles</p>
+        </div>
+        <div class="segmented" id="igTabToggle" role="tablist" aria-label="Instagram radar view">
+          <button type="button" class="active" data-igtab="buzz">Reels News</button>
+          <button type="button" data-igtab="reels">Live IG Reels</button>
+          <button type="button" data-igtab="handles">IG Pages</button>
+        </div>
+      </div>
+      <div id="igRadarBody"></div>
     </section>
 
     <!-- FULL TRENDING BOARD -->
