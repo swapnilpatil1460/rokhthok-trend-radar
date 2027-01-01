@@ -9,7 +9,8 @@
     search: "",
     sort: "score",
     empMetric: "median_views",
-    igTab: "buzz",
+    igTab: "handles",
+    igScope: "kop",
     catChart: null,
     empChart: null,
     theme: localStorage.getItem("rtr_theme") || "light",
@@ -109,30 +110,31 @@
     const readyStories = d.ready_stories || [];
     const topScore = readyStories.length ? readyStories[0].virality_score : 0;
     const topCat = readyStories.length ? readyStories[0].category : "—";
-    const localCount = readyStories.filter(s => s.region_tier === "kolhapur" || s.region_tier === "western_mh").length;
+    const localCount = counts.kolhapur_ready ?? readyStories.filter(s => s.region_tier === "kolhapur").length;
+    const mhCount = counts.maharashtra_ready ?? readyStories.filter(s => s.region_tier === "maharashtra" || s.region_tier === "western_mh").length;
     const feedsOk = (health.feeds_ok ?? 0) + (health.feeds_not_modified ?? 0);
     const feedsTotal = (health.web_feeds_configured ?? 0) + (health.yt_channels_configured ?? 0);
 
     el("kpiRow").innerHTML = `
       <div class="kpi-card accent">
+        <div class="kpi-label">Kolhapur Ready</div>
+        <div class="kpi-value hot">${fmtNum(localCount)}</div>
+        <div class="kpi-sub">${fmtNum(counts.kolhapur_watching ?? 0)} watching · Track 1</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">MH State Ready</div>
+        <div class="kpi-value ok">${fmtNum(mhCount)}</div>
+        <div class="kpi-sub">state + W.MH · Track 2</div>
+      </div>
+      <div class="kpi-card">
         <div class="kpi-label">Top Virality Score</div>
-        <div class="kpi-value hot">${Number(topScore).toFixed(1)}</div>
+        <div class="kpi-value">${Number(topScore).toFixed(1)}</div>
         <div class="kpi-sub">out of 100 · category <code>${esc(topCat)}</code></div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">Ready Stories (≥2)</div>
-        <div class="kpi-value ok">${fmtNum(counts.ready)}</div>
-        <div class="kpi-sub">${fmtNum(readyStories.length)} shown in explorer</div>
-      </div>
-      <div class="kpi-card">
-        <div class="kpi-label">Kolhapur &amp; W.MH</div>
-        <div class="kpi-value">${fmtNum(localCount)}</div>
-        <div class="kpi-sub">verified hyperlocal stories</div>
-      </div>
-      <div class="kpi-card">
-        <div class="kpi-label">Watching (1 Source)</div>
-        <div class="kpi-value">${fmtNum(counts.watching)}</div>
-        <div class="kpi-sub">${fmtNum(counts.covered)} already covered</div>
+        <div class="kpi-label">IG Pages Tracked</div>
+        <div class="kpi-value">${fmtNum((health.instagram_discovery || {}).handles_configured ?? 19)}</div>
+        <div class="kpi-sub">${fmtNum((health.instagram_discovery || {}).kolhapur_handles_count ?? 7)} Kolhapur · ${fmtNum((health.instagram_discovery || {}).mh_handles_count ?? 12)} MH</div>
       </div>
       <div class="kpi-card">
         <div class="kpi-label">Feed Health</div>
@@ -348,29 +350,39 @@
     });
   }
 
-  function renderTop5() {
-    const top5 = state.data.top5_scheduler_picks || [];
-    el("top5Meta").textContent = `${top5.length} diverse stories · auto-handed to 4h Telegram pitch`;
-    el("top5Grid").innerHTML = top5.map((s, idx) => `
-      <article class="pick-card" data-cid="${esc(s.cluster_id)}" role="button" tabindex="0">
-        <div class="pick-top">
-          <span class="pick-rank">PICK #${idx + 1}</span>
-          <span class="score-pill ${scoreClass(s.virality_score)}">${Number(s.virality_score).toFixed(1)}</span>
+  function renderTrackList(targetId, metaId, items, emptyMsg) {
+    const grid = el(targetId);
+    const meta = el(metaId);
+    if (!grid) return;
+    if (meta) meta.textContent = `${items.length} verified`;
+    grid.innerHTML = items.map((s, idx) => `
+      <article class="track-row" data-cid="${esc(s.cluster_id)}" role="button" tabindex="0">
+        <span class="track-rank">${idx + 1}</span>
+        <div>
+          <div class="track-title">${esc(s.title)}</div>
+          <div class="pick-meta">
+            <span class="badge badge-mr">${esc(s.region)}</span>
+            <span class="badge badge-cat">${esc(s.category)}</span>
+            <span class="badge">${s.unique_publishers} src</span>
+            <span class="badge">${fmtAge(s.age_hours)}</span>
+          </div>
         </div>
-        <div class="pick-title">${esc(s.title)}</div>
-        <div class="pick-meta">
-          <span class="badge badge-mr">${esc(s.region)}</span>
-          <span class="badge badge-cat">${esc(s.category)}</span>
-          <span class="badge">${s.unique_publishers} src</span>
-        </div>
+        <span class="score-pill ${scoreClass(s.virality_score)}">${Number(s.virality_score).toFixed(1)}</span>
       </article>
-    `).join("") || `<div class="empty-state">No Top 5 picks available yet.</div>`;
+    `).join("") || `<div class="empty-state">${esc(emptyMsg)}</div>`;
 
-    el("top5Grid").querySelectorAll(".pick-card").forEach(card => {
-      const open = () => openDrawerById(card.dataset.cid);
-      card.addEventListener("click", open);
-      card.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } });
+    grid.querySelectorAll(".track-row").forEach(row => {
+      const open = () => openDrawerById(row.dataset.cid);
+      row.addEventListener("click", open);
+      row.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } });
     });
+  }
+
+  function renderTop5() {
+    const kop = state.data.top5_kolhapur || [];
+    const mh = state.data.top5_maharashtra || [];
+    renderTrackList("top5KopGrid", "top5KopMeta", kop, "No fresh verified Kolhapur stories right now — check Watching filter.");
+    renderTrackList("top5MhGrid", "top5MhMeta", mh, "No fresh verified Maharashtra state stories right now.");
   }
 
   function populateCategorySelect() {
@@ -511,9 +523,13 @@
       statusTxt.textContent = isActive ? "LIVE IG API" : "RSS BUZZ LIVE · API STANDBY";
     }
     const sub = el("igRadarSub");
+    const kopCnt = ig.kolhapur_handles_count ?? handles.filter(h => h.is_kolhapur).length;
+    const mhCnt = ig.mh_handles_count ?? handles.filter(h => !h.is_kolhapur).length;
     if (sub) {
-      sub.textContent = `${buzz.length} viral Reels/video news stories · ${reels.length} live IG outlier posts · ${handles.length} tracked public pages`;
+      sub.textContent = `${kopCnt} Kolhapur IG combo pages + ${mhCnt} MH state newsrooms · ${buzz.length} viral Reels news stories · ${reels.length} live API posts`;
     }
+    const scopeRow = el("igScopeRow");
+    if (scopeRow) scopeRow.hidden = state.igTab !== "handles";
     const body = el("igRadarBody");
     if (!body) return;
 
@@ -574,10 +590,21 @@
       return;
     }
 
-    // Tracked IG pages directory
-    body.innerHTML = `<div class="ig-handle-grid">` + handles.map(h => `
+    // Tracked IG pages directory (Kolhapur combo prioritized!)
+    const scoped = state.igScope === "kop"
+      ? handles.filter(h => h.is_kolhapur)
+      : (state.igScope === "mh" ? handles.filter(h => !h.is_kolhapur) : handles);
+    const note = state.igScope === "kop"
+      ? `<div class="ig-notice"><strong>Kolhapur IG Combo (${scoped.length} pages):</strong> Mix of verified newsrooms, official police alerts (<code>@kolhapur_police</code>), and top hyperlocal viral community pages (<code>@kolhapur_forever</code>, <code>@aamhimemekar</code>) so you catch trending local Reels early while newsrooms verify facts.</div>`
+      : (state.igScope === "mh"
+        ? `<div class="ig-notice"><strong>Maharashtra Boom Newsrooms (${scoped.length} pages):</strong> Includes fixed <code>@tv9marathilive</code>, <code>@mumbaitak</code>, <code>@sarkarnamanews</code>, <code>@abpmajhatv</code>, <code>@zee24taas</code>, <code>@saamtvnews</code>, <code>@lokmat</code>, and <code>@sakalmedia</code>.</div>`
+        : "");
+    body.innerHTML = note + `<div class="ig-handle-grid">` + scoped.map(h => `
       <a class="ig-handle-card" href="${esc(safeUrl(h.url))}" target="_blank" rel="noopener noreferrer">
-        <span class="ig-handle-name">@${esc(h.username)} ↗</span>
+        <div class="ig-card-top">
+          <span class="ig-handle-name">@${esc(h.username)} ↗</span>
+          <span class="role-pill ${esc(h.role || "newsroom")}">${esc(h.role || "newsroom")}</span>
+        </div>
         <span class="ig-handle-meta">${esc(h.region)} · ${esc(h.publisher)}</span>
         <span class="ig-handle-meta">${h.posts_tracked ? `${fmtNum(h.posts_tracked)} posts · ${h.followers ? fmtNum(h.followers) + " followers" : "tracked"}` : (isActive ? "Active — awaiting poll" : "Ready (awaiting Meta token)")}</span>
       </a>
@@ -585,7 +612,9 @@
   }
 
   function findStory(cid) {
-    return (state.data.ready_stories || []).find(s => s.cluster_id === cid) ||
+    return (state.data.top5_kolhapur || []).find(s => s.cluster_id === cid) ||
+      (state.data.top5_maharashtra || []).find(s => s.cluster_id === cid) ||
+      (state.data.ready_stories || []).find(s => s.cluster_id === cid) ||
       (state.data.watching_stories || []).find(s => s.cluster_id === cid) ||
       (state.data.top5_scheduler_picks || []).find(s => s.cluster_id === cid) ||
       ((state.data.instagram_radar || {}).viral_reels_news || []).find(s => s.cluster_id === cid);
@@ -736,6 +765,18 @@
           igToggle.querySelectorAll("button").forEach(b => b.classList.remove("active"));
           btn.classList.add("active");
           state.igTab = btn.dataset.igtab;
+          renderInstagramRadar();
+        });
+      });
+    }
+
+    const igScopeRow = el("igScopeRow");
+    if (igScopeRow) {
+      igScopeRow.querySelectorAll("button").forEach(btn => {
+        btn.addEventListener("click", () => {
+          igScopeRow.querySelectorAll("button").forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+          state.igScope = btn.dataset.igscope;
           renderInstagramRadar();
         });
       });

@@ -8,9 +8,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css?v=3" />
+  <link rel="stylesheet" href="./styles.css?v=4" />
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
-  <script src="./app.js?v=3" defer></script>
+  <script src="./app.js?v=4" defer></script>
 </head>
 <body>
   <div class="page">
@@ -121,31 +121,51 @@
       </article>
     </section>
 
-    <!-- TOP 5 SCHEDULER PICK -->
-    <section class="spotlight-section" id="top5Section">
-      <div class="section-title-row">
-        <div>
-          <p class="eyebrow">4-Hour Scheduler Handoff</p>
-          <h2>Current Top 5 Pitch Picks <span class="subtle-note">(Diverse, ≥2 Verified Sources)</span></h2>
+    <!-- DUAL TRACK: TOP 5 KOLHAPUR + TOP 5 MAHARASHTRA STATE -->
+    <section class="dual-track-section" id="dualTrackSection">
+      <article class="card track-card track-kolhapur">
+        <div class="card-head wrap">
+          <div>
+            <p class="eyebrow">Track 1 · Hyperlocal + IG Combo</p>
+            <h2>Top 5 <span class="devanagari">कोल्हापूर</span> News</h2>
+            <p class="card-sub">Dedicated Kolhapur district &amp; city leaderboard (never buried under state news)</p>
+          </div>
+          <span class="count-pill" id="top5KopMeta">—</span>
         </div>
-        <span class="meta-mono" id="top5Meta">—</span>
-      </div>
-      <div class="top5-grid" id="top5Grid"></div>
+        <div class="track-list" id="top5KopGrid"></div>
+      </article>
+
+      <article class="card track-card track-mh">
+        <div class="card-head wrap">
+          <div>
+            <p class="eyebrow">Track 2 · Overall State Boom</p>
+            <h2>Top 5 <span class="devanagari">महाराष्ट्र</span> State News</h2>
+            <p class="card-sub">Highest-scoring verified state-wide &amp; Western MH breaking news (excludes India filler)</p>
+          </div>
+          <span class="count-pill" id="top5MhMeta">—</span>
+        </div>
+        <div class="track-list" id="top5MhGrid"></div>
+      </article>
     </section>
 
     <!-- INSTAGRAM PAGES & TRENDING REELS RADAR -->
     <section class="card ig-radar-card" id="igRadarSection">
       <div class="card-head wrap">
         <div>
-          <p class="eyebrow">Instagram &amp; Reels Monitor</p>
+          <p class="eyebrow">Kolhapur IG Combo &amp; MH Reels Monitor</p>
           <h2>Tracked IG Pages &amp; Trending Reels News <span class="live-chip ig-chip" id="igStatusChip"><span class="pulse-dot"></span><span id="igStatusText">CHECKING</span></span></h2>
-          <p class="card-sub" id="igRadarSub">Monitoring viral Reels stories &amp; public Kolhapur/MH news Instagram handles</p>
+          <p class="card-sub" id="igRadarSub">Prioritizing Kolhapur newsrooms, official police alerts &amp; viral community pages alongside MH boom channels</p>
         </div>
         <div class="segmented" id="igTabToggle" role="tablist" aria-label="Instagram radar view">
-          <button type="button" class="active" data-igtab="buzz">Reels News</button>
+          <button type="button" class="active" data-igtab="handles">IG Pages</button>
+          <button type="button" data-igtab="buzz">Reels News</button>
           <button type="button" data-igtab="reels">Live IG Reels</button>
-          <button type="button" data-igtab="handles">IG Pages</button>
         </div>
+      </div>
+      <div class="ig-scope-row" id="igScopeRow" hidden>
+        <button type="button" class="filter-chip active" data-igscope="kop">Kolhapur Combo</button>
+        <button type="button" class="filter-chip" data-igscope="mh">MH State Newsrooms</button>
+        <button type="button" class="filter-chip" data-igscope="all">All Tracked</button>
       </div>
       <div id="igRadarBody"></div>
     </section>
